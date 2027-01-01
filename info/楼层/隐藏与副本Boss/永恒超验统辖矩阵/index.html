@@ -1,0 +1,141 @@
+<!DOCTYPE html><html lang="zh-CN" data-view="ink" data-base="/sao-wiki/"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="永恒超验统辖矩阵 · 刀剑物语改图 Wiki，查英雄技能、装备获取、合成配方与主线攻略。"><title>永恒超验统辖矩阵 · 刀剑物语改图 Wiki</title><link rel="icon" href="/sao-wiki/art/crest.svg" type="image/svg+xml"><link rel="preload" as="font" type="font/woff2" href="/sao-wiki/art/sword.woff2" crossorigin="anonymous"><style>@font-face{font-family:Dao;src:url("/sao-wiki/art/sword.woff2") format("woff2");font-display:swap}</style><!-- 在样式计算前应用主题。存储被禁用时仍然可以跟随系统。 --><script>
+  {
+    const root = document.documentElement
+    const local = location.protocol === 'file:' ? new URLSearchParams(location.search) : null
+    function preference(key) {
+      const value = local?.get(key)
+      if (value) return value
+      try {
+        return localStorage.getItem('dao:' + key)
+      } catch {
+        return null
+      }
+    }
+    const mode = preference('theme')
+    const system = window.matchMedia('(prefers-color-scheme: dark)')
+    root.dataset.view = preference('view') === 'paper' ? 'paper' : 'ink'
+    root.dataset.preference = mode === 'light' || mode === 'dark' ? mode : 'system'
+    const apply = () => {
+      root.dataset.theme =
+        root.dataset.preference === 'system' ? (system.matches ? 'dark' : 'light') : root.dataset.preference
+    }
+    apply()
+    system.addEventListener('change', apply)
+    root.addEventListener('dao:theme', apply)
+  }
+</script><link rel="stylesheet" href="/sao-wiki/static/wiki.BAiuAfWf.css"><link rel="stylesheet" href="/sao-wiki/static/_..Bvk7sStv.css"></head><body class="inner" id="top"><a class="skip" href="#main">跳到正文</a><header class="mast"><div class="frame"><a class="brand" href="/sao-wiki/"><svg class="mark game-icon" data-icon="winged-sword" aria-hidden="true" viewBox="0 0 512 512"><path fill="currentColor" d="M246.78 18.656v101.22c7.988.266 16.003.267 24 0V18.655zm-72.155 110.406v30.813h168.313v-30.813c-55.755 12.73-113.104 12.604-168.313 0m-150.28 35.063l9.343 37.594l132.187 8.093l9.406.562l-.655 9.406c-2.594 38.077 5.257 78.673 25.563 112.44l7.625-146.47l-183.47-21.625zm463.186 0l-177.842 20.97l7.187 137.843c16.457-31.775 22.736-68.503 20.375-103.157l-.625-9.405l9.375-.563l132.188-8.093zm-260.624 14.438L216.25 383.188v44.187l44.375 66.53l43.03-65.342l-13-250h-22.53V429.5h-18.688V178.562zM38.186 220.72c3.52 11.234 8.043 23.026 13.345 34.936l104.5-8.562a232 232 0 0 1-.28-19.188zm435.502 0l-117.563 7.186c.172 6.353.077 12.768-.28 19.188l104.5 8.562c5.3-11.91 9.825-23.702 13.342-34.937zm-315.844 45l-97.72 8a439 439 0 0 0 17.782 31.81l84.063-18.28a219 219 0 0 1-4.126-21.53zm196.187 0a219 219 0 0 1-4.092 21.53l84.03 18.28a438 438 0 0 0 17.782-31.81zM167.19 305.25l-78.44 17.063c6.694 9.8 13.67 19.05 20.75 27.468l64.938-26.342a196 196 0 0 1-7.25-18.188zm177.5 0a197 197 0 0 1-7.25 18.188l64.937 26.343c7.08-8.415 14.056-17.666 20.75-27.467l-78.438-17.063z"/></svg>刀剑物语<small>WIKI</small></a><nav id="nav" aria-label="主导航"><a href="/sao-wiki/">首页</a><a href="/sao-wiki/heroes/">英雄图鉴</a><a href="/sao-wiki/items/">物品图鉴</a><a href="/sao-wiki/info/楼层/" aria-current="page">楼层攻略</a><a href="/sao-wiki/info/可合成物品/">合成</a><a href="/sao-wiki/info/">指南</a><a href="/sao-wiki/vote/">投票</a><a href="/sao-wiki/changelogs/">更新</a></nav><div class="tools"><button class="icon-btn" data-open-search aria-label="搜索"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search mark" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg></button><details id="appearance"><summary title="浅色、深色或跟随系统" aria-label="切换主题"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun mark" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon mark" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path></svg><span>主题</span></summary><div role="group" aria-label="页面配色"><button data-theme-option="light"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun mark" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg>浅色<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mark" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></button><button data-theme-option="dark"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon mark" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path></svg>深色<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mark" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></button><button data-theme-option="system"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-monitor mark" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"></rect><line x1="8" x2="16" y1="21" y2="21"></line><line x1="12" x2="12" y1="17" y2="21"></line></svg>跟随系统<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mark" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></button></div></details><button id="view" title="切换绘卷和速查布局"><span class="ink-only"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open mark" aria-hidden="true"><path d="M12 5v16"></path><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"></path></svg>速查</span><span class="paper-only"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gallery-horizontal mark" aria-hidden="true"><path d="M2 3v18"></path><rect width="12" height="18" x="6" y="3" rx="2"></rect><path d="M22 3v18"></path></svg>绘卷</span></button><button class="icon-btn" id="menu" aria-label="菜单" aria-controls="nav" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu mark" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg></button></div></div></header><main id="main"><div class="frame read"><div class="crumb"><a href="/sao-wiki/">首页</a><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right mark" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg><a href="/sao-wiki/info/">玩法指南</a><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right mark" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg><a href="/sao-wiki/info/楼层/">楼层信息</a><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right mark" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg><a href="/sao-wiki/info/楼层/隐藏与副本Boss/">隐藏与副本 Boss</a><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right mark" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg><span>永恒超验统辖矩阵</span></div><div class="heading" id="_1"><div><h1>永恒超验统辖矩阵</h1><div class="titleline entry-subtitle"><span class="entry-id">单位 ID <code class="rawcode">nMtr</code></span></div></div></div><div class="reading"><article class="prose">
+<p><strong>进入终章前必须击败永恒超验统辖矩阵</strong>（梅塔特隆，Metatron）。建议达到 70～71 层战力再挑战。首领单人基础生命 1,200 万，每多一名参战英雄增加基础值的 25%。全队共掉落 <strong><a href="/sao-wiki/items/不归类/I2M7_判罚之钉/">判罚之钉</a> ×1、<a href="/sao-wiki/items/特殊/I09F_复活水晶/">复活水晶</a> ×5</strong>。</p>
+<h2 id="entrance">怎样开启镜海裂隙</h2>
+<p>开局看到「世界异象」后，沿途查看 <strong>1～60 层的入口和附近岔路</strong>。每局随机选五个不同的区域，各有一件圣遗物，直接从地上拾取即可。</p>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>圣遗物</th>
+<th>部位</th>
+<th>分开携带时的效果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a data-code="I2M1" href="/sao-wiki/items/武器/I2M1_生之花/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items2.webp');background-position:22.2222% 44.4444%"></i>生之花</a></td>
+<td>武器</td>
+<td>生命值 +30,000</td>
+</tr>
+<tr>
+<td><a data-code="I2M2" href="/sao-wiki/items/副武器/I2M2_死之羽/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items0.webp');background-position:88.8889% 88.8889%"></i>死之羽</a></td>
+<td>副武器</td>
+<td>攻击力 +1,500</td>
+</tr>
+<tr>
+<td><a data-code="I2M3" href="/sao-wiki/items/装甲/I2M3_时之沙/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items4.webp');background-position:55.5556% 55.5556%"></i>时之沙</a></td>
+<td>装甲</td>
+<td>护甲 +250</td>
+</tr>
+<tr>
+<td><a data-code="I2M4" href="/sao-wiki/items/装备道具/I2M4_空之杯/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items4.webp');background-position:11.1111% 0.0000%"></i>空之杯</a></td>
+<td>装备道具</td>
+<td>技能伤害 +25%</td>
+</tr>
+<tr>
+<td><a data-code="I2M5" href="/sao-wiki/items/头部道具/I2M5_理之冠/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items1.webp');background-position:22.2222% 33.3333%"></i>理之冠</a></td>
+<td>头部道具</td>
+<td>普攻有 15% 概率造成 2.5 倍伤害</td>
+</tr>
+</tbody>
+</table></div>
+<ol>
+<li>分头收集，想继续穿戴就暂时分开保管。开门前不能炼化圣遗物。若携带者永久阵亡，队友可以到阵亡地点捡回圣遗物或启圣之尘。</li>
+<li>把五件放进<strong>同一名主英雄</strong>的背包，捡起最后一件时自动合成<a href="/sao-wiki/items/特殊/I2M6_启圣之尘/">启圣之尘</a>。</li>
+<li>在镜海外找一块方便全队往返的平地，主动使用启圣之尘。传送阵永久保留。开门者有 3 秒缓冲，可以先走出圈，换回装备后再进场。</li>
+</ol>
+<div class="admonition warning">
+<p class="admonition-title">进场前先存档，开战后不能回城或存档</p>
+<p>进场前把换下来的装备穿回去，补足药水和复活次数。队友可以中途进场。即使全队阵亡，首领也会保留战斗进度，复活后可从同一入口回来续战。这时仍然不能存档，要等全队击败矩阵。详见<a href="/sao-wiki/info/存档与读档/#mirror-save">镜海存档规则</a>。</p>
+</div>
+<h2 id="first-phase">一阶段先认三种信号</h2>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>看到什么</th>
+<th>怎么应对</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>四角裂隙柱亮起蓝色漩涡</td>
+<td>提前分好四角，躲过两轮方环。终段光幕逼近时，靠近到 <strong>420 码内，右键点击亮起的柱子</strong>穿梭。直接走进柱子 240 码内也能触发，别提前用掉。每根柱子各有 3 秒冷却，全队共用。</td>
+</tr>
+<tr>
+<td>三颗原质晶心出现</td>
+<td>首领此时减伤 90%。先打晶心，20 秒内全破可获得 10 秒虚弱输出时间。赶不上时立即撤出白金虚线，躲开天罚终击。</td>
+</tr>
+<tr>
+<td>三道旋转光墙</td>
+<td>沿场地中心顺时针绕行，结束前远离巨型八面体，躲最后一次爆炸。</td>
+</tr>
+</tbody>
+</table></div>
+<p>天刃前两斩和贯穿激光都要横向走。天刃第三斩、光穹冲击波和五环星雨会在脚下画圈，看到落点后及时离开。晶格沉降时走井口之间的通道。</p>
+<h2 id="authorities">半血后的四权柄</h2>
+<p>首领在约一半生命时锁血。四段机制按顺序出现，先完成当前目标，再回头打首领。这里的「判罚之钉」是首领的惩罚招式，落地后会向外扩散冲击波，严重时足以击倒全队。</p>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>权柄</th>
+<th>队伍目标</th>
+<th>关键动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>生 · 42 秒</td>
+<td>同步击破 4 只移动构装体</td>
+<td>先把四只都压到残血。第一只倒下才开始计时，<strong>4 秒内</strong>清完其余三只。4 秒内没打完，四只构装体会全部恢复到满血，并触发判罚之钉。</td>
+</tr>
+<tr>
+<td>死 · 56 秒</td>
+<td>让中央的草神之心从 30% 恢复到 100%</td>
+<td>优先清掉围攻它的赤红蚀影。击杀产生的光球能推进复苏，外部治疗有上限。留意复苏进度，别只数击杀。</td>
+</tr>
+<tr>
+<td>时 · 48 秒</td>
+<td>用英雄迎面拦住金色微粒</td>
+<td>在沙漏外围分扇区拦截，走到微粒 135 码内即可。单人需拦住 16 枚，每多一人增加 6 枚。每漏 1 枚充能 25%，漏到第 4 枚会降下判罚之钉。</td>
+</tr>
+<tr>
+<td>空 · 60 秒</td>
+<td>击破方块并飞进月门</td>
+<td>每人驾驶一架飞机，第 3 次受击后坠毁。进度满或击破数量达标时，场中央附近出现蓝白漩涡，<strong>任意一名存活玩家飞进去</strong>即可全队破界。</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="_2">空之权柄怎么操作</h3>
+<ul>
+<li><strong>WASD 或方向键</strong>移动，鼠标瞄准，按住<strong>左键</strong>射击。按 <strong>F</strong> 切换自动连射。</li>
+<li><strong>空格</strong>闪避。迎着子弹穿过去能消弹并缩短下一次闪避的等待时间。</li>
+<li>月门出现后优先飞进去。全员坠毁或超时会让矩阵回复 10% 最大生命并触发判罚之钉。</li>
+</ul>
+<h2 id="rewards">讨伐与撤离</h2>
+<p>破界后回到镜海，趁首领易伤时集中输出。讨伐成功后，到<strong>镜海中央</strong>拾取 1 件<a href="/sao-wiki/items/不归类/I2M7_判罚之钉/">判罚之钉</a>，再捡起围在它周围的 5 枚复活水晶。把水晶分给队友，主动使用才能增加复活次数。</p>
+<p>讨伐结束后走进南侧返城信标，或输入 <code>-mt leave</code> 即可离开。存档后再读回会保留讨伐结果，奖励只掉一次。</p>
+<p>在战区聊天框输入 <code>-mt</code> 查看可用指令，<code>-mt quiet</code> 开关首领台词，<code>-mt bgm</code> 开关战斗音乐。</p></article><aside class="side"><section class="contents"><h2>本页目录</h2><a href="#entrance">怎样开启镜海裂隙</a><a href="#first-phase">一阶段先认三种信号</a><a href="#authorities">半血后的四权柄</a><a href="#rewards">讨伐与撤离</a></section><section class="references"><h2>提到此条目的页面</h2><a href="/sao-wiki/info/可合成物品/">可合成物品</a><a href="/sao-wiki/info/楼层/">楼层信息</a><a href="/sao-wiki/info/楼层/隐藏与副本Boss/">隐藏与副本 Boss</a><a href="/sao-wiki/items/不归类/I2M7_判罚之钉/">判罚之钉</a><a href="/sao-wiki/items/副武器/I2M2_死之羽/">死之羽</a><a href="/sao-wiki/items/头部道具/I2M5_理之冠/">理之冠</a><a href="/sao-wiki/items/武器/I2M1_生之花/">生之花</a><a href="/sao-wiki/items/特殊/I09F_复活水晶/">复活水晶</a><a href="/sao-wiki/items/特殊/I2M6_启圣之尘/">启圣之尘</a><a href="/sao-wiki/items/装备道具/I2M4_空之杯/">空之杯</a></section></aside></div></div></main><footer class="frame colophon"><div><span>刀剑物语改图 · 2.62 终章</span><span>修订于 2027-01-01　crt106</span><span>本页访问 <b id="busuanzi_value_page_pv">…</b>　全站访问 <b id="busuanzi_value_site_pv">…</b></span></div><div><a href="https://github.com/crt106/sao-wiki">GitHub</a><a href="/sao-wiki/art/icons.txt">图标署名</a><a href="https://github.com/crt106/sao-wiki/edit/master/docs/info/楼层/隐藏与副本Boss/永恒超验统辖矩阵.md">编辑此页</a><a href="#top">回到顶部 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevrons-up mark" aria-hidden="true"><path d="m17 11-5-5-5 5"></path><path d="m17 18-5-5-5 5"></path></svg></a></div></footer><dialog id="finder" aria-label="资料检索"><form class="query" role="search"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search mark" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg><input aria-label="搜索资料" type="search" placeholder="查英雄、技能、装备、楼层或 ID" autocomplete="off"><button type="button" data-close aria-label="关闭"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mark" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button></form><div class="search-modes"><button data-mode="quick" aria-pressed="true">条目与技能</button><button data-mode="full" aria-pressed="false">查全文</button><span id="count" aria-live="polite"></span></div><div class="results"></div></dialog><dialog id="artwork" aria-label="查看原图"><button data-close aria-label="关闭"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mark" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button><img alt=""></dialog><script type="module" src="/sao-wiki/static/Shell.astro_astro_type_script_index_0_lang.2inESRTU.js"></script><script defer src="https://cn.vercount.one/js"></script></body></html>

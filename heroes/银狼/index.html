@@ -1,0 +1,133 @@
+<!DOCTYPE html><html lang="zh-CN" data-view="ink" data-base="/sao-wiki/"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="银狼 · 刀剑物语改图 Wiki，查英雄技能、装备获取、合成配方与主线攻略。"><title>银狼 · 刀剑物语改图 Wiki</title><link rel="icon" href="/sao-wiki/art/crest.svg" type="image/svg+xml"><link rel="preload" as="font" type="font/woff2" href="/sao-wiki/art/sword.woff2" crossorigin="anonymous"><style>@font-face{font-family:Dao;src:url("/sao-wiki/art/sword.woff2") format("woff2");font-display:swap}</style><!-- 在样式计算前应用主题。存储被禁用时仍然可以跟随系统。 --><script>
+  {
+    const root = document.documentElement
+    const local = location.protocol === 'file:' ? new URLSearchParams(location.search) : null
+    function preference(key) {
+      const value = local?.get(key)
+      if (value) return value
+      try {
+        return localStorage.getItem('dao:' + key)
+      } catch {
+        return null
+      }
+    }
+    const mode = preference('theme')
+    const system = window.matchMedia('(prefers-color-scheme: dark)')
+    root.dataset.view = preference('view') === 'paper' ? 'paper' : 'ink'
+    root.dataset.preference = mode === 'light' || mode === 'dark' ? mode : 'system'
+    const apply = () => {
+      root.dataset.theme =
+        root.dataset.preference === 'system' ? (system.matches ? 'dark' : 'light') : root.dataset.preference
+    }
+    apply()
+    system.addEventListener('change', apply)
+    root.addEventListener('dao:theme', apply)
+  }
+</script><link rel="stylesheet" href="/sao-wiki/static/wiki.BAiuAfWf.css"><link rel="stylesheet" href="/sao-wiki/static/_..Bvk7sStv.css"></head><body class="inner" id="top"><a class="skip" href="#main">跳到正文</a><header class="mast"><div class="frame"><a class="brand" href="/sao-wiki/"><svg class="mark game-icon" data-icon="winged-sword" aria-hidden="true" viewBox="0 0 512 512"><path fill="currentColor" d="M246.78 18.656v101.22c7.988.266 16.003.267 24 0V18.655zm-72.155 110.406v30.813h168.313v-30.813c-55.755 12.73-113.104 12.604-168.313 0m-150.28 35.063l9.343 37.594l132.187 8.093l9.406.562l-.655 9.406c-2.594 38.077 5.257 78.673 25.563 112.44l7.625-146.47l-183.47-21.625zm463.186 0l-177.842 20.97l7.187 137.843c16.457-31.775 22.736-68.503 20.375-103.157l-.625-9.405l9.375-.563l132.188-8.093zm-260.624 14.438L216.25 383.188v44.187l44.375 66.53l43.03-65.342l-13-250h-22.53V429.5h-18.688V178.562zM38.186 220.72c3.52 11.234 8.043 23.026 13.345 34.936l104.5-8.562a232 232 0 0 1-.28-19.188zm435.502 0l-117.563 7.186c.172 6.353.077 12.768-.28 19.188l104.5 8.562c5.3-11.91 9.825-23.702 13.342-34.937zm-315.844 45l-97.72 8a439 439 0 0 0 17.782 31.81l84.063-18.28a219 219 0 0 1-4.126-21.53zm196.187 0a219 219 0 0 1-4.092 21.53l84.03 18.28a438 438 0 0 0 17.782-31.81zM167.19 305.25l-78.44 17.063c6.694 9.8 13.67 19.05 20.75 27.468l64.938-26.342a196 196 0 0 1-7.25-18.188zm177.5 0a197 197 0 0 1-7.25 18.188l64.937 26.343c7.08-8.415 14.056-17.666 20.75-27.467l-78.438-17.063z"/></svg>刀剑物语<small>WIKI</small></a><nav id="nav" aria-label="主导航"><a href="/sao-wiki/">首页</a><a href="/sao-wiki/heroes/" aria-current="page">英雄图鉴</a><a href="/sao-wiki/items/">物品图鉴</a><a href="/sao-wiki/info/楼层/">楼层攻略</a><a href="/sao-wiki/info/可合成物品/">合成</a><a href="/sao-wiki/info/">指南</a><a href="/sao-wiki/vote/">投票</a><a href="/sao-wiki/changelogs/">更新</a></nav><div class="tools"><button class="icon-btn" data-open-search aria-label="搜索"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search mark" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg></button><details id="appearance"><summary title="浅色、深色或跟随系统" aria-label="切换主题"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun mark" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon mark" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path></svg><span>主题</span></summary><div role="group" aria-label="页面配色"><button data-theme-option="light"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun mark" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg>浅色<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mark" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></button><button data-theme-option="dark"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon mark" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path></svg>深色<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mark" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></button><button data-theme-option="system"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-monitor mark" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"></rect><line x1="8" x2="16" y1="21" y2="21"></line><line x1="12" x2="12" y1="17" y2="21"></line></svg>跟随系统<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mark" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></button></div></details><button id="view" title="切换绘卷和速查布局"><span class="ink-only"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open mark" aria-hidden="true"><path d="M12 5v16"></path><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"></path></svg>速查</span><span class="paper-only"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gallery-horizontal mark" aria-hidden="true"><path d="M2 3v18"></path><rect width="12" height="18" x="6" y="3" rx="2"></rect><path d="M22 3v18"></path></svg>绘卷</span></button><button class="icon-btn" id="menu" aria-label="菜单" aria-controls="nav" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu mark" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg></button></div></div></header><main id="main"><div class="frame read"><div class="crumb"><a href="/sao-wiki/">首页</a><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right mark" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg><a href="/sao-wiki/heroes/">英雄图鉴</a><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right mark" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg><span>银狼</span></div><div class="heading" id="_1"><i class="sprite" style="background-image:url(&quot;/sao-wiki/art/heroes0.webp&quot;);background-position:77.77777777777777% 55.55555555555556%" aria-hidden="true"></i><div><h1>银狼</h1><div class="titleline entry-subtitle hero-subtitle"><span>敏捷　/　变身型高机动敏捷爆发</span><span class="entry-id">英雄 ID <code class="rawcode">N025</code></span></div></div></div><div class="reading"><article class="prose">
+<p><em>头衔：「无敌玩家」银狼</em> · <strong>主属性</strong>：敏捷 · <strong>攻击距离</strong>：150 · <strong>定位</strong>：变身型高机动敏捷爆发</p>
+<p>银狼在选人区双击即可选择，全技能不消耗魔法值，所有伤害都看敏捷。开启 F「无敌玩家」后获得 30 秒 99% 减伤与全套强化技能，打完一轮四个技能还能解锁终结大招「奖励关:狼尊时刻」。</p>
+<h2 id="_2">怎么玩</h2>
+<ul>
+<li>所有技能和被动都按<strong>敏捷</strong>算，全技能不耗蓝。装备优先堆敏捷和攻速，攻速越高，E 被动追击触发越频繁。</li>
+<li>20 级解锁 F 后围绕变身打爆发：先放一轮普通 Q、W、R，再开 F 进入【无敌玩家】。变身完成会立即刷新 Q、W、R 的冷却，相当于直接多打一套。</li>
+<li>变身后的 30 秒里自带 <strong>99% 减伤</strong>和 <strong>580 移动速度</strong>，可以贴着 Boss 硬扛爆发输出。</li>
+<li>变身期间尽快把强化 Q、W、E、R 各主动放一次（顺序不限），解锁终结技 F「奖励关:狼尊时刻」打出 <strong>敏捷×624</strong> 的大爆发。每次变身限用一次。</li>
+<li>强化 W 的 13 段乱舞每段都能按 30% 概率触发 E 被动。普通 Q 可以靠转身把吃豆人拉回来反复撞同一个敌人，回身命中的倍率比首次命中更高。</li>
+</ul>
+<h2 id="_3">基础属性</h2>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>属性</th>
+<th style="text-align: right;">初始值</th>
+<th style="text-align: right;">每级成长</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>力量</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">+1.0</td>
+</tr>
+<tr>
+<td>敏捷（主属性）</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">+1.5</td>
+</tr>
+<tr>
+<td>智力</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">+1.0</td>
+</tr>
+</tbody>
+</table></div>
+<p>基础生命 1000，基础魔法值 300，移动速度 400（无敌玩家期间 580），攻击距离 150，攻击间隔 1.8 秒。</p>
+<p>学习面板只提供属性上升；战斗技能按英雄等级自动解锁，无独立等级，全部不消耗魔法值：<strong>Q 3 级、W 10 级、E 15 级、R 15 级、F 20 级</strong>。</p>
+<h2 id="_4">技能</h2>
+<p>所有技能均为混乱伤害，无魔法消耗。</p>
+<details class="abstract" id="skill-1" open="open">
+<summary>Q · 怪怪怪味豆　冷却：16秒　3级解锁</summary>
+<p>施法时短暂无法行动约 0.4 秒。两种形态的吃豆人都沿可通行路径前进，碰墙反弹，不能穿墙或隔墙命中。</p>
+<ul>
+<li><strong>普通形态</strong>：最远选点 1000 码。在身侧召唤持续 6.5 秒的吃豆人，沿银狼当前面向移动并随转身改变方向，命中范围 350。<ul>
+<li><strong>首次命中</strong>：造成 <strong>敏捷×50</strong>，随后每 0.36 秒追加 1 次 <strong>敏捷×20</strong>，共 3 次，首轮合计 <strong>敏捷×110</strong>。</li>
+<li><strong>回身追击</strong>：3 次追伤结束并离开接触后，再次操控吃豆人撞到同一敌人，造成 <strong>敏捷×100</strong>，随后每 0.36 秒追加 1 次 <strong>敏捷×30</strong>，共 3 次，每轮合计 <strong>敏捷×190</strong>。</li>
+</ul>
+</li>
+<li><strong>无敌玩家形态</strong>：最远选点 1500 码。吃豆人变大，沿固定直线推进，持续约 1.8 秒。每 0.18 秒对 350 范围内敌人造成 <strong>敏捷×100</strong>，最多命中 9 次，理论全中 <strong>敏捷×900</strong>。</li>
+</ul>
+</details>
+<details class="abstract" id="skill-2" open="open">
+<summary>W · 超超超大剑　冷却：16秒　10级解锁</summary>
+<p>最远突进距离 1070 码。</p>
+<ul>
+<li><strong>普通形态</strong>：侧滑后瞬移至目标附近挥剑，对 475 范围内敌人造成 <strong>敏捷×100</strong>，眩晕 2.5 秒并击飞。</li>
+<li><strong>无敌玩家形态</strong>：隐身并由替身冲向目标点，展开 13 段乱舞（约 2 秒内无法做其他动作）。每段对周围 475 范围内敌人造成 <strong>敏捷×25</strong> 并眩晕 0.3 秒，13 段全中合计 <strong>敏捷×325</strong>。每段乱舞均带普攻效果，可按 30% 概率触发 E 被动【平A即是大招】。</li>
+</ul>
+</details>
+<details class="abstract" id="skill-3" open="open">
+<summary>E · 平A即是大招／爆爆爆炸蛋　冷却：16秒（变身主动）　15级解锁</summary>
+<ul>
+<li><strong>被动 · 平A即是大招</strong>：普通攻击有 17% 概率触发追击刀光，额外造成 <strong>敏捷×85</strong> 混乱伤害。处于【无敌玩家】状态或强化 W 乱舞期间，触发概率提高至 30%。变身期间按键换为主动技，本被动依然生效。</li>
+<li><strong>主动 · 爆爆爆炸蛋（仅无敌玩家形态）</strong>：最远选点 1000 码。后跳并高抛像素炸弹，落地对 720 范围内敌人造成 <strong>敏捷×200</strong>，将敌人拉向爆心并眩晕 0.4 秒。蓄力时被眩晕打断会提前投出。</li>
+</ul>
+</details>
+<details class="abstract" id="skill-4" open="open">
+<summary>R · Shoot属性大爆发／狼尊时刻　冷却：15秒（变身16秒）　15级解锁</summary>
+<p>最远选点 1000 码。</p>
+<ul>
+<li><strong>普通形态 · Shoot属性大爆发（冷却 15 秒）</strong>：后跳并向目标区域投下能量弹，约 0.8 秒落地将 700 范围内敌人拉向爆心并连续引爆 6 段，每段造成 <strong>敏捷×50</strong> 并眩晕 0.2 秒，6 段合计 <strong>敏捷×300</strong>。</li>
+<li><strong>无敌玩家形态 · 狼尊时刻（冷却 16 秒）</strong>：后跳并连续左右侧移，向前方倾泻 20 波双线激光，共 40 发。激光射程 1400，每发作用半径 230，造成 <strong>敏捷×35</strong>。同一发对每个敌人只命中一次，单个敌人可被多发命中，实际命中发数取决于站位。</li>
+</ul>
+</details>
+<details class="abstract" id="skill-5" open="open">
+<summary>F · 无敌玩家,启动!　冷却：60秒　20级解锁</summary>
+<p>经过约 1.6 秒变身演出（期间无敌且无法行动），进入 <strong>30 秒</strong>【无敌玩家】强化状态：</p>
+<ul>
+<li>受到的所有伤害<strong>降低 99%</strong>；</li>
+<li>移动速度提升至 <strong>580</strong>，结束后恢复 400；</li>
+<li>Q、W、E、R 全部切换为强化效果，变身完成时立即刷新 Q、W、R 的冷却；</li>
+<li>F 键替换为终结技【奖励关:狼尊时刻】。</li>
+</ul>
+<p>60 秒冷却从启动时开始计算，30 秒变身结束后只需继续等待剩余冷却。</p>
+</details>
+<details class="abstract" id="skill-6" open="open">
+<summary>F（变身） · 奖励关:狼尊时刻　冷却：30秒　仅无敌玩家期间</summary>
+<ul>
+<li><strong>解锁条件</strong>：本次变身期间必须主动施放 Q、W、E、R 各至少一次，顺序不限，E 被动触发不计入。未满足条件时按下会被拦下，不消耗冷却。<strong>每次变身只能释放一次</strong>，刷新冷却也不能重复使用。</li>
+<li><strong>效果</strong>：最远选点 500 码，全程演出约 2.6 秒（期间无法行动）。跃起绕目标点冲锋聚能，对 980 范围内连续轰炸 9 次，每次造成 <strong>敏捷×48</strong>（合计 <strong>敏捷×432</strong>）；随后眩晕 800 范围内敌人 0.5 秒，并对 1340 范围内打出终结一击，造成 <strong>敏捷×192</strong>。全部命中合计 <strong>敏捷×624</strong>。</li>
+</ul>
+</details>
+<h2 id="_5">专属装备</h2>
+<p>银狼没有专属装备。</p>
+<h2 id="omg">OMG 模式</h2>
+<ul>
+<li>Q、W、E、R 进入 OMG 技能池，F 不进入抽选池。</li>
+<li>其他英雄借用银狼技能时，累计施放所选银狼技能 <strong>6 次</strong>（普通 E 被动触发也计 1 次），自动进入 <strong>30 秒</strong>强化状态：已选银狼技能变为强化形态，移动速度 +180，同时获得 <strong>99% 减伤</strong>。强化期间不累计次数，结束后从 0 重新累计；借用者无法使用「奖励关:狼尊时刻」。</li>
+</ul>
+<h2 id="_6">注意事项</h2>
+<ul>
+<li>处于【无敌玩家】状态时<strong>无法存档</strong>，需等变身结束或阵亡解除后再存档。</li>
+<li>强化 W 乱舞期间可能出现掉帧现象。</li>
+<li>技能演出期间无法自由操作，阵亡会立刻中断当前技能并退出变身状态。</li>
+</ul></article><aside class="side"><section class="skills"><h2>技能速查</h2><a href="#skill-1"><em>Q</em><span>怪怪怪味豆<small>16秒 · 3级</small></span></a><a href="#skill-2"><em>W</em><span>超超超大剑<small>16秒 · 10级</small></span></a><a href="#skill-3"><em>E</em><span>平A即是大招／爆爆爆炸蛋<small>16秒（变身主动） · 15级</small></span></a><a href="#skill-4"><em>R</em><span>Shoot属性大爆发／狼尊时刻<small>15秒（变身16秒） · 15级</small></span></a><a href="#skill-5"><em>F</em><span>无敌玩家,启动!<small>60秒 · 20级</small></span></a><a href="#skill-6"><em>F</em><span>（变身）奖励关:狼尊时刻<small>30秒 · 仅无敌玩家期间</small></span></a></section><section class="contents"><h2>本页目录</h2><a href="#_2">怎么玩</a><a href="#_3">基础属性</a><a href="#_4">技能</a><a href="#_5">专属装备</a><a href="#omg">OMG 模式</a><a href="#_6">注意事项</a></section></aside></div></div></main><footer class="frame colophon"><div><span>刀剑物语改图 · 2.62 终章</span><span>修订于 2026-12-26　crt106</span><span>本页访问 <b id="busuanzi_value_page_pv">…</b>　全站访问 <b id="busuanzi_value_site_pv">…</b></span></div><div><a href="https://github.com/crt106/sao-wiki">GitHub</a><a href="/sao-wiki/art/icons.txt">图标署名</a><a href="https://github.com/crt106/sao-wiki/edit/master/docs/heroes/银狼.md">编辑此页</a><a href="#top">回到顶部 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevrons-up mark" aria-hidden="true"><path d="m17 11-5-5-5 5"></path><path d="m17 18-5-5-5 5"></path></svg></a></div></footer><dialog id="finder" aria-label="资料检索"><form class="query" role="search"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search mark" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg><input aria-label="搜索资料" type="search" placeholder="查英雄、技能、装备、楼层或 ID" autocomplete="off"><button type="button" data-close aria-label="关闭"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mark" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button></form><div class="search-modes"><button data-mode="quick" aria-pressed="true">条目与技能</button><button data-mode="full" aria-pressed="false">查全文</button><span id="count" aria-live="polite"></span></div><div class="results"></div></dialog><dialog id="artwork" aria-label="查看原图"><button data-close aria-label="关闭"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mark" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button><img alt=""></dialog><script type="module" src="/sao-wiki/static/Shell.astro_astro_type_script_index_0_lang.2inESRTU.js"></script><script defer src="https://cn.vercount.one/js"></script></body></html>

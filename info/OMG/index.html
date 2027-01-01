@@ -1,0 +1,548 @@
+<!DOCTYPE html><html lang="zh-CN" data-view="ink" data-base="/sao-wiki/"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="OMG 技能乱斗 · 刀剑物语改图 Wiki，查英雄技能、装备获取、合成配方与主线攻略。"><title>OMG 技能乱斗 · 刀剑物语改图 Wiki</title><link rel="icon" href="/sao-wiki/art/crest.svg" type="image/svg+xml"><link rel="preload" as="font" type="font/woff2" href="/sao-wiki/art/sword.woff2" crossorigin="anonymous"><style>@font-face{font-family:Dao;src:url("/sao-wiki/art/sword.woff2") format("woff2");font-display:swap}</style><!-- 在样式计算前应用主题。存储被禁用时仍然可以跟随系统。 --><script>
+  {
+    const root = document.documentElement
+    const local = location.protocol === 'file:' ? new URLSearchParams(location.search) : null
+    function preference(key) {
+      const value = local?.get(key)
+      if (value) return value
+      try {
+        return localStorage.getItem('dao:' + key)
+      } catch {
+        return null
+      }
+    }
+    const mode = preference('theme')
+    const system = window.matchMedia('(prefers-color-scheme: dark)')
+    root.dataset.view = preference('view') === 'paper' ? 'paper' : 'ink'
+    root.dataset.preference = mode === 'light' || mode === 'dark' ? mode : 'system'
+    const apply = () => {
+      root.dataset.theme =
+        root.dataset.preference === 'system' ? (system.matches ? 'dark' : 'light') : root.dataset.preference
+    }
+    apply()
+    system.addEventListener('change', apply)
+    root.addEventListener('dao:theme', apply)
+  }
+</script><link rel="stylesheet" href="/sao-wiki/static/wiki.BAiuAfWf.css"><link rel="stylesheet" href="/sao-wiki/static/_..Bvk7sStv.css"></head><body class="inner" id="top"><a class="skip" href="#main">跳到正文</a><header class="mast"><div class="frame"><a class="brand" href="/sao-wiki/"><svg class="mark game-icon" data-icon="winged-sword" aria-hidden="true" viewBox="0 0 512 512"><path fill="currentColor" d="M246.78 18.656v101.22c7.988.266 16.003.267 24 0V18.655zm-72.155 110.406v30.813h168.313v-30.813c-55.755 12.73-113.104 12.604-168.313 0m-150.28 35.063l9.343 37.594l132.187 8.093l9.406.562l-.655 9.406c-2.594 38.077 5.257 78.673 25.563 112.44l7.625-146.47l-183.47-21.625zm463.186 0l-177.842 20.97l7.187 137.843c16.457-31.775 22.736-68.503 20.375-103.157l-.625-9.405l9.375-.563l132.188-8.093zm-260.624 14.438L216.25 383.188v44.187l44.375 66.53l43.03-65.342l-13-250h-22.53V429.5h-18.688V178.562zM38.186 220.72c3.52 11.234 8.043 23.026 13.345 34.936l104.5-8.562a232 232 0 0 1-.28-19.188zm435.502 0l-117.563 7.186c.172 6.353.077 12.768-.28 19.188l104.5 8.562c5.3-11.91 9.825-23.702 13.342-34.937zm-315.844 45l-97.72 8a439 439 0 0 0 17.782 31.81l84.063-18.28a219 219 0 0 1-4.126-21.53zm196.187 0a219 219 0 0 1-4.092 21.53l84.03 18.28a438 438 0 0 0 17.782-31.81zM167.19 305.25l-78.44 17.063c6.694 9.8 13.67 19.05 20.75 27.468l64.938-26.342a196 196 0 0 1-7.25-18.188zm177.5 0a197 197 0 0 1-7.25 18.188l64.937 26.343c7.08-8.415 14.056-17.666 20.75-27.467l-78.438-17.063z"/></svg>刀剑物语<small>WIKI</small></a><nav id="nav" aria-label="主导航"><a href="/sao-wiki/">首页</a><a href="/sao-wiki/heroes/">英雄图鉴</a><a href="/sao-wiki/items/">物品图鉴</a><a href="/sao-wiki/info/楼层/">楼层攻略</a><a href="/sao-wiki/info/可合成物品/">合成</a><a href="/sao-wiki/info/" aria-current="page">指南</a><a href="/sao-wiki/vote/">投票</a><a href="/sao-wiki/changelogs/">更新</a></nav><div class="tools"><button class="icon-btn" data-open-search aria-label="搜索"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search mark" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg></button><details id="appearance"><summary title="浅色、深色或跟随系统" aria-label="切换主题"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun mark" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon mark" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path></svg><span>主题</span></summary><div role="group" aria-label="页面配色"><button data-theme-option="light"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun mark" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg>浅色<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mark" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></button><button data-theme-option="dark"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon mark" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path></svg>深色<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mark" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></button><button data-theme-option="system"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-monitor mark" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"></rect><line x1="8" x2="16" y1="21" y2="21"></line><line x1="12" x2="12" y1="17" y2="21"></line></svg>跟随系统<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mark" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></button></div></details><button id="view" title="切换绘卷和速查布局"><span class="ink-only"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open mark" aria-hidden="true"><path d="M12 5v16"></path><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"></path></svg>速查</span><span class="paper-only"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gallery-horizontal mark" aria-hidden="true"><path d="M2 3v18"></path><rect width="12" height="18" x="6" y="3" rx="2"></rect><path d="M22 3v18"></path></svg>绘卷</span></button><button class="icon-btn" id="menu" aria-label="菜单" aria-controls="nav" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu mark" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg></button></div></div></header><main id="main"><div class="frame read"><div class="crumb"><a href="/sao-wiki/">首页</a><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right mark" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg><a href="/sao-wiki/info/">玩法指南</a><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right mark" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg><span>OMG 技能乱斗</span></div><div class="heading" id="omg"><div><h1>OMG 技能乱斗</h1></div></div><div class="reading"><article class="prose">
+<p><strong>先选英雄，再给 Q、W、E、R 各选一招。</strong> 例如，想让别的英雄用薇斯纳的剑域，就在 R 轮找「致礼·献予女皇陛下」。选中后要到 <strong>35 级</strong>才能施放。</p>
+<h2 id="start">怎么开启</h2>
+<ol>
+<li>在开局大厅请 <strong>1 号位选兽族以外的种族</strong>。兽族会让全队使用经典界面，这局无法开启 OMG，进图后输入 <code>-ui</code> 也改不了。</li>
+<li>在选择命运的弹窗中，由 1 号位点「命运混沌不堪...」。</li>
+<li>每名真人玩家双击选角区的英雄，再依次完成四轮选卡。<a href="/sao-wiki/info/AI队友/">AI 队友</a>不用参加三选一。</li>
+</ol>
+<h2 id="rules">四轮怎么选</h2>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>轮次</th>
+<th>选中的技能</th>
+<th>何时能用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第一轮</td>
+<td>Q</td>
+<td>3 级</td>
+</tr>
+<tr>
+<td>第二轮</td>
+<td>W</td>
+<td>10 级</td>
+</tr>
+<tr>
+<td>第三轮</td>
+<td>E</td>
+<td>20 级</td>
+</tr>
+<tr>
+<td>第四轮</td>
+<td>R</td>
+<td>35 级</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>每轮三选一，倒计时 60 秒</strong>。到时没选，游戏会从当前三张卡中随机选一张。</li>
+<li><strong>每人四轮合计只有 2 次手动刷新</strong>。刷新只更换当前轮的候选，选完的技能不会重抽。想围绕某个大招配技能，至少留一次给 R 轮。</li>
+<li><strong>技能会被队友选走吗？</strong> 多数英雄的技能只允许一名玩家选取。例如队友先选了桐人的 Q，你后面的轮次就抽不到桐人的 W、E 或 R，但他自己仍能选。表里标「共享」的英雄不受这条限制。</li>
+<li>如果队友抢先选定，或新技能和你已选的招式会被同一条指令触发，游戏会自动换一组候选，不消耗手动刷新次数。</li>
+</ul>
+<p>选到招式不会直接获得原英雄的全部能力。例如 <a href="/sao-wiki/heroes/流萤·末光/">流萤·末光</a>的 W 可以强化 Q，但抽到 R 也不会把 Q 变成俯冲。<a href="/sao-wiki/heroes/薇斯纳/">薇斯纳</a>的 R 可以聚怪，无法单靠这张卡触发风涡。</p>
+<h2 id="pool">选卡表</h2>
+<p><strong>57 名英雄，共 216 个不同技能</strong>。可以按英雄名、技能名或「共享」筛选。点击技能查看原英雄的招式说明，伤害属性和本体专属联动请分开看。横线表示这一轮没有该英雄的卡。</p>
+<p>表格列的是<strong>抽卡轮次</strong>，有些招式在原英雄身上的按键不同。例如冬弥（泳装形态）的「水上烟花」在 W 轮出现，普通模式用 E 施放。「疯狂幻想」有两个来源，同一轮不会占两份抽取机会。</p>
+<div class="scroll-table" data-filter="筛选英雄、招式或共享规则" tabindex="0"><table>
+<thead>
+<tr>
+<th>来源英雄</th>
+<th>Q</th>
+<th>W</th>
+<th>E</th>
+<th>R</th>
+<th>多人选择</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a data-code="N025" href="/sao-wiki/heroes/银狼/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:77.7778% 55.5556%"></i>银狼</a></td>
+<td><a href="/sao-wiki/heroes/银狼/#skill-1">怪怪怪味豆</a></td>
+<td><a href="/sao-wiki/heroes/银狼/#skill-2">超超超大剑</a></td>
+<td><a href="/sao-wiki/heroes/银狼/#skill-3">平A即是大招</a></td>
+<td><a href="/sao-wiki/heroes/银狼/#skill-4">Shoot属性大爆发</a></td>
+<td>共享</td>
+</tr>
+<tr>
+<td><a data-code="HYsn" href="/sao-wiki/heroes/四糸乃/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:55.5556% 11.1111%"></i>四糸乃</a></td>
+<td><a href="/sao-wiki/heroes/四糸乃/#skill-2">冰锥</a></td>
+<td><a href="/sao-wiki/heroes/四糸乃/#skill-3">霜冻铠甲</a></td>
+<td><a href="/sao-wiki/heroes/四糸乃/#skill-4">冰结-万刃穿心</a></td>
+<td><a href="/sao-wiki/heroes/四糸乃/#skill-5">霜冻</a></td>
+<td>共享</td>
+</tr>
+<tr>
+<td><a data-code="HVsn" href="/sao-wiki/heroes/薇斯纳/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:55.5556% 55.5556%"></i>雪宴之锋·薇斯纳</a></td>
+<td><a href="/sao-wiki/heroes/薇斯纳/#skill-2">巡风剑舞</a></td>
+<td><a href="/sao-wiki/heroes/薇斯纳/#skill-3">踏风·碎星</a></td>
+<td>—</td>
+<td><a href="/sao-wiki/heroes/薇斯纳/#skill-5">致礼·献予女皇陛下</a></td>
+<td>共享</td>
+</tr>
+<tr>
+<td><a data-code="HFfl" href="/sao-wiki/heroes/流萤·末光/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:44.4444% 33.3333%"></i>流萤·末光</a></td>
+<td><a href="/sao-wiki/heroes/流萤·末光/#skill-2">指尖星河</a></td>
+<td><a href="/sao-wiki/heroes/流萤·末光/#skill-3">双人合击</a></td>
+<td>—</td>
+<td><a href="/sao-wiki/heroes/流萤·末光/#skill-5">星海终幕</a></td>
+<td>共享</td>
+</tr>
+<tr>
+<td><a data-code="HSdn" href="/sao-wiki/heroes/桑多涅/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:0.0000% 33.3333%"></i>桑多涅</a></td>
+<td><a href="/sao-wiki/heroes/桑多涅/#skill-2">裁定之剑</a></td>
+<td>—</td>
+<td>—</td>
+<td><a href="/sao-wiki/heroes/桑多涅/#skill-5">宏伟谢幕</a></td>
+<td>共享</td>
+</tr>
+<tr>
+<td><a data-code="Hamg" href="/sao-wiki/heroes/封弊者_桐谷和人_桐人/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:100.0000% 11.1111%"></i>桐谷和人（桐人）</a></td>
+<td><a href="/sao-wiki/heroes/封弊者_桐谷和人_桐人/#skill-3">愤怒刺击</a></td>
+<td><a href="/sao-wiki/heroes/封弊者_桐谷和人_桐人/#skill-4">四方斩</a></td>
+<td><a href="/sao-wiki/heroes/封弊者_桐谷和人_桐人/#skill-5">星爆气流斩</a></td>
+<td><a href="/sao-wiki/heroes/封弊者_桐谷和人_桐人/#skill-6">日蚀</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="Ewrd" href="/sao-wiki/heroes/御坂美琴/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:0.0000% 22.2222%"></i>御坂美琴</a></td>
+<td><a href="/sao-wiki/heroes/御坂美琴/#skill-3">电磁球</a></td>
+<td>—</td>
+<td><a href="/sao-wiki/heroes/御坂美琴/#skill-5">超电磁乱流</a></td>
+<td>—</td>
+<td>共享</td>
+</tr>
+<tr>
+<td><a data-code="E06D" href="/sao-wiki/heroes/暗黑红美玲/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:66.6667% 22.2222%"></i>暗黑红美玲</a></td>
+<td><a href="/sao-wiki/heroes/暗黑红美玲/#skill-2">极速拳</a></td>
+<td><a href="/sao-wiki/heroes/暗黑红美玲/#skill-3">隐步</a></td>
+<td><a href="/sao-wiki/heroes/暗黑红美玲/#skill-4">南五三千六百拳</a></td>
+<td><a href="/sao-wiki/heroes/暗黑红美玲/#skill-5">世界修正拳</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="H07H" href="/sao-wiki/heroes/孤独轮回观测者_祸灵梦/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:88.8889% 11.1111%"></i>孤独轮回观测者 · 祸灵梦</a></td>
+<td><a href="/sao-wiki/heroes/孤独轮回观测者_祸灵梦/#skill-1">祸符</a></td>
+<td><a href="/sao-wiki/heroes/孤独轮回观测者_祸灵梦/#skill-2">吞噬魂灵</a></td>
+<td><a href="/sao-wiki/heroes/孤独轮回观测者_祸灵梦/#skill-3">黑雷阴阳玉</a></td>
+<td><a href="/sao-wiki/heroes/孤独轮回观测者_祸灵梦/#skill-4">黄昏·万劫崩坏</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="H07E" href="/sao-wiki/heroes/特莉波卡/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:88.8889% 33.3333%"></i>特莉波卡</a></td>
+<td><a href="/sao-wiki/heroes/特莉波卡/#skill-2">螺旋切割</a></td>
+<td><a href="/sao-wiki/heroes/特莉波卡/#skill-3">收割</a></td>
+<td><a href="/sao-wiki/heroes/特莉波卡/#skill-4">死亡狂镰</a></td>
+<td>—</td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="E06B" href="/sao-wiki/heroes/星川凌云/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:44.4444% 22.2222%"></i>星川凌云</a></td>
+<td><a href="/sao-wiki/heroes/星川凌云/#skill-2">碎骨拳</a></td>
+<td><a href="/sao-wiki/heroes/星川凌云/#skill-3">白骨爪</a></td>
+<td><a href="/sao-wiki/heroes/星川凌云/#skill-4">灭魂一击</a></td>
+<td><a href="/sao-wiki/heroes/星川凌云/#skill-5">战斗暴食</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="Hmbr" href="/sao-wiki/heroes/驯兽师_西莉卡/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:0.0000% 66.6667%"></i>驯兽师 · 西莉卡</a></td>
+<td><a href="/sao-wiki/heroes/驯兽师_西莉卡/#skill-3">龙音</a></td>
+<td><a href="/sao-wiki/heroes/驯兽师_西莉卡/#skill-4">冰冻霜晶</a></td>
+<td><a href="/sao-wiki/heroes/驯兽师_西莉卡/#skill-5">疾风幻蝶</a></td>
+<td><a href="/sao-wiki/heroes/驯兽师_西莉卡/#skill-6">华娜冰晶</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="Hmkg" href="/sao-wiki/heroes/闪光_亚丝娜/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:88.8889% 55.5556%"></i>闪光 · 亚丝娜</a></td>
+<td><a href="/sao-wiki/heroes/闪光_亚丝娜/#skill-3">四倍痛击</a></td>
+<td><a href="/sao-wiki/heroes/闪光_亚丝娜/#skill-4">闪光突刺</a></td>
+<td><a href="/sao-wiki/heroes/闪光_亚丝娜/#skill-5">五星撕裂</a></td>
+<td><a href="/sao-wiki/heroes/闪光_亚丝娜/#skill-6">闪光三十六连击</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="H066" href="/sao-wiki/heroes/哦尼酱_一/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:11.1111% 11.1111%"></i>哦尼酱（一）</a></td>
+<td><a href="/sao-wiki/heroes/哦尼酱_一/#skill-2">幻术冲击</a></td>
+<td><a href="/sao-wiki/heroes/哦尼酱_一/#skill-3">豪火球</a></td>
+<td><a href="/sao-wiki/heroes/哦尼酱_一/#skill-4">天照</a></td>
+<td><a href="/sao-wiki/heroes/哦尼酱_一/#skill-5">须佐怪物</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="H067" href="/sao-wiki/heroes/哦尼酱_二/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:22.2222% 11.1111%"></i>哦尼酱（二）· 斑爷</a></td>
+<td><a href="/sao-wiki/heroes/哦尼酱_二/#skill-1">炎火阵</a></td>
+<td><a href="/sao-wiki/heroes/哦尼酱_二/#skill-2">豪火灭却</a></td>
+<td><a href="/sao-wiki/heroes/哦尼酱_二/#skill-3">天碍震星</a></td>
+<td><a href="/sao-wiki/heroes/哦尼酱_二/#skill-4">须佐能乎</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="Orex" href="/sao-wiki/heroes/优库里伍德/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:33.3333% 0.0000%"></i>优库里伍德</a></td>
+<td><a href="/sao-wiki/heroes/优库里伍德/#skill-2">灵魂献祭</a></td>
+<td><a href="/sao-wiki/heroes/优库里伍德/#skill-3">回魂路者</a></td>
+<td><a href="/sao-wiki/heroes/优库里伍德/#skill-4">死灵之语</a></td>
+<td><a href="/sao-wiki/heroes/优库里伍德/#skill-5">灵魂乡</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="Opgh" href="/sao-wiki/heroes/数字君/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:11.1111% 22.2222%"></i>数字君</a></td>
+<td><a href="/sao-wiki/heroes/数字君/#skill-2">操影术·爆破</a></td>
+<td><a href="/sao-wiki/heroes/数字君/#skill-3">影射·吞噬</a></td>
+<td><a href="/sao-wiki/heroes/数字君/#skill-4">鸟影·疾风腿</a></td>
+<td><a href="/sao-wiki/heroes/数字君/#skill-5">幻象天星</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="Udth" href="/sao-wiki/heroes/一皇/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:11.1111% 0.0000%"></i>一皇</a></td>
+<td><a href="/sao-wiki/heroes/一皇/#skill-2">神行之翼</a></td>
+<td><a href="/sao-wiki/heroes/一皇/#skill-3">神之欢舞</a></td>
+<td><a href="/sao-wiki/heroes/一皇/#skill-4">神速破裂流</a></td>
+<td><a href="/sao-wiki/heroes/一皇/#skill-5">悲鸣欢颂曲</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="Nbbc" href="/sao-wiki/heroes/黄泉/"><i aria-hidden="true" class="sprite fallback" data-initial="黄"></i>黄泉（力量）</a></td>
+<td><a href="/sao-wiki/heroes/黄泉/#skill-2">杀戮之剑</a></td>
+<td><a href="/sao-wiki/heroes/黄泉/#skill-3">黑暗驱散</a></td>
+<td><a href="/sao-wiki/heroes/黄泉/#skill-4">黑暗星爆斩</a></td>
+<td><a href="/sao-wiki/heroes/黄泉/#skill-5">神圣领域</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="Hpb2" href="/sao-wiki/heroes/爱丽丝/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:66.6667% 33.3333%"></i>爱丽丝</a></td>
+<td><a href="/sao-wiki/heroes/爱丽丝/#skill-2">金桂连斩</a></td>
+<td><a href="/sao-wiki/heroes/爱丽丝/#skill-3">圣辉加护</a></td>
+<td><a href="/sao-wiki/heroes/爱丽丝/#skill-4">圣辉意境</a></td>
+<td><a href="/sao-wiki/heroes/爱丽丝/#skill-5">心意·圣辉终焉</a></td>
+<td>共享</td>
+</tr>
+<tr>
+<td><a data-code="O001" href="/sao-wiki/heroes/公会命运之夜_CD/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:77.7778% 0.0000%"></i>公会命运之夜（CD）</a></td>
+<td><a href="/sao-wiki/heroes/公会命运之夜_CD/#skill-2">炎斩</a></td>
+<td><a href="/sao-wiki/heroes/公会命运之夜_CD/#skill-3">影子</a></td>
+<td><a href="/sao-wiki/heroes/公会命运之夜_CD/#skill-4">疯狂幻想</a></td>
+<td><a href="/sao-wiki/heroes/公会命运之夜_CD/#skill-5">狮子之弹</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="Ogld" href="/sao-wiki/heroes/娃娃_Saber/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:77.7778% 11.1111%"></i>娃娃 · Saber</a></td>
+<td><a href="/sao-wiki/heroes/娃娃_Saber/#skill-2">风王结界</a></td>
+<td><a href="/sao-wiki/heroes/娃娃_Saber/#skill-3">对魔力</a></td>
+<td><a href="/sao-wiki/heroes/娃娃_Saber/#skill-4">誓约胜利之剑</a></td>
+<td><a href="/sao-wiki/heroes/娃娃_Saber/#skill-5">遥远的理想乡</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="Hapm" href="/sao-wiki/heroes/杀生丸/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:100.0000% 22.2222%"></i>杀生丸</a></td>
+<td><a href="/sao-wiki/heroes/杀生丸/#skill-1">强力殴击</a></td>
+<td><a href="/sao-wiki/heroes/杀生丸/#skill-2">残月</a></td>
+<td><a href="/sao-wiki/heroes/杀生丸/#skill-3">苍龙破</a></td>
+<td><a href="/sao-wiki/heroes/杀生丸/#skill-4">天生牙结界</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="Osam" href="/sao-wiki/heroes/芙兰朵露_斯卡雷特/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:0.0000% 55.5556%"></i>芙兰朵露·斯卡雷特</a></td>
+<td><a href="/sao-wiki/heroes/芙兰朵露_斯卡雷特/#skill-6">禁弹「Starbow Break」</a></td>
+<td><a href="/sao-wiki/heroes/芙兰朵露_斯卡雷特/#skill-3">禁忌「Four of a Kind」</a></td>
+<td><a href="/sao-wiki/heroes/芙兰朵露_斯卡雷特/#skill-4">禁忌「Kagome Kagome restrict」</a></td>
+<td><a href="/sao-wiki/heroes/芙兰朵露_斯卡雷特/#skill-5">血影杀</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="Hant" href="/sao-wiki/heroes/绝剑_优纪/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:66.6667% 44.4444%"></i>绝剑 · 优纪</a></td>
+<td><a href="/sao-wiki/heroes/绝剑_优纪/#skill-2">流星闪击</a></td>
+<td><a href="/sao-wiki/heroes/绝剑_优纪/#skill-3">武神绝剑</a></td>
+<td><a href="/sao-wiki/heroes/绝剑_优纪/#skill-4">星绝上流斩</a></td>
+<td><a href="/sao-wiki/heroes/绝剑_优纪/#skill-5">圣母圣咏</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="Orkn" href="/sao-wiki/heroes/暗杀者/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:55.5556% 22.2222%"></i>草壁操</a></td>
+<td><a href="/sao-wiki/heroes/暗杀者/#skill-1">秘剑-无形心月</a></td>
+<td><a href="/sao-wiki/heroes/暗杀者/#skill-2">秘剑-无形鬼影</a></td>
+<td><a href="/sao-wiki/heroes/暗杀者/#skill-3">忌剑-奥义-万物破灭</a></td>
+<td><a href="/sao-wiki/heroes/暗杀者/#skill-4">禁术-鬼奥义-妖刀鬼切</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="Othr" href="/sao-wiki/heroes/⑨_琪露诺/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:0.0000% 0.0000%"></i>琪露诺（⑨）</a></td>
+<td><a href="/sao-wiki/heroes/⑨_琪露诺/#skill-2">冻符</a></td>
+<td><a href="/sao-wiki/heroes/⑨_琪露诺/#skill-3">冰符</a></td>
+<td><a href="/sao-wiki/heroes/⑨_琪露诺/#skill-4">雹符</a></td>
+<td><a href="/sao-wiki/heroes/⑨_琪露诺/#skill-5">冰舞</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="Ewar" href="/sao-wiki/heroes/蕾米莉亚_斯卡雷特/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:44.4444% 55.5556%"></i>蕾米莉亚·斯卡雷特</a></td>
+<td><a href="/sao-wiki/heroes/蕾米莉亚_斯卡雷特/#skill-2">神枪</a></td>
+<td><a href="/sao-wiki/heroes/蕾米莉亚_斯卡雷特/#skill-3">运命</a></td>
+<td><a href="/sao-wiki/heroes/蕾米莉亚_斯卡雷特/#skill-4">Heart Break</a></td>
+<td><a href="/sao-wiki/heroes/蕾米莉亚_斯卡雷特/#skill-5">不夜城</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="Efur" href="/sao-wiki/heroes/琪尔玛利亚_M_R/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:100.0000% 33.3333%"></i>琪尔玛利亚（M·R）</a></td>
+<td><a href="/sao-wiki/heroes/琪尔玛利亚_M_R/#skill-2">爆炸特弹</a></td>
+<td><a href="/sao-wiki/heroes/琪尔玛利亚_M_R/#skill-3">猎物</a></td>
+<td><a href="/sao-wiki/heroes/琪尔玛利亚_M_R/#skill-4">双枪射击</a></td>
+<td><a href="/sao-wiki/heroes/琪尔玛利亚_M_R/#skill-5">圆舞射击</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="Ogrh" href="/sao-wiki/heroes/兄控万岁_莉法/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:44.4444% 0.0000%"></i>兄控万岁 · 莉法</a></td>
+<td><a href="/sao-wiki/heroes/兄控万岁_莉法/#skill-2">迷雾之风</a></td>
+<td><a href="/sao-wiki/heroes/兄控万岁_莉法/#skill-3">妖精的空舞</a></td>
+<td><a href="/sao-wiki/heroes/兄控万岁_莉法/#skill-4">幻影剑道</a></td>
+<td><a href="/sao-wiki/heroes/兄控万岁_莉法/#skill-5">无限</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="Hblm" href="/sao-wiki/heroes/斯托蕾亚_魔方/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:22.2222% 22.2222%"></i>斯托蕾亚（魔方）</a></td>
+<td><a href="/sao-wiki/heroes/斯托蕾亚_魔方/#skill-3">跳斩</a></td>
+<td><a href="/sao-wiki/heroes/斯托蕾亚_魔方/#skill-4">暗黑聚能</a></td>
+<td><a href="/sao-wiki/heroes/斯托蕾亚_魔方/#skill-5">幻魔神剑</a></td>
+<td><a href="/sao-wiki/heroes/斯托蕾亚_魔方/#skill-6">开启力量</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="Huth" href="/sao-wiki/heroes/艾基尔/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:100.0000% 44.4444%"></i>艾基尔</a></td>
+<td><a href="/sao-wiki/heroes/艾基尔/#skill-3">收割空间</a></td>
+<td><a href="/sao-wiki/heroes/艾基尔/#skill-4">旋风斧</a></td>
+<td><a href="/sao-wiki/heroes/艾基尔/#skill-5">无限</a></td>
+<td><a href="/sao-wiki/heroes/艾基尔/#skill-6">愤怒之血</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="Hhkl" href="/sao-wiki/heroes/克莱因/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:55.5556% 0.0000%"></i>克莱因</a></td>
+<td><a href="/sao-wiki/heroes/克莱因/#skill-2">狂野旋风</a></td>
+<td><a href="/sao-wiki/heroes/克莱因/#skill-3">幻觉斩</a></td>
+<td><a href="/sao-wiki/heroes/克莱因/#skill-4">太刀逆袭</a></td>
+<td><a href="/sao-wiki/heroes/克莱因/#skill-5">重盔甲</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="H07A" href="/sao-wiki/heroes/克萝伊_莉莉丝忒拉/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:66.6667% 0.0000%"></i>克萝伊·莉莉丝忒拉</a></td>
+<td><a href="/sao-wiki/heroes/克萝伊_莉莉丝忒拉/#skill-2">血痕</a></td>
+<td><a href="/sao-wiki/heroes/克萝伊_莉莉丝忒拉/#skill-3">樱泣</a></td>
+<td><a href="/sao-wiki/heroes/克萝伊_莉莉丝忒拉/#skill-4">残痕迹象</a></td>
+<td><a href="/sao-wiki/heroes/克萝伊_莉莉丝忒拉/#skill-5">无我残影</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="Hvwd" href="/sao-wiki/heroes/筒隐月子/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:33.3333% 44.4444%"></i>筒隐月子</a></td>
+<td><a href="/sao-wiki/heroes/筒隐月子/#skill-2">万华风影剑</a></td>
+<td><a href="/sao-wiki/heroes/筒隐月子/#skill-3">四方斩</a></td>
+<td><a href="/sao-wiki/heroes/筒隐月子/#skill-4">流光影月</a></td>
+<td><a href="/sao-wiki/heroes/筒隐月子/#skill-5">华丽之剑</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="Obla" href="/sao-wiki/heroes/穹_冬弥/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:11.1111% 44.4444%"></i>穹 · 冬弥</a></td>
+<td><a href="/sao-wiki/heroes/穹_冬弥/#skill-2">瞬·扭曲转动</a></td>
+<td><a href="/sao-wiki/heroes/穹_冬弥/#skill-3">失幸之宠</a></td>
+<td><a href="/sao-wiki/heroes/穹_冬弥/#skill-4">无限之剑</a></td>
+<td><a href="/sao-wiki/heroes/穹_冬弥/#skill-5">混乱之心</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="Hdgo" href="/sao-wiki/heroes/冬_夜刀神十香/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:88.8889% 0.0000%"></i>冬 · 夜刀神十香</a></td>
+<td><a href="/sao-wiki/heroes/冬_夜刀神十香/#skill-3">神威裂破</a></td>
+<td><a href="/sao-wiki/heroes/冬_夜刀神十香/#skill-4">神武灵风</a></td>
+<td><a href="/sao-wiki/heroes/冬_夜刀神十香/#skill-5">神裂七重奏</a></td>
+<td><a href="/sao-wiki/heroes/冬_夜刀神十香/#skill-6">神奏乱舞</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="Ekee" href="/sao-wiki/heroes/五河琴里/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:22.2222% 0.0000%"></i>五河琴里 · 柳生</a></td>
+<td><a href="/sao-wiki/heroes/五河琴里/#skill-2">裂炮</a></td>
+<td><a href="/sao-wiki/heroes/五河琴里/#skill-4">灼烂灭绝</a></td>
+<td><a href="/sao-wiki/heroes/五河琴里/#skill-5">裂炮连射</a></td>
+<td><a href="/sao-wiki/heroes/五河琴里/#skill-6">不死火鸟</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="H009" href="/sao-wiki/heroes/穿越时空的少女_椎名真白/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:22.2222% 44.4444%"></i>穿越时空的少女 · 椎名真白</a></td>
+<td><a href="/sao-wiki/heroes/穿越时空的少女_椎名真白/#skill-1">阻击敌方</a></td>
+<td><a href="/sao-wiki/heroes/穿越时空的少女_椎名真白/#skill-2">空中阻击</a></td>
+<td><a href="/sao-wiki/heroes/穿越时空的少女_椎名真白/#skill-3">魔法箭雨</a></td>
+<td><a href="/sao-wiki/heroes/穿越时空的少女_椎名真白/#skill-4">风，消散吧</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="Ofar" href="/sao-wiki/heroes/魔法战争_相羽六/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:33.3333% 66.6667%"></i>魔法战争 · 相羽六</a></td>
+<td><a href="/sao-wiki/heroes/魔法战争_相羽六/#skill-1">魔法回避</a></td>
+<td><a href="/sao-wiki/heroes/魔法战争_相羽六/#skill-2">闪雷连射</a></td>
+<td><a href="/sao-wiki/heroes/魔法战争_相羽六/#skill-3">魔法刻印</a></td>
+<td><a href="/sao-wiki/heroes/魔法战争_相羽六/#skill-4">雷神惩戒</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="Ubal" href="/sao-wiki/heroes/白雪公主_White_Trailer/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:0.0000% 44.4444%"></i>白雪公主（White Trailer）</a></td>
+<td><a href="/sao-wiki/heroes/白雪公主_White_Trailer/#skill-1">白雪之剑</a></td>
+<td><a href="/sao-wiki/heroes/白雪公主_White_Trailer/#skill-2">冰雪舞动</a></td>
+<td><a href="/sao-wiki/heroes/白雪公主_White_Trailer/#skill-3">冰冻跳跃</a></td>
+<td><a href="/sao-wiki/heroes/白雪公主_White_Trailer/#skill-4">雪之宝剑</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="H088" href="/sao-wiki/heroes/梦梦_贝莉雅_戴比路克/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:11.1111% 33.3333%"></i>梦梦（贝莉雅·戴比路克）</a></td>
+<td><a href="/sao-wiki/heroes/梦梦_贝莉雅_戴比路克/#skill-2">生长冲击</a></td>
+<td><a href="/sao-wiki/heroes/梦梦_贝莉雅_戴比路克/#skill-3">生命禁锢</a></td>
+<td><a href="/sao-wiki/heroes/梦梦_贝莉雅_戴比路克/#skill-4">羽翼飞行</a></td>
+<td><a href="/sao-wiki/heroes/梦梦_贝莉雅_戴比路克/#skill-5">生长爆发</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="Umal" href="/sao-wiki/heroes/朱雀院椿/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:88.8889% 22.2222%"></i>朱雀院椿</a></td>
+<td><a href="/sao-wiki/heroes/朱雀院椿/#skill-1">敌意感知</a></td>
+<td><a href="/sao-wiki/heroes/朱雀院椿/#skill-2">致命磕刀</a></td>
+<td><a href="/sao-wiki/heroes/朱雀院椿/#skill-3">疯狂幻想</a></td>
+<td><a href="/sao-wiki/heroes/朱雀院椿/#skill-4">惩戒·圣火</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="E06I" href="/sao-wiki/heroes/谏山黄泉/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:66.6667% 55.5556%"></i>谏山黄泉</a></td>
+<td><a href="/sao-wiki/heroes/谏山黄泉/#skill-2">怨魂瞬斩</a></td>
+<td><a href="/sao-wiki/heroes/谏山黄泉/#skill-3">死亡切割</a></td>
+<td><a href="/sao-wiki/heroes/谏山黄泉/#skill-4">乱红莲</a></td>
+<td><a href="/sao-wiki/heroes/谏山黄泉/#skill-5">谏山刀法</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="O01Y" href="/sao-wiki/heroes/雷电_忘川守_芽衣_刺客/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:100.0000% 55.5556%"></i>雷电·忘川守·芽衣（黄泉）</a></td>
+<td><a href="/sao-wiki/heroes/雷电_忘川守_芽衣_刺客/#skill-1">三途枯榷</a></td>
+<td><a href="/sao-wiki/heroes/雷电_忘川守_芽衣_刺客/#skill-2">四相断我</a></td>
+<td><a href="/sao-wiki/heroes/雷电_忘川守_芽衣_刺客/#skill-3">红叶时雨·万倾一空</a></td>
+<td><a href="/sao-wiki/heroes/雷电_忘川守_芽衣_刺客/#skill-4">残梦尽染·一刀缭断</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="Emfr" href="/sao-wiki/heroes/黑猫酱_五更琉璃/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:44.4444% 66.6667%"></i>黑猫酱（五更琉璃）</a></td>
+<td><a href="/sao-wiki/heroes/黑猫酱_五更琉璃/#skill-1">魔主之手</a></td>
+<td><a href="/sao-wiki/heroes/黑猫酱_五更琉璃/#skill-2">惩戒神枪</a></td>
+<td><a href="/sao-wiki/heroes/黑猫酱_五更琉璃/#skill-3">黑色之羽</a></td>
+<td><a href="/sao-wiki/heroes/黑猫酱_五更琉璃/#skill-4">黑色境界</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="E05N" href="/sao-wiki/heroes/喵露朵露薇/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:44.4444% 11.1111%"></i>喵露朵露薇</a></td>
+<td><a href="/sao-wiki/heroes/喵露朵露薇/#skill-2">咸鱼突刺</a></td>
+<td><a href="/sao-wiki/heroes/喵露朵露薇/#skill-3">咸鱼喵喵</a></td>
+<td><a href="/sao-wiki/heroes/喵露朵露薇/#skill-4">咸鱼光辉</a></td>
+<td><a href="/sao-wiki/heroes/喵露朵露薇/#skill-5">莉笼</a></td>
+<td>共享</td>
+</tr>
+<tr>
+<td><a data-code="H06H" href="/sao-wiki/heroes/喵可莉/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:33.3333% 11.1111%"></i>喵可莉</a></td>
+<td><a href="/sao-wiki/heroes/喵可莉/#skill-2">背刺</a></td>
+<td>—</td>
+<td><a href="/sao-wiki/heroes/喵可莉/#skill-4">连环背刺</a></td>
+<td><a href="/sao-wiki/heroes/喵可莉/#skill-5">血红之眼</a></td>
+<td>共享</td>
+</tr>
+<tr>
+<td><a data-code="H06J" href="/sao-wiki/heroes/莉伊/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:11.1111% 55.5556%"></i>莉伊</a></td>
+<td><a href="/sao-wiki/heroes/莉伊/#skill-2">时空刻印</a></td>
+<td><a href="/sao-wiki/heroes/莉伊/#skill-3">时空禁锢</a></td>
+<td><a href="/sao-wiki/heroes/莉伊/#skill-4">魔法绞杀</a></td>
+<td><a href="/sao-wiki/heroes/莉伊/#skill-5">永恒的坚持</a></td>
+<td>共享</td>
+</tr>
+<tr>
+<td><a data-code="H06C" href="/sao-wiki/heroes/缇娜/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:88.8889% 44.4444%"></i>缇娜</a></td>
+<td><a href="/sao-wiki/heroes/缇娜/#skill-2">十二连射／秒狙</a></td>
+<td><a href="/sao-wiki/heroes/缇娜/#skill-3">双枪扫射／穿甲弹</a></td>
+<td><a href="/sao-wiki/heroes/缇娜/#skill-4">高爆手雷／闪光弹</a></td>
+<td><a href="/sao-wiki/heroes/缇娜/#skill-5">火力覆盖／掩体跳狙</a></td>
+<td>共享</td>
+</tr>
+<tr>
+<td><a data-code="Hpal" href="/sao-wiki/heroes/加速世界_黑雪姬/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:0.0000% 11.1111%"></i>加速世界 · 黑雪姬</a></td>
+<td><a href="/sao-wiki/heroes/加速世界_黑雪姬/#skill-2">空间模拟</a></td>
+<td><a href="/sao-wiki/heroes/加速世界_黑雪姬/#skill-3">模仿数据</a></td>
+<td><a href="/sao-wiki/heroes/加速世界_黑雪姬/#skill-4">模拟空间2</a></td>
+<td><a href="/sao-wiki/heroes/加速世界_黑雪姬/#skill-5">黑色蝴蝶</a></td>
+<td>共享</td>
+</tr>
+<tr>
+<td><a data-code="Udre" href="/sao-wiki/heroes/葛林瑟鲁妲/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:33.3333% 55.5556%"></i>葛林瑟鲁妲</a></td>
+<td><a href="/sao-wiki/heroes/葛林瑟鲁妲/#skill-3">盾击</a></td>
+<td><a href="/sao-wiki/heroes/葛林瑟鲁妲/#skill-4">勇风之息</a></td>
+<td><a href="/sao-wiki/heroes/葛林瑟鲁妲/#skill-5">圣光十字剑</a></td>
+<td><a href="/sao-wiki/heroes/葛林瑟鲁妲/#skill-6">勇往直前</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="H08A" href="/sao-wiki/heroes/魅影十字军/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:11.1111% 66.6667%"></i>魅影十字军</a></td>
+<td><a href="/sao-wiki/heroes/魅影十字军/#skill-2">战炎之怒</a></td>
+<td><a href="/sao-wiki/heroes/魅影十字军/#skill-3">不朽之辉</a></td>
+<td><a href="/sao-wiki/heroes/魅影十字军/#skill-4">雷霆震怒</a></td>
+<td><a href="/sao-wiki/heroes/魅影十字军/#skill-5">一段剑舞：执鞘</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="Hpb1" href="/sao-wiki/heroes/天堂/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:66.6667% 11.1111%"></i>天堂</a></td>
+<td><a href="/sao-wiki/heroes/天堂/#skill-2">魔法精灵</a></td>
+<td><a href="/sao-wiki/heroes/天堂/#skill-3">破坏光线</a></td>
+<td><a href="/sao-wiki/heroes/天堂/#skill-4">魔法激光</a></td>
+<td><a href="/sao-wiki/heroes/天堂/#skill-5">你的名字</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="Edem" href="/sao-wiki/heroes/未来初音/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:77.7778% 22.2222%"></i>未来初音</a></td>
+<td><a href="/sao-wiki/heroes/未来初音/#skill-1">大葱敲击</a></td>
+<td><a href="/sao-wiki/heroes/未来初音/#skill-2">歌之扩散</a></td>
+<td><a href="/sao-wiki/heroes/未来初音/#skill-3">世界之音</a></td>
+<td><a href="/sao-wiki/heroes/未来初音/#skill-4">钟声回响</a></td>
+<td>独占</td>
+</tr>
+<tr>
+<td><a data-code="Otch" href="/sao-wiki/heroes/灼眼的夏娜/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:55.5556% 33.3333%"></i>灼眼的夏娜</a></td>
+<td><a href="/sao-wiki/heroes/灼眼的夏娜/#skill-3">贽殿遮那</a></td>
+<td><a href="/sao-wiki/heroes/灼眼的夏娜/#skill-4">火雾战士</a></td>
+<td><a href="/sao-wiki/heroes/灼眼的夏娜/#skill-5">天破壤碎</a></td>
+<td><a href="/sao-wiki/heroes/灼眼的夏娜/#skill-6">断罪</a></td>
+<td>共享</td>
+</tr>
+<tr>
+<td><a data-code="Oshd" href="/sao-wiki/heroes/冬弥_泳装形态/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:100.0000% 0.0000%"></i>冬弥（泳装形态）</a></td>
+<td>—</td>
+<td><a href="/sao-wiki/heroes/冬弥_泳装形态/#skill-4">水上烟花</a></td>
+<td>—</td>
+<td>—</td>
+<td>独占</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="save">存档和续玩</h2>
+<p>等所有真人都选完四轮再<a href="/sao-wiki/info/存档与读档/">保存进度</a>。下一局按原座位进入，先由 1 号位选 OMG，<strong>在双击英雄之前</strong>用 <code>-loadcheck</code> 检查，再输入 <code>-load</code>。读档会恢复已经选好的技能。普通模式和 OMG 的存档不能互相载入。</p>
+<p>想用<a href="/sao-wiki/items/武器/IT66_静潮法典/#spells">静潮法典</a>的增伤和回蓝，记得对照它的适用表。能抽到的耗蓝技能里，只有部分招式能触发。</p></article><aside class="side"><section class="contents"><h2>本页目录</h2><a href="#start">怎么开启</a><a href="#rules">四轮怎么选</a><a href="#pool">选卡表</a><a href="#save">存档和续玩</a></section><section class="references"><h2>提到此条目的页面</h2><a href="/sao-wiki/heroes/流萤·末光/">流萤·末光</a><a href="/sao-wiki/heroes/薇斯纳/">雪宴之锋·薇斯纳</a></section></aside></div></div></main><footer class="frame colophon"><div><span>刀剑物语改图 · 2.62 终章</span><span>修订于 2027-01-01　crt106</span><span>本页访问 <b id="busuanzi_value_page_pv">…</b>　全站访问 <b id="busuanzi_value_site_pv">…</b></span></div><div><a href="https://github.com/crt106/sao-wiki">GitHub</a><a href="/sao-wiki/art/icons.txt">图标署名</a><a href="https://github.com/crt106/sao-wiki/edit/master/docs/info/OMG.md">编辑此页</a><a href="#top">回到顶部 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevrons-up mark" aria-hidden="true"><path d="m17 11-5-5-5 5"></path><path d="m17 18-5-5-5 5"></path></svg></a></div></footer><dialog id="finder" aria-label="资料检索"><form class="query" role="search"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search mark" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg><input aria-label="搜索资料" type="search" placeholder="查英雄、技能、装备、楼层或 ID" autocomplete="off"><button type="button" data-close aria-label="关闭"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mark" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button></form><div class="search-modes"><button data-mode="quick" aria-pressed="true">条目与技能</button><button data-mode="full" aria-pressed="false">查全文</button><span id="count" aria-live="polite"></span></div><div class="results"></div></dialog><dialog id="artwork" aria-label="查看原图"><button data-close aria-label="关闭"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mark" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button><img alt=""></dialog><script type="module" src="/sao-wiki/static/Shell.astro_astro_type_script_index_0_lang.2inESRTU.js"></script><script defer src="https://cn.vercount.one/js"></script></body></html>

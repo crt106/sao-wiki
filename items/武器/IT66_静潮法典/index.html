@@ -1,0 +1,128 @@
+<!DOCTYPE html><html lang="zh-CN" data-view="ink" data-base="/sao-wiki/"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="静潮法典 · 刀剑物语改图 Wiki，查英雄技能、装备获取、合成配方与主线攻略。"><title>静潮法典 · 刀剑物语改图 Wiki</title><link rel="icon" href="/sao-wiki/art/crest.svg" type="image/svg+xml"><link rel="preload" as="font" type="font/woff2" href="/sao-wiki/art/sword.woff2" crossorigin="anonymous"><style>@font-face{font-family:Dao;src:url("/sao-wiki/art/sword.woff2") format("woff2");font-display:swap}</style><!-- 在样式计算前应用主题。存储被禁用时仍然可以跟随系统。 --><script>
+  {
+    const root = document.documentElement
+    const local = location.protocol === 'file:' ? new URLSearchParams(location.search) : null
+    function preference(key) {
+      const value = local?.get(key)
+      if (value) return value
+      try {
+        return localStorage.getItem('dao:' + key)
+      } catch {
+        return null
+      }
+    }
+    const mode = preference('theme')
+    const system = window.matchMedia('(prefers-color-scheme: dark)')
+    root.dataset.view = preference('view') === 'paper' ? 'paper' : 'ink'
+    root.dataset.preference = mode === 'light' || mode === 'dark' ? mode : 'system'
+    const apply = () => {
+      root.dataset.theme =
+        root.dataset.preference === 'system' ? (system.matches ? 'dark' : 'light') : root.dataset.preference
+    }
+    apply()
+    system.addEventListener('change', apply)
+    root.addEventListener('dao:theme', apply)
+  }
+</script><link rel="stylesheet" href="/sao-wiki/static/wiki.BAiuAfWf.css"><link rel="stylesheet" href="/sao-wiki/static/_..Bvk7sStv.css"></head><body class="inner" id="top"><a class="skip" href="#main">跳到正文</a><header class="mast"><div class="frame"><a class="brand" href="/sao-wiki/"><svg class="mark game-icon" data-icon="winged-sword" aria-hidden="true" viewBox="0 0 512 512"><path fill="currentColor" d="M246.78 18.656v101.22c7.988.266 16.003.267 24 0V18.655zm-72.155 110.406v30.813h168.313v-30.813c-55.755 12.73-113.104 12.604-168.313 0m-150.28 35.063l9.343 37.594l132.187 8.093l9.406.562l-.655 9.406c-2.594 38.077 5.257 78.673 25.563 112.44l7.625-146.47l-183.47-21.625zm463.186 0l-177.842 20.97l7.187 137.843c16.457-31.775 22.736-68.503 20.375-103.157l-.625-9.405l9.375-.563l132.188-8.093zm-260.624 14.438L216.25 383.188v44.187l44.375 66.53l43.03-65.342l-13-250h-22.53V429.5h-18.688V178.562zM38.186 220.72c3.52 11.234 8.043 23.026 13.345 34.936l104.5-8.562a232 232 0 0 1-.28-19.188zm435.502 0l-117.563 7.186c.172 6.353.077 12.768-.28 19.188l104.5 8.562c5.3-11.91 9.825-23.702 13.342-34.937zm-315.844 45l-97.72 8a439 439 0 0 0 17.782 31.81l84.063-18.28a219 219 0 0 1-4.126-21.53zm196.187 0a219 219 0 0 1-4.092 21.53l84.03 18.28a438 438 0 0 0 17.782-31.81zM167.19 305.25l-78.44 17.063c6.694 9.8 13.67 19.05 20.75 27.468l64.938-26.342a196 196 0 0 1-7.25-18.188zm177.5 0a197 197 0 0 1-7.25 18.188l64.937 26.343c7.08-8.415 14.056-17.666 20.75-27.467l-78.438-17.063z"/></svg>刀剑物语<small>WIKI</small></a><nav id="nav" aria-label="主导航"><a href="/sao-wiki/">首页</a><a href="/sao-wiki/heroes/">英雄图鉴</a><a href="/sao-wiki/items/" aria-current="page">物品图鉴</a><a href="/sao-wiki/info/楼层/">楼层攻略</a><a href="/sao-wiki/info/可合成物品/">合成</a><a href="/sao-wiki/info/">指南</a><a href="/sao-wiki/vote/">投票</a><a href="/sao-wiki/changelogs/">更新</a></nav><div class="tools"><button class="icon-btn" data-open-search aria-label="搜索"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search mark" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg></button><details id="appearance"><summary title="浅色、深色或跟随系统" aria-label="切换主题"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun mark" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon mark" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path></svg><span>主题</span></summary><div role="group" aria-label="页面配色"><button data-theme-option="light"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun mark" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg>浅色<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mark" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></button><button data-theme-option="dark"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon mark" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path></svg>深色<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mark" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></button><button data-theme-option="system"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-monitor mark" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"></rect><line x1="8" x2="16" y1="21" y2="21"></line><line x1="12" x2="12" y1="17" y2="21"></line></svg>跟随系统<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mark" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></button></div></details><button id="view" title="切换绘卷和速查布局"><span class="ink-only"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open mark" aria-hidden="true"><path d="M12 5v16"></path><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"></path></svg>速查</span><span class="paper-only"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gallery-horizontal mark" aria-hidden="true"><path d="M2 3v18"></path><rect width="12" height="18" x="6" y="3" rx="2"></rect><path d="M22 3v18"></path></svg>绘卷</span></button><button class="icon-btn" id="menu" aria-label="菜单" aria-controls="nav" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu mark" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg></button></div></div></header><main id="main"><div class="frame read"><div class="crumb"><a href="/sao-wiki/">首页</a><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right mark" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg><a href="/sao-wiki/items/">物品图鉴</a><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right mark" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg><a href="/sao-wiki/items/武器/">武器</a><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right mark" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg><span>静潮法典</span></div><div class="heading" id="_1"><img class="sprite" src="/sao-wiki/art/items/IT66.webp" loading="lazy" width="64" height="64" alt=""><div><h1>静潮法典</h1><div class="titleline entry-subtitle"><span>武器</span><span class="entry-id">物品 ID <code class="rawcode">IT66</code></span></div></div><span class="quality">传说</span></div><div class="recipe"><div class="formula"><a href="/sao-wiki/items/武器/I0JB_噩梦之杖·提升/"><img class="sprite" src="/sao-wiki/art/items/I0JB.webp" loading="lazy" width="64" height="64" alt=""><span>噩梦之杖·提升</span></a><i>＋</i><a href="/sao-wiki/items/装备道具/I0L0_骨基护手/"><i class="sprite fallback" style aria-hidden="true">装</i><span>骨基护手</span></a><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right mark" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg><a href="/sao-wiki/items/武器/IT66_静潮法典/" class="product"><img class="sprite" src="/sao-wiki/art/items/IT66.webp" loading="lazy" width="64" height="64" alt="">静潮法典</a></div><small><a href="/sao-wiki/info/可合成物品/#trial-forge">实验装备与前置升级 · 查看配方表</a>　43 层</small></div><div class="reading"><article class="prose">
+<p><strong>分类</strong>：武器 · <strong>品质</strong>：传说 · 2.62 实验装备</p>
+<p><strong>打造前先看下表</strong>。只有这 10 名英雄的部分耗蓝技能能触发静潮。OMG 也看你实际持有的招式。没有表内技能时，只能获得装备属性。</p>
+<h2 id="spells">适用招式</h2>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>英雄</th>
+<th>可触发的技能</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a data-code="HYsn" href="/sao-wiki/heroes/四糸乃/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:55.5556% 11.1111%"></i>四糸乃</a></td>
+<td>Q、E、R</td>
+</tr>
+<tr>
+<td><a data-code="H07E" href="/sao-wiki/heroes/特莉波卡/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:88.8889% 33.3333%"></i>特莉波卡</a></td>
+<td>Q、W、E</td>
+</tr>
+<tr>
+<td><a data-code="Emfr" href="/sao-wiki/heroes/黑猫酱_五更琉璃/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:44.4444% 66.6667%"></i>黑猫</a></td>
+<td>主动 W、E、R</td>
+</tr>
+<tr>
+<td><a data-code="Obla" href="/sao-wiki/heroes/穹_冬弥/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:11.1111% 44.4444%"></i>穹</a></td>
+<td>Q、E</td>
+</tr>
+<tr>
+<td><a data-code="E06B" href="/sao-wiki/heroes/星川凌云/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:44.4444% 22.2222%"></i>星川凌云</a></td>
+<td>F</td>
+</tr>
+<tr>
+<td><a data-code="O01Y" href="/sao-wiki/heroes/雷电_忘川守_芽衣_刺客/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:100.0000% 55.5556%"></i>雷电·忘川守·芽衣</a></td>
+<td>Q、W、R</td>
+</tr>
+<tr>
+<td><a data-code="Ogrh" href="/sao-wiki/heroes/兄控万岁_莉法/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:44.4444% 0.0000%"></i>莉法</a></td>
+<td>W、E</td>
+</tr>
+<tr>
+<td><a data-code="Ewar" href="/sao-wiki/heroes/蕾米莉亚_斯卡雷特/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:44.4444% 55.5556%"></i>蕾米莉亚</a></td>
+<td>E、R、F</td>
+</tr>
+<tr>
+<td><a data-code="Ekee" href="/sao-wiki/heroes/五河琴里/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:22.2222% 0.0000%"></i>五河琴里</a></td>
+<td>Q、W、E</td>
+</tr>
+<tr>
+<td><a data-code="Ewrd" href="/sao-wiki/heroes/御坂美琴/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:0.0000% 22.2222%"></i>御坂美琴</a></td>
+<td>Q、W、E、R</td>
+</tr>
+</tbody>
+</table></div>
+<p>物品、召唤物和普通攻击不触发静潮。输入 <code>-cxitem</code> 也能查看适用招式。</p>
+<h2 id="_2">属性</h2>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>属性</th>
+<th style="text-align: right;">数值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>攻击力</td>
+<td style="text-align: right;">+8,500</td>
+</tr>
+<tr>
+<td>力量</td>
+<td style="text-align: right;">+120</td>
+</tr>
+<tr>
+<td>敏捷</td>
+<td style="text-align: right;">+200</td>
+</tr>
+<tr>
+<td>智力</td>
+<td style="text-align: right;">+450</td>
+</tr>
+<tr>
+<td>生命值</td>
+<td style="text-align: right;">+20,000</td>
+</tr>
+<tr>
+<td>护甲</td>
+<td style="text-align: right;">+50</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="_3">静潮涌流</h2>
+<p>打中敌人、挨打后的 6 秒内，或身上有「禁止逃离」状态时，都算交战。在城里对空地放技能不会进入战斗。</p>
+<ol>
+<li><strong>蓄力</strong>　交战时，连续 <strong>2 秒</strong>不放上表中的伤害技能即可就绪。辅助技能不打断蓄力，冷却期间也能蓄力。</li>
+<li><strong>锁定</strong>　就绪后施放上表中的技能并实际耗蓝。<strong>5 秒内</strong>打出伤害，就会锁定第一个受伤的敌人，同时开始 <strong>8 秒</strong>冷却。范围技也只锁一个。</li>
+<li><strong>增伤</strong>　从首次命中算起，<strong>3 秒内</strong>这次施法对锁定目标的伤害提高 <strong>30%</strong>。多段伤害共用上限，最多追加 <strong>智力×60＋面板平均攻击力×1.2</strong>。</li>
+</ol>
+<p>例如智力 1,000、平均攻击力 10,000 时，这次施法的额外伤害上限是 <strong>72,000</strong>。第一段若已追加 30,000，剩下的各段合计最多再追加 42,000。</p>
+<h2 id="_4">潮汐返流</h2>
+<p>锁定敌人时，立即返还这次施法耗蓝的 <strong>20%</strong>，每次施法只返一次。未命中不会返蓝，也不会启动 8 秒冷却。再次施放同一招不会延续上一轮增伤。卸下法典会清空蓄力和剩余额度。</p>
+<h2 id="_5">获取方式</h2>
+<p>主线传送解锁 <strong>43 层</strong>后，按<a href="/sao-wiki/info/可合成物品/#trial-forge">实验装备配方</a>用宠物「小可爱」或雇佣兵「一只猫」的打造（T）合成。如果拿到的是<a href="/sao-wiki/items/武器/I0JA_噩梦之杖/">普通噩梦之杖</a>，先用<a href="/sao-wiki/items/素材/I0B3_36.37层黑暗的装饰物/">黑暗的装饰物</a>将它升级。</p>
+<p>需要主英雄实际携带，无法用<a href="/sao-wiki/items/消耗物品/I0QE_炼化之手/">炼化之手</a>炼化。</p></article><aside class="side"><section class="contents"><h2>本页目录</h2><a href="#spells">适用招式</a><a href="#_2">属性</a><a href="#_3">静潮涌流</a><a href="#_4">潮汐返流</a><a href="#_5">获取方式</a></section><section class="references"><h2>提到此条目的页面</h2><a href="/sao-wiki/info/可合成物品/">可合成物品</a><a href="/sao-wiki/items/武器/I0JB_噩梦之杖·提升/">噩梦之杖·提升</a></section></aside></div></div></main><footer class="frame colophon"><div><span>刀剑物语改图 · 2.62 终章</span><span>修订于 2027-01-01　crt106</span><span>本页访问 <b id="busuanzi_value_page_pv">…</b>　全站访问 <b id="busuanzi_value_site_pv">…</b></span></div><div><a href="https://github.com/crt106/sao-wiki">GitHub</a><a href="/sao-wiki/art/icons.txt">图标署名</a><a href="https://github.com/crt106/sao-wiki/edit/master/docs/items/武器/IT66_静潮法典.md">编辑此页</a><a href="#top">回到顶部 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevrons-up mark" aria-hidden="true"><path d="m17 11-5-5-5 5"></path><path d="m17 18-5-5-5 5"></path></svg></a></div></footer><dialog id="finder" aria-label="资料检索"><form class="query" role="search"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search mark" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg><input aria-label="搜索资料" type="search" placeholder="查英雄、技能、装备、楼层或 ID" autocomplete="off"><button type="button" data-close aria-label="关闭"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mark" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button></form><div class="search-modes"><button data-mode="quick" aria-pressed="true">条目与技能</button><button data-mode="full" aria-pressed="false">查全文</button><span id="count" aria-live="polite"></span></div><div class="results"></div></dialog><dialog id="artwork" aria-label="查看原图"><button data-close aria-label="关闭"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mark" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button><img alt=""></dialog><script type="module" src="/sao-wiki/static/Shell.astro_astro_type_script_index_0_lang.2inESRTU.js"></script><script defer src="https://cn.vercount.one/js"></script></body></html>

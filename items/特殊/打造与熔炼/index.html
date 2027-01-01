@@ -1,0 +1,433 @@
+<!DOCTYPE html><html lang="zh-CN" data-view="ink" data-base="/sao-wiki/"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="打造与熔炼 · 刀剑物语改图 Wiki，查英雄技能、装备获取、合成配方与主线攻略。"><title>打造与熔炼 · 刀剑物语改图 Wiki</title><link rel="icon" href="/sao-wiki/art/crest.svg" type="image/svg+xml"><link rel="preload" as="font" type="font/woff2" href="/sao-wiki/art/sword.woff2" crossorigin="anonymous"><style>@font-face{font-family:Dao;src:url("/sao-wiki/art/sword.woff2") format("woff2");font-display:swap}</style><!-- 在样式计算前应用主题。存储被禁用时仍然可以跟随系统。 --><script>
+  {
+    const root = document.documentElement
+    const local = location.protocol === 'file:' ? new URLSearchParams(location.search) : null
+    function preference(key) {
+      const value = local?.get(key)
+      if (value) return value
+      try {
+        return localStorage.getItem('dao:' + key)
+      } catch {
+        return null
+      }
+    }
+    const mode = preference('theme')
+    const system = window.matchMedia('(prefers-color-scheme: dark)')
+    root.dataset.view = preference('view') === 'paper' ? 'paper' : 'ink'
+    root.dataset.preference = mode === 'light' || mode === 'dark' ? mode : 'system'
+    const apply = () => {
+      root.dataset.theme =
+        root.dataset.preference === 'system' ? (system.matches ? 'dark' : 'light') : root.dataset.preference
+    }
+    apply()
+    system.addEventListener('change', apply)
+    root.addEventListener('dao:theme', apply)
+  }
+</script><link rel="stylesheet" href="/sao-wiki/static/wiki.BAiuAfWf.css"><link rel="stylesheet" href="/sao-wiki/static/_..Bvk7sStv.css"></head><body class="inner" id="top"><a class="skip" href="#main">跳到正文</a><header class="mast"><div class="frame"><a class="brand" href="/sao-wiki/"><svg class="mark game-icon" data-icon="winged-sword" aria-hidden="true" viewBox="0 0 512 512"><path fill="currentColor" d="M246.78 18.656v101.22c7.988.266 16.003.267 24 0V18.655zm-72.155 110.406v30.813h168.313v-30.813c-55.755 12.73-113.104 12.604-168.313 0m-150.28 35.063l9.343 37.594l132.187 8.093l9.406.562l-.655 9.406c-2.594 38.077 5.257 78.673 25.563 112.44l7.625-146.47l-183.47-21.625zm463.186 0l-177.842 20.97l7.187 137.843c16.457-31.775 22.736-68.503 20.375-103.157l-.625-9.405l9.375-.563l132.188-8.093zm-260.624 14.438L216.25 383.188v44.187l44.375 66.53l43.03-65.342l-13-250h-22.53V429.5h-18.688V178.562zM38.186 220.72c3.52 11.234 8.043 23.026 13.345 34.936l104.5-8.562a232 232 0 0 1-.28-19.188zm435.502 0l-117.563 7.186c.172 6.353.077 12.768-.28 19.188l104.5 8.562c5.3-11.91 9.825-23.702 13.342-34.937zm-315.844 45l-97.72 8a439 439 0 0 0 17.782 31.81l84.063-18.28a219 219 0 0 1-4.126-21.53zm196.187 0a219 219 0 0 1-4.092 21.53l84.03 18.28a438 438 0 0 0 17.782-31.81zM167.19 305.25l-78.44 17.063c6.694 9.8 13.67 19.05 20.75 27.468l64.938-26.342a196 196 0 0 1-7.25-18.188zm177.5 0a197 197 0 0 1-7.25 18.188l64.937 26.343c7.08-8.415 14.056-17.666 20.75-27.467l-78.438-17.063z"/></svg>刀剑物语<small>WIKI</small></a><nav id="nav" aria-label="主导航"><a href="/sao-wiki/">首页</a><a href="/sao-wiki/heroes/">英雄图鉴</a><a href="/sao-wiki/items/" aria-current="page">物品图鉴</a><a href="/sao-wiki/info/楼层/">楼层攻略</a><a href="/sao-wiki/info/可合成物品/">合成</a><a href="/sao-wiki/info/">指南</a><a href="/sao-wiki/vote/">投票</a><a href="/sao-wiki/changelogs/">更新</a></nav><div class="tools"><button class="icon-btn" data-open-search aria-label="搜索"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search mark" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg></button><details id="appearance"><summary title="浅色、深色或跟随系统" aria-label="切换主题"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun mark" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon mark" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path></svg><span>主题</span></summary><div role="group" aria-label="页面配色"><button data-theme-option="light"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun mark" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg>浅色<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mark" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></button><button data-theme-option="dark"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon mark" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path></svg>深色<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mark" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></button><button data-theme-option="system"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-monitor mark" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"></rect><line x1="8" x2="16" y1="21" y2="21"></line><line x1="12" x2="12" y1="17" y2="21"></line></svg>跟随系统<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mark" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></button></div></details><button id="view" title="切换绘卷和速查布局"><span class="ink-only"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open mark" aria-hidden="true"><path d="M12 5v16"></path><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"></path></svg>速查</span><span class="paper-only"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gallery-horizontal mark" aria-hidden="true"><path d="M2 3v18"></path><rect width="12" height="18" x="6" y="3" rx="2"></rect><path d="M22 3v18"></path></svg>绘卷</span></button><button class="icon-btn" id="menu" aria-label="菜单" aria-controls="nav" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu mark" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg></button></div></div></header><main id="main"><div class="frame read"><div class="crumb"><a href="/sao-wiki/">首页</a><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right mark" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg><a href="/sao-wiki/items/">物品图鉴</a><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right mark" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg><a href="/sao-wiki/items/特殊/">特殊</a><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right mark" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg><span>打造与熔炼</span></div><div class="heading" id="_1"><div><h1>打造与熔炼</h1></div></div><div class="reading"><article class="prose">
+<p>把材料放进背包，在城里的打造商店点对应按钮，会用掉 1 件材料。多数配方成功率 50%，失败时材料也会消失。</p>
+<p>把几件装备合成一件，或给装备提升等级，见<a href="/sao-wiki/info/可合成物品/">可合成物品</a>。2.62 新增的<a href="/sao-wiki/info/可合成物品/#trial-forge">实验装备与噩梦之杖升级</a>用宠物的打造（T）选择成品，不走城里的随机打造。</p>
+<h2 id="1">1 城 · 起初之镇</h2>
+<p>每次 50 金。</p>
+<h3 id="_2">武器（铁匠 疤痕）</h3>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>材料</th>
+<th style="text-align: right;">成功率</th>
+<th>成功后得到</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a data-code="I002" href="/sao-wiki/items/素材/I002_野猪的角/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>野猪的角</a>（1 层）</td>
+<td style="text-align: right;">50%</td>
+<td>随机一件：<a data-code="I001" href="/sao-wiki/items/武器/I001_野猪角战刃/">野猪角战刃</a>、<a data-code="I005" href="/sao-wiki/items/武器/I005_野猪角战斧/">野猪角战斧</a>、<a data-code="I09I" href="/sao-wiki/items/武器/I09I_野猪精致剑（普通）/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items1.webp');background-position:0.0000% 66.6667%"></i>野猪精致剑</a></td>
+</tr>
+<tr>
+<td><a data-code="I00A" href="/sao-wiki/items/素材/I00A_野狼的爪/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>野狼的爪</a>（1 层）</td>
+<td style="text-align: right;">50%</td>
+<td>随机一件：<a data-code="I006" href="/sao-wiki/items/武器/I006_狼人拳爪/">狼人拳爪</a>、<a data-code="I00I" href="/sao-wiki/items/武器/I00I_狼之精致双牙剑/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items1.webp');background-position:55.5556% 33.3333%"></i>狼之精致双牙剑</a>、<a data-code="I0IU" href="/sao-wiki/items/武器/I0IU_狼之剑/">狼之剑</a>、<a data-code="I0JD" href="/sao-wiki/items/武器/I0JD_半月·提升/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items1.webp');background-position:77.7778% 100.0000%"></i>半月·提升</a></td>
+</tr>
+<tr>
+<td><a data-code="I02L" href="/sao-wiki/items/素材/I02L_4层狂傲的剑片/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>狂傲的剑片</a>（4 层）</td>
+<td style="text-align: right;">50%</td>
+<td>随机一件：<a data-code="I00P" href="/sao-wiki/items/武器/I00P_绝对利剑/">绝对利剑</a>、<a data-code="I00Q" href="/sao-wiki/items/武器/I00Q_精致长剑/">精致长剑</a>、<a data-code="I00S" href="/sao-wiki/items/武器/I00S_噩梦之剑/">噩梦之剑</a>、<a data-code="I0JH" href="/sao-wiki/items/武器/I0JH_食刃·提升/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items2.webp');background-position:11.1111% 0.0000%"></i>食刃·提升</a></td>
+</tr>
+<tr>
+<td><a data-code="I03L" href="/sao-wiki/items/素材/I03L_7层鳄鱼尖爪/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>鳄鱼尖爪</a>（7 层）</td>
+<td style="text-align: right;">50%</td>
+<td>随机一件：<a data-code="I015" href="/sao-wiki/items/武器/I015_黑铁锋剑/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items1.webp');background-position:66.6667% 33.3333%"></i>黑铁锋剑</a>、<a data-code="I016" href="/sao-wiki/items/武器/I016_鱼爪步弩/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items1.webp');background-position:77.7778% 33.3333%"></i>鱼爪步弩</a>、<a data-code="I086" href="/sao-wiki/items/武器/I086_鱼锋剑/">鱼锋剑</a></td>
+</tr>
+<tr>
+<td><a data-code="I08G" href="/sao-wiki/items/素材/I08G_真的有刀的秋刀鱼/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items2.webp');background-position:0.0000% 88.8889%"></i>真的有刀的秋刀鱼</a></td>
+<td style="text-align: right;">50%</td>
+<td><a data-code="I0A5" href="/sao-wiki/items/武器/I0A5_秋刀鱼の双剑（普通）/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items1.webp');background-position:33.3333% 66.6667%"></i>秋刀鱼の双剑</a></td>
+</tr>
+<tr>
+<td><a data-code="I03J" href="/sao-wiki/items/素材/I03J_7层鳄鱼牙齿/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>鳄鱼牙齿</a>（7 层）</td>
+<td style="text-align: right;">50%</td>
+<td>随机一件：<a data-code="I06M" href="/sao-wiki/items/副武器/I06M_鳄鱼牙剑/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items0.webp');background-position:11.1111% 33.3333%"></i>鳄鱼牙剑</a>、<a data-code="I0GX" href="/sao-wiki/items/副武器/I0GX_变异剑/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items0.webp');background-position:100.0000% 55.5556%"></i>变异剑</a></td>
+</tr>
+<tr>
+<td><a data-code="I0KK" href="/sao-wiki/items/素材/I0KK_咸鱼/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items2.webp');background-position:11.1111% 100.0000%"></i>咸鱼</a></td>
+<td style="text-align: right;">50%</td>
+<td><a data-code="I0JT" href="/sao-wiki/items/武器/I0JT_咸鱼回忆剑·提升/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items2.webp');background-position:100.0000% 0.0000%"></i>咸鱼回忆剑·提升</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="_3">防具（裁缝师 咯咯）</h3>
+<div class="scroll-table" data-filter="" tabindex="0"><table>
+<thead>
+<tr>
+<th>材料</th>
+<th style="text-align: right;">成功率</th>
+<th>成功后得到</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a data-code="I00B" href="/sao-wiki/items/素材/I00B_野狼的皮/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>野狼的皮</a>（1 层）</td>
+<td style="text-align: right;">50%</td>
+<td><a data-code="I03P" href="/sao-wiki/items/装甲/I03P_小勇者甲/">小勇者甲</a></td>
+</tr>
+<tr>
+<td><a data-code="I000" href="/sao-wiki/items/素材/I000_野猪的皮/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>野猪的皮</a>（1 层）</td>
+<td style="text-align: right;">50%</td>
+<td><a data-code="I00L" href="/sao-wiki/items/装甲/I00L_野猪皮服/">野猪皮服</a></td>
+</tr>
+<tr>
+<td><a data-code="I000" href="/sao-wiki/items/素材/I000_野猪的皮/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>野猪的皮</a>（1 层）</td>
+<td style="text-align: right;">50%</td>
+<td><a data-code="I007" href="/sao-wiki/items/头部道具/I007_野猪皮帽/">野猪皮帽</a></td>
+</tr>
+<tr>
+<td><a data-code="I00Z" href="/sao-wiki/items/素材/I00Z_夜狼狼皮/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>夜狼狼皮</a>（2 层）</td>
+<td style="text-align: right;">50%</td>
+<td><a data-code="I00M" href="/sao-wiki/items/装甲/I00M_狼征战斗服/">狼征战斗服</a></td>
+</tr>
+<tr>
+<td><a data-code="I00W" href="/sao-wiki/items/素材/I00W_夜狼的细毛皮/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>夜狼的细毛皮</a>（2 层）</td>
+<td style="text-align: right;">50%</td>
+<td><a data-code="I00O" href="/sao-wiki/items/装甲/I00O_精致战斗服/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items4.webp');background-position:22.2222% 0.0000%"></i>精致战斗服</a></td>
+</tr>
+<tr>
+<td><a data-code="I003" href="/sao-wiki/items/素材/I003_火爆野猪皮/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>火爆野猪皮</a>（1 层）</td>
+<td style="text-align: right;">50%</td>
+<td><a data-code="I04B" href="/sao-wiki/items/装甲/I04B_冒险者的皮衣/">冒险者的皮衣</a></td>
+</tr>
+<tr>
+<td><a data-code="I02H" href="/sao-wiki/items/素材/I02H_4层狂傲的盔甲/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>狂傲的盔甲</a>（4 层）</td>
+<td style="text-align: right;">50%</td>
+<td><a data-code="I010" href="/sao-wiki/items/头部道具/I010_战意魔头/">战意魔头</a></td>
+</tr>
+<tr>
+<td><a data-code="I02I" href="/sao-wiki/items/素材/I02I_4层魔族的布料/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>魔族的布料</a>（4 层）</td>
+<td style="text-align: right;">33%</td>
+<td><a data-code="I010" href="/sao-wiki/items/头部道具/I010_战意魔头/">战意魔头</a></td>
+</tr>
+<tr>
+<td><a data-code="I03A" href="/sao-wiki/items/素材/I03A_6层鱼鳞/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>鱼鳞</a>（6 层）</td>
+<td style="text-align: right;">50%</td>
+<td><a data-code="I034" href="/sao-wiki/items/副武器/I034_鱼鳞盾/">鱼鳞盾</a></td>
+</tr>
+<tr>
+<td><a data-code="I046" href="/sao-wiki/items/素材/I046_8层穷人的布料/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>穷人的布料</a>（8 层）</td>
+<td style="text-align: right;">50%</td>
+<td><a data-code="I0G3" href="/sao-wiki/items/装甲/I0G3_普德之衣/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items4.webp');background-position:77.7778% 33.3333%"></i>普德之衣</a></td>
+</tr>
+<tr>
+<td><a data-code="I044" href="/sao-wiki/items/素材/I044_8层富人的布料（稀有材料）/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>富人的布料</a>（8 层）</td>
+<td style="text-align: right;">50%</td>
+<td><a data-code="I017" href="/sao-wiki/items/装甲/I017_混动盔甲/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items4.webp');background-position:55.5556% 0.0000%"></i>混动盔甲</a></td>
+</tr>
+<tr>
+<td><a data-code="I09G" href="/sao-wiki/items/特殊/I09G_圣物-蓝炎宝石（稀有）/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items2.webp');background-position:44.4444% 66.6667%"></i>圣物-蓝炎宝石</a></td>
+<td style="text-align: right;">50%</td>
+<td><a data-code="I0EZ" href="/sao-wiki/items/头部道具/I0EZ_罪欲/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items1.webp');background-position:11.1111% 11.1111%"></i>罪欲</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="_4">首饰（首饰师 靓妹）</h3>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>材料</th>
+<th style="text-align: right;">成功率</th>
+<th>成功后得到</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a data-code="I002" href="/sao-wiki/items/素材/I002_野猪的角/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>野猪的角</a>（1 层）</td>
+<td style="text-align: right;">50%</td>
+<td><a data-code="I00T" href="/sao-wiki/items/装备道具/I00T_初心の链/">初心の链</a></td>
+</tr>
+<tr>
+<td><a data-code="I02N" href="/sao-wiki/items/素材/I02N_4层魔族的首饰/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>魔族的首饰</a>（4 层）</td>
+<td style="text-align: right;">50%</td>
+<td><a data-code="I014" href="/sao-wiki/items/装备道具/I014_亡者の戒/">亡者の戒</a></td>
+</tr>
+<tr>
+<td><a data-code="I02O" href="/sao-wiki/items/素材/I02O_BOSS传说水蛇的牙齿/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>传说水蛇的牙齿</a></td>
+<td style="text-align: right;">50%</td>
+<td><a data-code="I0H8" href="/sao-wiki/items/装备道具/I0H8_遗忘/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items3.webp');background-position:22.2222% 55.5556%"></i>遗忘</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="2">2 城 · 霍尔斯</h2>
+<p>每次 100 金。</p>
+<h3 id="_5">武器（铁匠 诺）</h3>
+<div class="scroll-table" data-filter="" tabindex="0"><table>
+<thead>
+<tr>
+<th>材料</th>
+<th style="text-align: right;">成功率</th>
+<th>成功后得到</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a data-code="I002" href="/sao-wiki/items/素材/I002_野猪的角/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>野猪的角</a>（1 层）</td>
+<td style="text-align: right;">50%</td>
+<td>随机一件：<a data-code="I001" href="/sao-wiki/items/武器/I001_野猪角战刃/">野猪角战刃</a>、<a data-code="I005" href="/sao-wiki/items/武器/I005_野猪角战斧/">野猪角战斧</a>、<a data-code="I09I" href="/sao-wiki/items/武器/I09I_野猪精致剑（普通）/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items1.webp');background-position:0.0000% 66.6667%"></i>野猪精致剑</a></td>
+</tr>
+<tr>
+<td><a data-code="I00A" href="/sao-wiki/items/素材/I00A_野狼的爪/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>野狼的爪</a>（1 层）</td>
+<td style="text-align: right;">50%</td>
+<td>随机一件：<a data-code="I006" href="/sao-wiki/items/武器/I006_狼人拳爪/">狼人拳爪</a>、<a data-code="I00I" href="/sao-wiki/items/武器/I00I_狼之精致双牙剑/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items1.webp');background-position:55.5556% 33.3333%"></i>狼之精致双牙剑</a>、<a data-code="I0IU" href="/sao-wiki/items/武器/I0IU_狼之剑/">狼之剑</a>、<a data-code="I0JD" href="/sao-wiki/items/武器/I0JD_半月·提升/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items1.webp');background-position:77.7778% 100.0000%"></i>半月·提升</a></td>
+</tr>
+<tr>
+<td><a data-code="I02L" href="/sao-wiki/items/素材/I02L_4层狂傲的剑片/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>狂傲的剑片</a>（4 层）</td>
+<td style="text-align: right;">50%</td>
+<td>随机一件：<a data-code="I00P" href="/sao-wiki/items/武器/I00P_绝对利剑/">绝对利剑</a>、<a data-code="I00Q" href="/sao-wiki/items/武器/I00Q_精致长剑/">精致长剑</a>、<a data-code="I00S" href="/sao-wiki/items/武器/I00S_噩梦之剑/">噩梦之剑</a>、<a data-code="I0JH" href="/sao-wiki/items/武器/I0JH_食刃·提升/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items2.webp');background-position:11.1111% 0.0000%"></i>食刃·提升</a></td>
+</tr>
+<tr>
+<td><a data-code="I03L" href="/sao-wiki/items/素材/I03L_7层鳄鱼尖爪/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>鳄鱼尖爪</a>（7 层）</td>
+<td style="text-align: right;">50%</td>
+<td>随机一件：<a data-code="I015" href="/sao-wiki/items/武器/I015_黑铁锋剑/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items1.webp');background-position:66.6667% 33.3333%"></i>黑铁锋剑</a>、<a data-code="I016" href="/sao-wiki/items/武器/I016_鱼爪步弩/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items1.webp');background-position:77.7778% 33.3333%"></i>鱼爪步弩</a>、<a data-code="I086" href="/sao-wiki/items/武器/I086_鱼锋剑/">鱼锋剑</a></td>
+</tr>
+<tr>
+<td><a data-code="I08G" href="/sao-wiki/items/素材/I08G_真的有刀的秋刀鱼/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items2.webp');background-position:0.0000% 88.8889%"></i>真的有刀的秋刀鱼</a></td>
+<td style="text-align: right;">50%</td>
+<td><a data-code="I0A5" href="/sao-wiki/items/武器/I0A5_秋刀鱼の双剑（普通）/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items1.webp');background-position:33.3333% 66.6667%"></i>秋刀鱼の双剑</a></td>
+</tr>
+<tr>
+<td><a data-code="I03J" href="/sao-wiki/items/素材/I03J_7层鳄鱼牙齿/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>鳄鱼牙齿</a>（7 层）</td>
+<td style="text-align: right;">50%</td>
+<td>随机一件：<a data-code="I06M" href="/sao-wiki/items/副武器/I06M_鳄鱼牙剑/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items0.webp');background-position:11.1111% 33.3333%"></i>鳄鱼牙剑</a>、<a data-code="I0GX" href="/sao-wiki/items/副武器/I0GX_变异剑/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items0.webp');background-position:100.0000% 55.5556%"></i>变异剑</a></td>
+</tr>
+<tr>
+<td><a data-code="I0KK" href="/sao-wiki/items/素材/I0KK_咸鱼/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items2.webp');background-position:11.1111% 100.0000%"></i>咸鱼</a></td>
+<td style="text-align: right;">50%</td>
+<td><a data-code="I0JT" href="/sao-wiki/items/武器/I0JT_咸鱼回忆剑·提升/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items2.webp');background-position:100.0000% 0.0000%"></i>咸鱼回忆剑·提升</a></td>
+</tr>
+<tr>
+<td><a data-code="I07S" href="/sao-wiki/items/素材/I07S_25层（传说材料）火花之石/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>火花之石</a>（25 层）</td>
+<td style="text-align: right;">50%</td>
+<td><a data-code="I0N4" href="/sao-wiki/items/武器/I0N4_火花之刃_提升/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items2.webp');background-position:88.8889% 22.2222%"></i>火花之刃·提升</a></td>
+</tr>
+<tr>
+<td><a data-code="I04U" href="/sao-wiki/items/素材/I04U_11.12层毫无光泽的刀刃/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>毫无光泽的刀刃</a>（11～12 层）</td>
+<td style="text-align: right;">50%</td>
+<td>随机一件：<a data-code="I04L" href="/sao-wiki/items/武器/I04L_微速阔剑/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items1.webp');background-position:77.7778% 44.4444%"></i>微速阔剑</a>、<a data-code="I04N" href="/sao-wiki/items/武器/I04N_裁决星光枪/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items1.webp');background-position:88.8889% 44.4444%"></i>裁决星光枪</a>、<a data-code="I0AE" href="/sao-wiki/items/武器/I0AE_暗光剑（普通）/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items1.webp');background-position:55.5556% 66.6667%"></i>暗光剑</a>、<a data-code="I0JP" href="/sao-wiki/items/武器/I0JP_爆光·提升/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items2.webp');background-position:55.5556% 0.0000%"></i>爆光·提升</a></td>
+</tr>
+<tr>
+<td><a data-code="I01I" href="/sao-wiki/items/素材/I01I_鸟之羽（稀有材料）/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>鸟之羽</a>（16 层）</td>
+<td style="text-align: right;">50%</td>
+<td>随机一件：<a data-code="I04X" href="/sao-wiki/items/副武器/I04X_飞羽之弓/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items0.webp');background-position:0.0000% 22.2222%"></i>飞羽之弓</a>、<a data-code="I04Y" href="/sao-wiki/items/副武器/I04Y_羽光双剑/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items0.webp');background-position:11.1111% 22.2222%"></i>羽光双剑</a>、<a data-code="I0GW" href="/sao-wiki/items/副武器/I0GW_精致羽光双剑/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items0.webp');background-position:88.8889% 55.5556%"></i>精致羽光双剑</a>、<a data-code="I0JM" href="/sao-wiki/items/副武器/I0JM_急流·提升/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items0.webp');background-position:0.0000% 77.7778%"></i>急流·提升</a></td>
+</tr>
+<tr>
+<td><a data-code="I0A1" href="/sao-wiki/items/素材/I0A1_不知道是刀还是秋刀鱼/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items2.webp');background-position:100.0000% 88.8889%"></i>不知道是刀还是秋刀鱼</a></td>
+<td style="text-align: right;">50%</td>
+<td><a data-code="I0AT" href="/sao-wiki/items/武器/I0AT_切割吧!~秋刀鱼（传说）/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items1.webp');background-position:77.7778% 66.6667%"></i>切割吧!~秋刀鱼</a></td>
+</tr>
+<tr>
+<td><a data-code="I08E" href="/sao-wiki/items/素材/I08E_会唱歌的河豚/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items2.webp');background-position:88.8889% 77.7778%"></i>会唱歌的河豚</a></td>
+<td style="text-align: right;">50%</td>
+<td><a data-code="I069" href="/sao-wiki/items/副武器/I069_会唱歌的枪/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items0.webp');background-position:77.7778% 22.2222%"></i>会唱歌的枪</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="_6">防具（铁匠 诺）</h3>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>材料</th>
+<th style="text-align: right;">成功率</th>
+<th>成功后得到</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a data-code="I07S" href="/sao-wiki/items/素材/I07S_25层（传说材料）火花之石/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>火花之石</a>（25 层）</td>
+<td style="text-align: right;">50%</td>
+<td><a data-code="I0N5" href="/sao-wiki/items/头部道具/I0N5_火花之冠_提升/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items1.webp');background-position:0.0000% 22.2222%"></i>火花之冠·提升</a></td>
+</tr>
+<tr>
+<td><a data-code="I04S" href="/sao-wiki/items/素材/I04S_11.12层毫无光泽的盔甲/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>毫无光泽的盔甲</a>（11～12 层）</td>
+<td style="text-align: right;">50%</td>
+<td>随机一件：<a data-code="I04P" href="/sao-wiki/items/装甲/I04P_微战盔甲/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items4.webp');background-position:88.8889% 0.0000%"></i>微战盔甲</a>、<a data-code="I04V" href="/sao-wiki/items/装甲/I04V_特殊微战盔甲/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items4.webp');background-position:100.0000% 0.0000%"></i>特殊微战盔甲</a>、<a data-code="I04W" href="/sao-wiki/items/装甲/I04W_巫师之衣/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items4.webp');background-position:0.0000% 11.1111%"></i>巫师之衣</a></td>
+</tr>
+<tr>
+<td><a data-code="I056" href="/sao-wiki/items/素材/I056_13.14层黑与白的树皮/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>黑与白的树皮</a>（13～14 层）</td>
+<td style="text-align: right;">25%</td>
+<td><a data-code="I02X" href="/sao-wiki/items/头部道具/I02X_冒险皮帽/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items0.webp');background-position:11.1111% 100.0000%"></i>冒险皮帽</a></td>
+</tr>
+<tr>
+<td><a data-code="I056" href="/sao-wiki/items/素材/I056_13.14层黑与白的树皮/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>黑与白的树皮</a>（13～14 层）</td>
+<td style="text-align: right;">25%</td>
+<td><a data-code="I04W" href="/sao-wiki/items/装甲/I04W_巫师之衣/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items4.webp');background-position:0.0000% 11.1111%"></i>巫师之衣</a></td>
+</tr>
+<tr>
+<td><a data-code="I07R" href="/sao-wiki/items/素材/I07R_25层坚硬羽毛/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>坚硬羽毛</a>（25 层）</td>
+<td style="text-align: right;">50%</td>
+<td>随机一件：<a data-code="I097" href="/sao-wiki/items/装甲/I097_轻装战服（优秀）/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items4.webp');background-position:55.5556% 11.1111%"></i>轻装战服</a>、<a data-code="I0D5" href="/sao-wiki/items/装甲/I0D5_超便装（精良）/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items4.webp');background-position:44.4444% 22.2222%"></i>超便装</a></td>
+</tr>
+<tr>
+<td><a data-code="I08M" href="/sao-wiki/items/素材/I08M_28层白狼皮/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>白狼皮</a>（28 层）</td>
+<td style="text-align: right;">50%</td>
+<td><a data-code="I0D6" href="/sao-wiki/items/装甲/I0D6_暖心皮衣（优秀）/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items4.webp');background-position:55.5556% 22.2222%"></i>暖心皮衣</a></td>
+</tr>
+<tr>
+<td><a data-code="I004" href="/sao-wiki/items/素材/I004_虫蛋壳/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>虫蛋壳</a>（17 层）</td>
+<td style="text-align: right;">50%</td>
+<td>随机一件：<a data-code="I0HQ" href="/sao-wiki/items/装甲/I0HQ_战斗昆虫甲/">战斗昆虫甲</a>、<a data-code="I0HU" href="/sao-wiki/items/装甲/I0HU_羽翼斗昆虫甲/">羽翼斗昆虫甲</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="_7">首饰（麻麻由）</h3>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>材料</th>
+<th style="text-align: right;">成功率</th>
+<th>成功后得到</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a data-code="I07S" href="/sao-wiki/items/素材/I07S_25层（传说材料）火花之石/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>火花之石</a>（25 层）</td>
+<td style="text-align: right;">50%</td>
+<td><a data-code="I0N7" href="/sao-wiki/items/装备道具/I0N7_火花吊坠·提升/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items3.webp');background-position:33.3333% 88.8889%"></i>火花吊坠·提升</a></td>
+</tr>
+<tr>
+<td><a data-code="I01I" href="/sao-wiki/items/素材/I01I_鸟之羽（稀有材料）/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>鸟之羽</a>（16 层）</td>
+<td style="text-align: right;">50%</td>
+<td><a data-code="I0IV" href="/sao-wiki/items/装备道具/I0IV_轻羽之臂/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items3.webp');background-position:22.2222% 66.6667%"></i>轻羽之臂</a></td>
+</tr>
+<tr>
+<td><a data-code="I01O" href="/sao-wiki/items/素材/I01O_稀有腐蚀之牙/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items2.webp');background-position:44.4444% 77.7778%"></i>稀有腐蚀之牙</a>（17 层）</td>
+<td style="text-align: right;">50%</td>
+<td><a data-code="I05P" href="/sao-wiki/items/装备道具/I05P_吞噬之戒/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items3.webp');background-position:100.0000% 11.1111%"></i>吞噬之戒</a></td>
+</tr>
+<tr>
+<td><a data-code="I022" href="/sao-wiki/items/素材/I022_19层绿色的叶子（稀有材料）/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>绿色的叶子</a>（19 层）</td>
+<td style="text-align: right;">50%</td>
+<td>随机一件：<a data-code="I0HE" href="/sao-wiki/items/装备道具/I0HE_精致叶子泪滴/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items3.webp');background-position:55.5556% 55.5556%"></i>精致叶子泪滴</a>、<a data-code="I0LC" href="/sao-wiki/items/装备道具/I0LC_精致叶子腰带/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items3.webp');background-position:100.0000% 77.7778%"></i>精致叶子腰带</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="3">3 城 · 蓝枫城</h2>
+<p>每次 200 金，找莉兹贝特。</p>
+<h3 id="_8">武器</h3>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>材料</th>
+<th style="text-align: right;">成功率</th>
+<th>成功后得到</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a data-code="I07O" href="/sao-wiki/items/素材/I07O_33层巨蜥的大牙/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>巨蜥的大牙</a>（33 层）</td>
+<td style="text-align: right;">50%</td>
+<td>随机一件：<a data-code="I0I0" href="/sao-wiki/items/副武器/I0I0_巨牙大棒/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items0.webp');background-position:44.4444% 66.6667%"></i>巨牙大棒</a>、<a data-code="I0IB" href="/sao-wiki/items/副武器/I0IB_牙刃蜥蜴弩/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items0.webp');background-position:66.6667% 66.6667%"></i>牙刃蜥蜴弩</a>、<a data-code="I0IN" href="/sao-wiki/items/副武器/I0IN_蜥蜴领主/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items0.webp');background-position:88.8889% 66.6667%"></i>蜥蜴领主</a></td>
+</tr>
+<tr>
+<td><a data-code="I0A9" href="/sao-wiki/items/素材/I0A9_34层滑行者的爪/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>滑行者的爪</a>（34 层）</td>
+<td style="text-align: right;">50%</td>
+<td>随机一件：<a data-code="I05W" href="/sao-wiki/items/武器/I05W_异次融合枪·提升/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items1.webp');background-position:0.0000% 55.5556%"></i>异次融合枪·提升</a>、<a data-code="I0J9" href="/sao-wiki/items/武器/I0J9_邪恶拳刃·◆/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items1.webp');background-position:44.4444% 100.0000%"></i>邪恶拳刃·◆</a>、<a data-code="I0KL" href="/sao-wiki/items/武器/I0KL_异次融合枪·◆/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items2.webp');background-position:33.3333% 11.1111%"></i>异次融合枪·◆</a>、<a data-code="I0KM" href="/sao-wiki/items/武器/I0KM_异次融合枪·◆◆/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items2.webp');background-position:44.4444% 11.1111%"></i>异次融合枪·◆◆</a>、<a data-code="I0KN" href="/sao-wiki/items/武器/I0KN_异次融合枪·◆◆◆/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items2.webp');background-position:55.5556% 11.1111%"></i>异次融合枪·◆◆◆</a>、<a data-code="I0L2" href="/sao-wiki/items/武器/I0L2_邪恶拳刃·◆◆/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items2.webp');background-position:100.0000% 11.1111%"></i>邪恶拳刃·◆◆</a>、<a data-code="I0L3" href="/sao-wiki/items/武器/I0L3_邪恶拳刃·提升/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items2.webp');background-position:0.0000% 22.2222%"></i>邪恶拳刃·提升</a>、<a data-code="I0L4" href="/sao-wiki/items/武器/I0L4_邪恶拳刃·◆◆◆/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items2.webp');background-position:11.1111% 22.2222%"></i>邪恶拳刃·◆◆◆</a></td>
+</tr>
+<tr>
+<td><a data-code="I0B2" href="/sao-wiki/items/素材/I0B2_36.37层恶魔的木棒/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>恶魔的木棒</a>（36～37 层）</td>
+<td style="text-align: right;">50%</td>
+<td>随机一件：<a data-code="I0JA" href="/sao-wiki/items/武器/I0JA_噩梦之杖/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items1.webp');background-position:55.5556% 100.0000%"></i>噩梦之杖</a>、<a data-code="I0JB" href="/sao-wiki/items/武器/I0JB_噩梦之杖·提升/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items1.webp');background-position:66.6667% 100.0000%"></i>噩梦之杖·提升</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="_9">防具</h3>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>材料</th>
+<th style="text-align: right;">成功率</th>
+<th>成功后得到</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a data-code="I08A" href="/sao-wiki/items/素材/I08A_32层急冻猪的皮毛/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>急冻猪的皮毛</a>（32 层）</td>
+<td style="text-align: right;">50%</td>
+<td>随机一件：<a data-code="I0J5" href="/sao-wiki/items/装甲/I0J5_扩散盔甲/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items4.webp');background-position:55.5556% 44.4444%"></i>扩散盔甲</a>、<a data-code="I0J7" href="/sao-wiki/items/装甲/I0J7_激流战甲/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items4.webp');background-position:66.6667% 44.4444%"></i>激流战甲</a></td>
+</tr>
+<tr>
+<td><a data-code="I0B3" href="/sao-wiki/items/素材/I0B3_36.37层黑暗的装饰物/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>黑暗的装饰物</a>（36～37 层）</td>
+<td style="text-align: right;">50%</td>
+<td><a data-code="I0JC" href="/sao-wiki/items/头部道具/I0JC_荧光耳环/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items1.webp');background-position:77.7778% 11.1111%"></i>荧光耳环</a></td>
+</tr>
+<tr>
+<td><a data-code="I0DM" href="/sao-wiki/items/素材/I0DM_44奇怪的金属/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>奇怪的金属</a>（44 层）</td>
+<td style="text-align: right;">50%</td>
+<td><a data-code="I092" href="/sao-wiki/items/头部道具/I092_恐惧战盔（优越）/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items0.webp');background-position:55.5556% 100.0000%"></i>恐惧战盔</a></td>
+</tr>
+<tr>
+<td><a data-code="I0AZ" href="/sao-wiki/items/素材/I0AZ_39层冰柔之毛/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>冰柔之毛</a>（39 层）</td>
+<td style="text-align: right;">50%</td>
+<td>随机一件：<a data-code="I0GI" href="/sao-wiki/items/装甲/I0GI_散碎装甲/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items4.webp');background-position:88.8889% 33.3333%"></i>散碎装甲</a>、<a data-code="I0L5" href="/sao-wiki/items/装甲/I0L5_气流装甲/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items4.webp');background-position:77.7778% 44.4444%"></i>气流装甲</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="_10">首饰</h3>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>材料</th>
+<th style="text-align: right;">成功率</th>
+<th>成功后得到</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a data-code="I07N" href="/sao-wiki/items/素材/I07N_33层巨型的毒囊/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>巨型的毒囊</a>（33 层）</td>
+<td style="text-align: right;">50%</td>
+<td>随机一件：<a data-code="I0IW" href="/sao-wiki/items/装备道具/I0IW_红颜罪石/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items3.webp');background-position:33.3333% 66.6667%"></i>红颜罪石</a>、<a data-code="I0J6" href="/sao-wiki/items/装备道具/I0J6_红颜棘刺/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items3.webp');background-position:66.6667% 66.6667%"></i>红颜棘刺</a></td>
+</tr>
+<tr>
+<td><a data-code="I0B4" href="/sao-wiki/items/素材/I0B4_42层巨型尖爪/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>巨型尖爪</a>（42 层）</td>
+<td style="text-align: right;">50%</td>
+<td>随机一件：<a data-code="I0G5" href="/sao-wiki/items/装备道具/I0G5_行凶之手/">行凶之手</a>、<a data-code="I0L0" href="/sao-wiki/items/装备道具/I0L0_骨基护手/">骨基护手</a></td>
+</tr>
+<tr>
+<td><a data-code="I0EE" href="/sao-wiki/items/素材/I0EE_39意念元素/"><i aria-hidden="true" class="sprite fallback" data-initial="素"></i>意念元素</a>（39 层）</td>
+<td style="text-align: right;">50%</td>
+<td><a data-code="I09V" href="/sao-wiki/items/装备道具/I09V_元素力量石（普通）/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/items3.webp');background-position:100.0000% 22.2222%"></i>元素力量石</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="4">4 城 · 塞尔穆布鲁克</h2>
+<p>阿尔锻造师的武器、防具、首饰打造目前没有可用的配方。</p>
+<h2 id="_11">灵魂强化</h2>
+<p>找冬妹子强化人造灵魂类武器，每次 1,000 金，外加 1 颗<a href="/sao-wiki/items/不归类/I03I_毁灭钻石/">毁灭钻石</a>。</p>
+<ul>
+<li>第一次成功率 60%，每成功强化 1 级，成功率降低 10%。</li>
+<li>失败会消耗毁灭钻石。强化到 +5 时灵魂可能碎掉。</li>
+</ul>
+<h2 id="_12">料理</h2>
+<p>料理怎么做，见<a href="/sao-wiki/info/料理任务/">料理任务</a>。</p>
+<h2 id="_13">熔炼和合成</h2>
+<ul>
+<li>顶级装备的熔炼配方见<a href="/sao-wiki/items/特殊/I0NL_熔炼清单/">熔炼清单</a>。</li>
+<li>全部合成配方见<a href="/sao-wiki/info/可合成物品/">可合成物品</a>。</li>
+<li>部分旧装备可以用<a href="/sao-wiki/items/特殊/I0K2_BUG化·结晶/">BUG化·结晶</a>转换成 Bug 系列。</li>
+</ul></article><aside class="side"><section class="contents"><h2>本页目录</h2><a href="#1">1 城 · 起初之镇</a><a href="#2">2 城 · 霍尔斯</a><a href="#3">3 城 · 蓝枫城</a><a href="#4">4 城 · 塞尔穆布鲁克</a><a href="#_11">灵魂强化</a><a href="#_12">料理</a><a href="#_13">熔炼和合成</a></section><section class="references"><h2>提到此条目的页面</h2><a href="/sao-wiki/info/可合成物品/">可合成物品</a><a href="/sao-wiki/items/副武器/I034_鱼鳞盾/">鱼鳞盾</a><a href="/sao-wiki/items/副武器/I04X_飞羽之弓/">飞羽之弓</a><a href="/sao-wiki/items/副武器/I04Y_羽光双剑/">羽光双剑</a><a href="/sao-wiki/items/副武器/I069_会唱歌的枪/">会唱歌的枪</a><a href="/sao-wiki/items/副武器/I06M_鳄鱼牙剑/">鳄鱼牙剑</a><a href="/sao-wiki/items/副武器/I0GW_精致羽光双剑/">精致羽光双剑</a><a href="/sao-wiki/items/副武器/I0GX_变异剑/">变异剑</a><a href="/sao-wiki/items/副武器/I0I0_巨牙大棒/">巨牙大棒</a><a href="/sao-wiki/items/副武器/I0IB_牙刃蜥蜴弩/">牙刃蜥蜴弩</a></section></aside></div></div></main><footer class="frame colophon"><div><span>刀剑物语改图 · 2.62 终章</span><span>修订于 2027-01-01　crt106</span><span>本页访问 <b id="busuanzi_value_page_pv">…</b>　全站访问 <b id="busuanzi_value_site_pv">…</b></span></div><div><a href="https://github.com/crt106/sao-wiki">GitHub</a><a href="/sao-wiki/art/icons.txt">图标署名</a><a href="https://github.com/crt106/sao-wiki/edit/master/docs/items/特殊/打造与熔炼.md">编辑此页</a><a href="#top">回到顶部 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevrons-up mark" aria-hidden="true"><path d="m17 11-5-5-5 5"></path><path d="m17 18-5-5-5 5"></path></svg></a></div></footer><dialog id="finder" aria-label="资料检索"><form class="query" role="search"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search mark" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg><input aria-label="搜索资料" type="search" placeholder="查英雄、技能、装备、楼层或 ID" autocomplete="off"><button type="button" data-close aria-label="关闭"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mark" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button></form><div class="search-modes"><button data-mode="quick" aria-pressed="true">条目与技能</button><button data-mode="full" aria-pressed="false">查全文</button><span id="count" aria-live="polite"></span></div><div class="results"></div></dialog><dialog id="artwork" aria-label="查看原图"><button data-close aria-label="关闭"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mark" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button><img alt=""></dialog><script type="module" src="/sao-wiki/static/Shell.astro_astro_type_script_index_0_lang.2inESRTU.js"></script><script defer src="https://cn.vercount.one/js"></script></body></html>

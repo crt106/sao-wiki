@@ -1,0 +1,122 @@
+<!DOCTYPE html><html lang="zh-CN" data-view="ink" data-base="/sao-wiki/"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="七皇·动念女神 · 刀剑物语改图 Wiki，查英雄技能、装备获取、合成配方与主线攻略。"><title>七皇·动念女神 · 刀剑物语改图 Wiki</title><link rel="icon" href="/sao-wiki/art/crest.svg" type="image/svg+xml"><link rel="preload" as="font" type="font/woff2" href="/sao-wiki/art/sword.woff2" crossorigin="anonymous"><style>@font-face{font-family:Dao;src:url("/sao-wiki/art/sword.woff2") format("woff2");font-display:swap}</style><!-- 在样式计算前应用主题。存储被禁用时仍然可以跟随系统。 --><script>
+  {
+    const root = document.documentElement
+    const local = location.protocol === 'file:' ? new URLSearchParams(location.search) : null
+    function preference(key) {
+      const value = local?.get(key)
+      if (value) return value
+      try {
+        return localStorage.getItem('dao:' + key)
+      } catch {
+        return null
+      }
+    }
+    const mode = preference('theme')
+    const system = window.matchMedia('(prefers-color-scheme: dark)')
+    root.dataset.view = preference('view') === 'paper' ? 'paper' : 'ink'
+    root.dataset.preference = mode === 'light' || mode === 'dark' ? mode : 'system'
+    const apply = () => {
+      root.dataset.theme =
+        root.dataset.preference === 'system' ? (system.matches ? 'dark' : 'light') : root.dataset.preference
+    }
+    apply()
+    system.addEventListener('change', apply)
+    root.addEventListener('dao:theme', apply)
+  }
+</script><link rel="stylesheet" href="/sao-wiki/static/wiki.BAiuAfWf.css"><link rel="stylesheet" href="/sao-wiki/static/_..Bvk7sStv.css"></head><body class="inner" id="top"><a class="skip" href="#main">跳到正文</a><header class="mast"><div class="frame"><a class="brand" href="/sao-wiki/"><svg class="mark game-icon" data-icon="winged-sword" aria-hidden="true" viewBox="0 0 512 512"><path fill="currentColor" d="M246.78 18.656v101.22c7.988.266 16.003.267 24 0V18.655zm-72.155 110.406v30.813h168.313v-30.813c-55.755 12.73-113.104 12.604-168.313 0m-150.28 35.063l9.343 37.594l132.187 8.093l9.406.562l-.655 9.406c-2.594 38.077 5.257 78.673 25.563 112.44l7.625-146.47l-183.47-21.625zm463.186 0l-177.842 20.97l7.187 137.843c16.457-31.775 22.736-68.503 20.375-103.157l-.625-9.405l9.375-.563l132.188-8.093zm-260.624 14.438L216.25 383.188v44.187l44.375 66.53l43.03-65.342l-13-250h-22.53V429.5h-18.688V178.562zM38.186 220.72c3.52 11.234 8.043 23.026 13.345 34.936l104.5-8.562a232 232 0 0 1-.28-19.188zm435.502 0l-117.563 7.186c.172 6.353.077 12.768-.28 19.188l104.5 8.562c5.3-11.91 9.825-23.702 13.342-34.937zm-315.844 45l-97.72 8a439 439 0 0 0 17.782 31.81l84.063-18.28a219 219 0 0 1-4.126-21.53zm196.187 0a219 219 0 0 1-4.092 21.53l84.03 18.28a438 438 0 0 0 17.782-31.81zM167.19 305.25l-78.44 17.063c6.694 9.8 13.67 19.05 20.75 27.468l64.938-26.342a196 196 0 0 1-7.25-18.188zm177.5 0a197 197 0 0 1-7.25 18.188l64.937 26.343c7.08-8.415 14.056-17.666 20.75-27.467l-78.438-17.063z"/></svg>刀剑物语<small>WIKI</small></a><nav id="nav" aria-label="主导航"><a href="/sao-wiki/">首页</a><a href="/sao-wiki/heroes/" aria-current="page">英雄图鉴</a><a href="/sao-wiki/items/">物品图鉴</a><a href="/sao-wiki/info/楼层/">楼层攻略</a><a href="/sao-wiki/info/可合成物品/">合成</a><a href="/sao-wiki/info/">指南</a><a href="/sao-wiki/vote/">投票</a><a href="/sao-wiki/changelogs/">更新</a></nav><div class="tools"><button class="icon-btn" data-open-search aria-label="搜索"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search mark" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg></button><details id="appearance"><summary title="浅色、深色或跟随系统" aria-label="切换主题"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun mark" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon mark" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path></svg><span>主题</span></summary><div role="group" aria-label="页面配色"><button data-theme-option="light"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun mark" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg>浅色<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mark" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></button><button data-theme-option="dark"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon mark" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path></svg>深色<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mark" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></button><button data-theme-option="system"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-monitor mark" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"></rect><line x1="8" x2="16" y1="21" y2="21"></line><line x1="12" x2="12" y1="17" y2="21"></line></svg>跟随系统<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mark" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></button></div></details><button id="view" title="切换绘卷和速查布局"><span class="ink-only"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open mark" aria-hidden="true"><path d="M12 5v16"></path><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"></path></svg>速查</span><span class="paper-only"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gallery-horizontal mark" aria-hidden="true"><path d="M2 3v18"></path><rect width="12" height="18" x="6" y="3" rx="2"></rect><path d="M22 3v18"></path></svg>绘卷</span></button><button class="icon-btn" id="menu" aria-label="菜单" aria-controls="nav" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu mark" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg></button></div></div></header><main id="main"><div class="frame read"><div class="crumb"><a href="/sao-wiki/">首页</a><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right mark" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg><a href="/sao-wiki/heroes/">英雄图鉴</a><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right mark" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg><span>七皇·动念女神</span></div><div class="heading" id="_1"><i class="sprite fallback" style aria-hidden="true">七</i><div><h1>七皇·动念女神</h1><div class="titleline entry-subtitle hero-subtitle"><span>智力　/　远程召唤与魔法护盾输出</span><span class="entry-id">英雄 ID <code class="rawcode">Hjai</code></span></div></div></div><div class="reading"><article class="prose">
+<p><em>称谓：动念女神</em> · <strong>主属性</strong>：智力 · <strong>攻击距离</strong>：600 · <strong>定位</strong>：远程召唤与魔法护盾输出</p>
+<p>七皇靠大量黑色狂魂和环绕自身的暗黑之魂持续输出，随等级提升自动进化技能并额外增加智力。携带指定联动装备可以把 Q 技能黑魂的附加伤害直接提到三倍。</p>
+<h2 id="_2">怎么玩</h2>
+<ul>
+<li>所有技能伤害都按<strong>智力</strong>算，装备优先堆智力。</li>
+<li>尽早刷出一件 Q 技能联动装备，最常见的是 41 层掉落的<a href="/sao-wiki/items/副武器/I06I_红破机枪/">红破机枪</a>或楼兰掉落的<a href="/sao-wiki/items/装备道具/I053_楼兰-醉仙瓶/">楼兰-醉仙瓶</a>，能让黑色狂魂的附加伤害从 <strong>智力×1</strong> 升到 <strong>智力×3</strong>。</li>
+<li>W 召唤的暗黑之魂在身边 200～400 码环绕旋转，想打满伤害要靠前贴近敌人，同时放 Q 让狂魂一起输出。</li>
+<li>35 级解锁的 R「暗黑之盾」会用 <strong>2 点魔法值抵挡 1 点伤害</strong>，开盾扛伤前要备够魔法上限和回蓝，避免瞬间空蓝。</li>
+<li>120 级是重要质变点：W 进化到 18 只黑魂，同时解锁 T「黑暗爆破」补足远程控制和范围爆发。</li>
+</ul>
+<h2 id="_3">基础属性</h2>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>属性</th>
+<th style="text-align: right;">初始值</th>
+<th style="text-align: right;">每级成长</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>力量</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">+1.0</td>
+</tr>
+<tr>
+<td>敏捷</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">+1.0</td>
+</tr>
+<tr>
+<td>智力（主属性）</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">+1.5</td>
+</tr>
+</tbody>
+</table></div>
+<p>基础生命 100，基础生命恢复 50，移动速度 300，攻击距离 600，攻击间隔 2.2 秒。</p>
+<p>学习面板只提供属性上升，战斗技能全部按英雄等级自动解锁与进化。</p>
+<h2 id="_4">技能</h2>
+<details class="abstract" id="skill-1" open="open">
+<summary>天赋 · 黑暗鬼魂　被动　初始自带</summary>
+<ul>
+<li>每次升级额外随机获得 <strong>1～3 点智力</strong>。</li>
+<li>本次升级如果没有解锁或进化新技能，还会永久获得 <strong>生命上限 +30、魔法上限 +30、生命恢复 +3、魔法恢复 +3</strong>，最多生效 100 次。</li>
+</ul>
+</details>
+<details class="abstract" id="skill-2" open="open">
+<summary>Q · 黑色狂魂　冷却：20秒　魔法：10/30/50　3级解锁（20/40级进化）</summary>
+<p>召唤 10 只不可选中的黑色狂魂，自动攻击周围 800 范围内的敌人，并在返回时吸取少量生命（单次上限 10 / 30 / 50 点）。</p>
+<ul>
+<li><strong>Ⅰ阶（3 级解锁）</strong>：消耗 10 魔法值，持续 10 秒。狂魂基础魔法攻击 100，攻击间隔 2.0 秒。</li>
+<li><strong>Ⅱ阶（20 级进化）</strong>：消耗 30 魔法值，持续 10 秒。狂魂基础魔法攻击 200，攻击间隔 1.5 秒。</li>
+<li><strong>Ⅲ阶（40 级进化）</strong>：消耗 50 魔法值，持续 15 秒。狂魂基础魔法攻击 300，攻击间隔 1.0 秒。</li>
+<li><strong>附加伤害（三阶共用）</strong>：狂魂每次攻击默认追加 <strong>智力×1</strong> 混乱伤害。携带下方任意一件联动装备时，追加伤害提高至 <strong>智力×3</strong>。</li>
+</ul>
+</details>
+<details class="abstract" id="skill-3" open="open">
+<summary>W · 暗黑星辰　冷却：25秒　魔法：30　10级解锁（25/120级进化）</summary>
+<p>召唤多圈不可选中的暗黑之魂环绕自己旋转，持续 15 秒。暗黑之魂攻击间隔 0.7 秒，自动攻击身边 300 范围内的敌人。</p>
+<ul>
+<li><strong>Ⅰ阶（10 级解锁）</strong>：2 圈共 10 只（半径 200 / 300 各 5 只），基础攻击 1，每次攻击追加 <strong>智力×1＋100</strong> 混乱伤害。</li>
+<li><strong>Ⅱ阶（25 级进化）</strong>：2 圈共 10 只（半径 200 / 300 各 5 只），基础魔法攻击 1500，每次攻击追加 <strong>智力×3＋200</strong> 混乱伤害。</li>
+<li><strong>Ⅲ阶（120 级进化）</strong>：3 圈共 18 只（半径 200 / 300 / 400 分别为 5 / 6 / 7 只），基础魔法攻击 2000，每次攻击追加 <strong>智力×5＋300</strong> 混乱伤害。</li>
+</ul>
+</details>
+<details class="abstract" id="skill-4" open="open">
+<summary>E · 黑暗切割　冷却：18秒　魔法：200　25级解锁</summary>
+<p>施法距离 600。在目标点召唤镰刀持续 2 秒，每 0.8 秒切割一次 220 范围内的非建筑敌人，最多 2 次。每次造成 <strong>智力×20＋1000</strong> 攻城伤害，2 次合计 <strong>智力×40＋2000</strong>。</p>
+</details>
+<details class="abstract" id="skill-5" open="open">
+<summary>R · 暗黑之盾　冷却：3秒　35级解锁</summary>
+<p>解锁时一次性永久获得 <strong>力量 +50、智力 +50</strong>。</p>
+<p>可手动开关，开启后用魔法值吸收受到的全部伤害，<strong>每 1 点魔法值抵消 0.5 点伤害</strong>（即承受伤害需消耗双倍魔法值）。</p>
+</details>
+<details class="abstract" id="skill-6" open="open">
+<summary>T · 黑暗爆破　冷却：40秒　120级解锁</summary>
+<p>施法距离 600，无魔法消耗。指定一名敌人，立即造成 <strong>5000</strong> 点固定伤害并眩晕 <strong>2.5 秒</strong>；2 秒后在目标原位置 600 范围内爆发，对范围内敌人造成 <strong>智力×120</strong> 混乱伤害。</p>
+</details>
+<h2 id="_5">专属装备</h2>
+<p>七皇没有传统专属装备，但 Q 技能「黑色狂魂」与以下 4 件装备有特殊联动。携带任意一件即可将狂魂每次攻击的附加伤害从 <strong>智力×1</strong> 提升至 <strong>智力×3</strong>，同时携带多件不叠加：</p>
+<ul>
+<li><a href="/sao-wiki/items/副武器/I06I_红破机枪/">红破机枪</a>：41 层火焰狗领主约 33% 概率掉落。</li>
+<li><a href="/sao-wiki/items/武器/I0KN_异次融合枪·◆◆◆/">异次融合枪·◆◆◆</a>：3 城打造武器或升级获得。</li>
+<li><a href="/sao-wiki/items/装备道具/I053_楼兰-醉仙瓶/">楼兰-醉仙瓶</a>：楼兰副本王珏掉落，自带 +380 智力与回蓝，和七皇非常契合。</li>
+<li><a href="/sao-wiki/items/装备道具/I0L8_灵魂·艾斯特与蕾斯蒂亚/">灵魂·艾斯特与蕾斯蒂亚</a>：支持者专属奖励。</li>
+</ul>
+<p>携带前三件任意一件时，附加伤害有约 33% 概率为魔法伤害、其余为混乱伤害；只带<a href="/sao-wiki/items/装备道具/I053_楼兰-醉仙瓶/">楼兰-醉仙瓶</a>时全程为混乱伤害。</p>
+<p>同名道具<a href="/sao-wiki/items/不归类/I0OV_七皇の统治/">七皇の统治</a>是全英雄通用的后期生存装，对七皇没有额外专属效果。</p>
+<h2 id="_6">注意事项</h2>
+<ul>
+<li>游戏内说明称 R「暗黑之盾」能削弱 50% 伤害，实际是每 1 点魔法值只抵消 0.5 点伤害，耗蓝是受伤值的两倍，蓝量不够时很容易瞬间空蓝。</li>
+<li>游戏内说明把 T「黑暗爆破」的爆发范围写成 650，实际为 600。</li>
+<li>队伍里有<a href="/sao-wiki/heroes/一皇/">一皇</a>时，七皇每次升级还会全图给一皇永久加 1 点智力。</li>
+<li>Q、W 的召唤物伤害以及 E、T 均不支持多人同时使用；放 T 后的 2 秒延迟期间也不能再次触发。</li>
+</ul></article><aside class="side"><section class="skills"><h2>技能速查</h2><a href="#skill-1"><em class="long">天赋</em><span>黑暗鬼魂<small>被动 · 初始自带</small></span></a><a href="#skill-2"><em>Q</em><span>黑色狂魂<small>20秒 · 3级（20/40级进化）</small></span></a><a href="#skill-3"><em>W</em><span>暗黑星辰<small>25秒 · 10级（25/120级进化）</small></span></a><a href="#skill-4"><em>E</em><span>黑暗切割<small>18秒 · 25级</small></span></a><a href="#skill-5"><em>R</em><span>暗黑之盾<small>3秒 · 35级</small></span></a><a href="#skill-6"><em>T</em><span>黑暗爆破<small>40秒 · 120级</small></span></a></section><section class="contents"><h2>本页目录</h2><a href="#_2">怎么玩</a><a href="#_3">基础属性</a><a href="#_4">技能</a><a href="#_5">专属装备</a><a href="#_6">注意事项</a></section><section class="references"><h2>提到此条目的页面</h2><a href="/sao-wiki/items/副武器/I06I_红破机枪/">红破机枪</a><a href="/sao-wiki/items/武器/I0KN_异次融合枪·◆◆◆/">异次融合枪·◆◆◆</a><a href="/sao-wiki/items/装备道具/I053_楼兰-醉仙瓶/">楼兰-醉仙瓶</a><a href="/sao-wiki/items/装备道具/I0L8_灵魂·艾斯特与蕾斯蒂亚/">灵魂·艾斯特与蕾斯蒂亚</a></section></aside></div></div></main><footer class="frame colophon"><div><span>刀剑物语改图 · 2.62 终章</span><span>修订于 2026-12-26　crt106</span><span>本页访问 <b id="busuanzi_value_page_pv">…</b>　全站访问 <b id="busuanzi_value_site_pv">…</b></span></div><div><a href="https://github.com/crt106/sao-wiki">GitHub</a><a href="/sao-wiki/art/icons.txt">图标署名</a><a href="https://github.com/crt106/sao-wiki/edit/master/docs/heroes/七皇_动念女神.md">编辑此页</a><a href="#top">回到顶部 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevrons-up mark" aria-hidden="true"><path d="m17 11-5-5-5 5"></path><path d="m17 18-5-5-5 5"></path></svg></a></div></footer><dialog id="finder" aria-label="资料检索"><form class="query" role="search"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search mark" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg><input aria-label="搜索资料" type="search" placeholder="查英雄、技能、装备、楼层或 ID" autocomplete="off"><button type="button" data-close aria-label="关闭"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mark" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button></form><div class="search-modes"><button data-mode="quick" aria-pressed="true">条目与技能</button><button data-mode="full" aria-pressed="false">查全文</button><span id="count" aria-live="polite"></span></div><div class="results"></div></dialog><dialog id="artwork" aria-label="查看原图"><button data-close aria-label="关闭"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mark" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button><img alt=""></dialog><script type="module" src="/sao-wiki/static/Shell.astro_astro_type_script_index_0_lang.2inESRTU.js"></script><script defer src="https://cn.vercount.one/js"></script></body></html>

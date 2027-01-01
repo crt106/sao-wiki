@@ -1,1704 +1,221 @@
-<!DOCTYPE html><html lang="zh" class="no-js"><head>
-    
-      <meta charset="utf-8">
-      <meta name="viewport" content="width=device-width,initial-scale=1">
-      
-        <meta name="description" content="war3地图刀剑物语改图 游戏 Wiki，包含英雄图鉴、物品图鉴与各类资料。">
-      
-      
-      
-        <link rel="canonical" href="https://crt106.github.io/sao-wiki/info/%E7%95%8C%E9%9D%A2%E4%B8%8EHUD/">
-      
-      
-        <link rel="prev" href="../AI%E9%98%9F%E5%8F%8B/">
-      
-      
-        <link rel="next" href="../%E5%8F%AF%E5%90%88%E6%88%90%E7%89%A9%E5%93%81/">
-      
-      
-        
-      
-      
-      <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
-    
-    
-      
-        <title>界面与 HUD - 刀剑物语改图WIKI</title>
-      
-    
-    
-      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
-      
-        
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
-      
-      
-
-
-    
-    
-      
-    
-    
-      
-    
-    
-      <link rel="stylesheet" href="../../stylesheets/extra.css">
-    
-      <link rel="stylesheet" href="../../stylesheets/hero-vote.css">
-    
-      <link rel="stylesheet" href="../../stylesheets/heroes/_showtime.css">
-    
-      <link rel="stylesheet" href="../../stylesheets/heroes/remilia.css">
-    
-      <link rel="stylesheet" href="../../stylesheets/heroes/raiden.css">
-    
-      <link rel="stylesheet" href="../../stylesheets/heroes/amis.css">
-    
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
-    
-      
-
-    
-    
-  
-  
-
-  <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
-            html.glightbox-open { overflow: initial; height: 100%; }
-            .gslide-title { margin-top: 0px; user-select: text; }
-            .gslide-desc { color: #666; user-select: text; }
-            .gslide-image img { background: white; }
-            .gscrollbar-fixer { padding-right: 15px; }
-            .gdesc-inner { font-size: 0.75rem; }
-            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
-            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
-            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
-        </style></head>
-  
-  
-    
-    
-      
-    
-    
-    
-    
-    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
-  
-    
-    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
-    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
-    <label class="md-overlay" for="__drawer"></label>
-    <div data-md-component="skip">
-      
-        
-        <a href="#hud" class="md-skip">
-          跳转至
-        </a>
-      
-    </div>
-    <div data-md-component="announce">
-      
-    </div>
-    
-    
-      
-
-  
-
-<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
-  <nav class="md-header__inner md-grid" aria-label="页眉">
-    <a href="../.." title="刀剑物语改图WIKI" class="md-header__button md-logo" aria-label="刀剑物语改图WIKI" data-md-component="logo">
-      
-  
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
-
-    </a>
-    <label class="md-header__button md-icon" for="__drawer">
-      
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
-    </label>
-    <div class="md-header__title" data-md-component="header-title">
-      <div class="md-header__ellipsis">
-        <div class="md-header__topic">
-          <span class="md-ellipsis">
-            刀剑物语改图WIKI
-          </span>
-        </div>
-        <div class="md-header__topic" data-md-component="header-topic">
-          <span class="md-ellipsis">
-            
-              界面与 HUD
-            
-          </span>
-        </div>
-      </div>
-    </div>
-    
-      
-        <form class="md-header__option" data-md-component="palette">
-  
-    
-    
-    
-    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="切换到亮色模式" type="radio" name="__palette" id="__palette_0">
-    
-      <label class="md-header__button md-icon" title="切换到亮色模式" for="__palette_1" hidden="">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"></path></svg>
-      </label>
-    
-  
-    
-    
-    
-    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="切换到暗色模式" type="radio" name="__palette" id="__palette_1">
-    
-      <label class="md-header__button md-icon" title="切换到暗色模式" for="__palette_2" hidden="">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"></path></svg>
-      </label>
-    
-  
-    
-    
-    
-    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="跟随系统" type="radio" name="__palette" id="__palette_2">
-    
-      <label class="md-header__button md-icon" title="跟随系统" for="__palette_0" hidden="">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"></path></svg>
-      </label>
-    
-  
-</form>
-      
-    
-    
-      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
-    
-    
-    
-      
-      
-        <label class="md-header__button md-icon" for="__search">
-          
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
-        </label>
-        <div class="md-search" data-md-component="search" role="dialog">
-  <label class="md-search__overlay" for="__search"></label>
-  <div class="md-search__inner" role="search">
-    <form class="md-search__form" name="search">
-      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
-      <label class="md-search__icon md-icon" for="__search">
-        
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
-        
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
-      </label>
-      <nav class="md-search__options" aria-label="查找">
-        
-          <a href="javascript:void(0)" class="md-search__icon md-icon" title="分享" aria-label="分享" data-clipboard="" data-clipboard-text="" data-md-component="search-share" tabindex="-1">
-            
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"></path></svg>
-          </a>
-        
-        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
-          
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
-        </button>
-      </nav>
-      
-        <div class="md-search__suggest" data-md-component="search-suggest"></div>
-      
-    </form>
-    <div class="md-search__output">
-      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
-        <div class="md-search-result" data-md-component="search-result">
-          <div class="md-search-result__meta">
-            正在初始化搜索引擎
-          </div>
-          <ol class="md-search-result__list" role="presentation"></ol>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-      
-    
-    
-      <div class="md-header__source">
-        <a href="https://github.com/crt106/sao-wiki" title="前往仓库" class="md-source" data-md-component="source">
-  <div class="md-source__icon md-icon">
-    
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"></path></svg>
-  </div>
-  <div class="md-source__repository">
-    crt106/sao-wiki
-  </div>
-</a>
-      </div>
-    
-  </nav>
-  
-    
-      
-<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
-  <div class="md-grid">
-    <ul class="md-tabs__list">
-      
-        
-  
-  
-  
-  
-    <li class="md-tabs__item">
-      <a href="../.." class="md-tabs__link">
-        
-  
-  
-    
-  
-  首页
-
-      </a>
-    </li>
-  
-
-      
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../../heroes/" class="md-tabs__link">
-          
-  
-  
-    
-  
-  英雄图鉴
-
-        </a>
-      </li>
-    
-  
-
-      
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../../vote/" class="md-tabs__link">
-          
-  
-  
-    
-  
-  英雄投票
-
-        </a>
-      </li>
-    
-  
-
-      
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../../items/" class="md-tabs__link">
-          
-  
-  
-    
-  
-  物品图鉴
-
-        </a>
-      </li>
-    
-  
-
-      
-        
-  
-  
-  
-    
-  
-  
-    
-    
-      
-  
-  
-  
-    
-  
-  
-    
-    
-      <li class="md-tabs__item md-tabs__item--active">
-        <a href="../%E6%A5%BC%E5%B1%82/" class="md-tabs__link">
-          
-  
-  
-    
-  
-  游戏综合资料
-
-        </a>
-      </li>
-    
-  
-
-    
-  
-
-      
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../../changelogs/" class="md-tabs__link">
-          
-  
-  
-    
-  
-  改图更新日志
-
-        </a>
-      </li>
-    
-  
-
-      
-    </ul>
-  </div>
-</nav>
-    
-  
-</header>
-    
-    <div class="md-container" data-md-component="container">
-      
-      
-        
-      
-      <main class="md-main" data-md-component="main">
-        <div class="md-main__inner md-grid">
-          
-            
-              
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
-                <div class="md-sidebar__scrollwrap">
-                  <div class="md-sidebar__inner">
-                    
-
-
-  
-
-
-<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
-  <label class="md-nav__title" for="__drawer">
-    <a href="../.." title="刀剑物语改图WIKI" class="md-nav__button md-logo" aria-label="刀剑物语改图WIKI" data-md-component="logo">
-      
-  
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
-
-    </a>
-    刀剑物语改图WIKI
-  </label>
-  
-    <div class="md-nav__source">
-      <a href="https://github.com/crt106/sao-wiki" title="前往仓库" class="md-source" data-md-component="source">
-  <div class="md-source__icon md-icon">
-    
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"></path></svg>
-  </div>
-  <div class="md-source__repository">
-    crt106/sao-wiki
-  </div>
-</a>
-    </div>
-  
-  <ul class="md-nav__list" data-md-scrollfix="">
-    
-      
-      
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../.." class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    首页
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-      
-        
-          
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-    
-    
-    
-      
-      
-    
-    
-      
-        
-        
-      
-    
-    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
-      
-        
-  
-  
-  
-    <a href="../../heroes/" class="md-nav__link">
-      
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    英雄图鉴
-  
-
-    
-  </span>
-  
-  
-
-      
-        <span class="md-nav__icon md-icon"></span>
-      
-    </a>
-  
-
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-      
-        
-          
-        
-      
-    
-    
-    
-      
-      
-    
-    
-      
-        
-        
-      
-    
-    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
-      
-        
-  
-  
-  
-    <a href="../../vote/" class="md-nav__link">
-      
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    英雄投票
-  
-
-    
-  </span>
-  
-  
-
-      
-        <span class="md-nav__icon md-icon"></span>
-      
-    </a>
-  
-
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-      
-        
-          
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-    
-    
-    
-      
-      
-    
-    
-      
-        
-        
-      
-    
-    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
-      
-        
-  
-  
-  
-    <a href="../../items/" class="md-nav__link">
-      
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    物品图鉴
-  
-
-    
-  </span>
-  
-  
-
-      
-        <span class="md-nav__icon md-icon"></span>
-      
-    </a>
-  
-
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-    
-  
-  
-  
-    
-    
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-    
-    
-    
-      
-        
-        
-      
-      
-    
-    
-      
-    
-    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked="">
-        
-          
-          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    游戏综合资料
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_5">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    游戏综合资料
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    
-    
-      
-        
-          
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-    
-    
-    
-      
-      
-    
-    
-      
-        
-        
-      
-    
-    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
-      
-        
-  
-  
-  
-    <a href="../%E6%A5%BC%E5%B1%82/" class="md-nav__link">
-      
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    楼层信息(监修中 内容可能有误)
-  
-
-    
-  </span>
-  
-  
-
-      
-        <span class="md-nav__icon md-icon"></span>
-      
-    </a>
-  
-
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../AI%E9%98%9F%E5%8F%8B/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    AI 队友
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-    
-  
-  
-  
-    <li class="md-nav__item md-nav__item--active">
-      
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
-      
-      
-        
-      
-      
-        <label class="md-nav__link md-nav__link--active" for="__toc">
-          
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    界面与 HUD
-  
-
-    
-  </span>
-  
-  
-
-          <span class="md-nav__icon md-icon"></span>
-        </label>
-      
-      <a href="./" class="md-nav__link md-nav__link--active">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    界面与 HUD
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-      
-        
-
-  
-
-<nav class="md-nav md-nav--secondary" aria-label="本页目录">
-  
-  
-  
-    
-  
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      本页目录
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
-      
-        <li class="md-nav__item">
-  <a href="#hud_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        新版 HUD 显示内容
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        物品与属性提示
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#_2" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        右侧功能菜单
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#_3" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        常用操作
-      
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
-  
-</nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../%E5%8F%AF%E5%90%88%E6%88%90%E7%89%A9%E5%93%81/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    可合成物品
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../%E6%96%99%E7%90%86%E4%BB%BB%E5%8A%A1/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    料理任务
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../%E7%81%AB%E8%8A%B1%E6%83%8A%E5%96%9C%E5%95%86%E5%BA%97/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    火花惊喜商店
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../%E5%AD%98%E6%A1%A3%E4%B8%8E%E8%AF%BB%E6%A1%A3/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    存档与读档
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../%E5%B4%A9%E6%BA%83%E8%AF%8A%E6%96%AD%E4%B8%8E%E6%95%B0%E6%8D%AE%E8%AF%B4%E6%98%8E/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    崩溃诊断与数据说明
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../%E5%85%B6%E4%BB%96%E5%A5%BD%E7%8E%A9%E7%9A%84/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    其他好玩的
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-      
-        
-          
-        
-      
-        
-      
-        
-      
-    
-    
-    
-      
-      
-    
-    
-      
-        
-        
-      
-    
-    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
-      
-        
-  
-  
-  
-    <a href="../../changelogs/" class="md-nav__link">
-      
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    改图更新日志
-  
-
-    
-  </span>
-  
-  
-
-      
-        <span class="md-nav__icon md-icon"></span>
-      
-    </a>
-  
-
-      
-    </li>
-  
-
-    
-  </ul>
-</nav>
-                  </div>
-                </div>
-              </div>
-            
-            
-              
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
-                <div class="md-sidebar__scrollwrap">
-                  <div class="md-sidebar__inner">
-                    
-
-  
-
-<nav class="md-nav md-nav--secondary" aria-label="本页目录">
-  
-  
-  
-    
-  
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      本页目录
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
-      
-        <li class="md-nav__item">
-  <a href="#hud_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        新版 HUD 显示内容
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        物品与属性提示
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#_2" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        右侧功能菜单
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#_3" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        常用操作
-      
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
-  
-</nav>
-                  </div>
-                </div>
-              </div>
-            
-          
-          
-            <div class="md-content" data-md-component="content">
-              
-                
-
-
-
-  
-
-
-  <nav class="md-path" aria-label="导航栏">
-    <ol class="md-path__list">
-      
-        
-  
-  
-    <li class="md-path__item">
-      <a href="../.." class="md-path__link">
-        
-  <span class="md-ellipsis">
-    首页
-  </span>
-
-      </a>
-    </li>
-  
-
-      
-      
-        
-  
-  
-    
-    
-      
-  
-  
-    
-    
-      <li class="md-path__item">
-        <a href="../%E6%A5%BC%E5%B1%82/" class="md-path__link">
-          
-  <span class="md-ellipsis">
-    游戏综合资料
-  </span>
-
-        </a>
-      </li>
-    
-  
-
-    
-  
-
-      
-    </ol>
-  </nav>
-
-              
-              <article class="md-content__inner md-typeset">
-                
-                  
-
-
-  
-    <a href="https://github.com/crt106/sao-wiki/edit/master/docs/info/界面与HUD.md" title="编辑此页" class="md-content__button md-icon" rel="edit">
-      
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"></path></svg>
-    </a>
-  
-  
-
-
-<h1 id="hud">界面​与 HUD<a class="headerlink" href="#hud" title="复制链接">¶</a></h1>
-<p>2.52 提供​新版 SAO 风格 HUD 与​经典 Warcraft III 界面。开局​由 1 号位​的​房间​种族​决定：选择​兽族​时​使用​经典​界面；选择​人族​或​其他​种族​时​启用​新版 HUD。</p>
-<div class="admonition warning">
-<p class="admonition-title"><code>-hud</code> 不是​经典​界面​切换</p>
-<p>新版 HUD 初始化​后，输入 <code>-hud</code> 只会​隐藏​或​重新​显示​自定义​装饰​层；原生​按钮、小​地图、头像​位置​与​界面​布局​仍​保持​新版​安排。若​要​完整​经典​界面，需要​在​开局​前​选择​兽族​模式。</p>
-</div>
-<h2 id="hud_1">新版 HUD 显示​内容<a class="headerlink" href="#hud_1" title="复制链接">¶</a></h2>
-<ul>
-<li>底部​命令​台​整合​英雄 3D 肖像、生命／魔法、属性、技能、背包​与​功能​菜单。</li>
-<li>左​上​显示​自己​与​队友​卡片；顶部​显示​游戏​时间、当前​楼层​与​进度。</li>
-<li>右​上​资源​区​显示​金币、荣誉、人口，并​额外​显示​复活​次数​与​积分。</li>
-<li>英雄​状态​与​部分​物品​被动​会​显示​自定义​状态​槽，悬停​可​查看​说明​或​剩余时间。</li>
-<li>选中​商店​时，货架​会​显示​在​右侧​侧挂​面板，底部​仍​保留​自己​英雄​的​背包，方便​购买​时​核对​空位。</li>
-<li>多选​两个​以上​单位​时，命令​台上​方会​出现​最​多 12 格​的​多选​面板；点击​格子​可​切换​为​单选​该​单位。</li>
-</ul>
-<h2 id="_1">物品​与​属性​提示<a class="headerlink" href="#_1" title="复制链接">¶</a></h2>
-<ul>
-<li>悬停​背包​或​商店​物品​时，会​显示​新版​名称、类型、属性、技能​与​描述。</li>
-<li>取消​当前​单位​选择​后，把​鼠标​移​到​地面​物品​附近，也​能​显示​地面​物品​详情；若​没有​出现，先​按 <kbd>Esc</kbd> 或​点击​空地​清除​选中​单位。</li>
-<li>悬停​英雄​属性​区​可​查看​白字、绿字、护甲​类型​与​特殊​状态​等​补充​信息。</li>
-</ul>
-<h2 id="_2">右侧​功能​菜单<a class="headerlink" href="#_2" title="复制链接">¶</a></h2>
-<table>
+<!DOCTYPE html><html lang="zh-CN" data-view="ink" data-base="/sao-wiki/"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="界面与 HUD · 刀剑物语改图 Wiki，查英雄技能、装备获取、合成配方与主线攻略。"><title>界面与 HUD · 刀剑物语改图 Wiki</title><link rel="icon" href="/sao-wiki/art/crest.svg" type="image/svg+xml"><link rel="preload" as="font" type="font/woff2" href="/sao-wiki/art/sword.woff2" crossorigin="anonymous"><style>@font-face{font-family:Dao;src:url("/sao-wiki/art/sword.woff2") format("woff2");font-display:swap}</style><!-- 在样式计算前应用主题。存储被禁用时仍然可以跟随系统。 --><script>
+  {
+    const root = document.documentElement
+    const local = location.protocol === 'file:' ? new URLSearchParams(location.search) : null
+    function preference(key) {
+      const value = local?.get(key)
+      if (value) return value
+      try {
+        return localStorage.getItem('dao:' + key)
+      } catch {
+        return null
+      }
+    }
+    const mode = preference('theme')
+    const system = window.matchMedia('(prefers-color-scheme: dark)')
+    root.dataset.view = preference('view') === 'paper' ? 'paper' : 'ink'
+    root.dataset.preference = mode === 'light' || mode === 'dark' ? mode : 'system'
+    const apply = () => {
+      root.dataset.theme =
+        root.dataset.preference === 'system' ? (system.matches ? 'dark' : 'light') : root.dataset.preference
+    }
+    apply()
+    system.addEventListener('change', apply)
+    root.addEventListener('dao:theme', apply)
+  }
+</script><link rel="stylesheet" href="/sao-wiki/static/wiki.BAiuAfWf.css"><link rel="stylesheet" href="/sao-wiki/static/_..Bvk7sStv.css"></head><body class="inner" id="top"><a class="skip" href="#main">跳到正文</a><header class="mast"><div class="frame"><a class="brand" href="/sao-wiki/"><svg class="mark game-icon" data-icon="winged-sword" aria-hidden="true" viewBox="0 0 512 512"><path fill="currentColor" d="M246.78 18.656v101.22c7.988.266 16.003.267 24 0V18.655zm-72.155 110.406v30.813h168.313v-30.813c-55.755 12.73-113.104 12.604-168.313 0m-150.28 35.063l9.343 37.594l132.187 8.093l9.406.562l-.655 9.406c-2.594 38.077 5.257 78.673 25.563 112.44l7.625-146.47l-183.47-21.625zm463.186 0l-177.842 20.97l7.187 137.843c16.457-31.775 22.736-68.503 20.375-103.157l-.625-9.405l9.375-.563l132.188-8.093zm-260.624 14.438L216.25 383.188v44.187l44.375 66.53l43.03-65.342l-13-250h-22.53V429.5h-18.688V178.562zM38.186 220.72c3.52 11.234 8.043 23.026 13.345 34.936l104.5-8.562a232 232 0 0 1-.28-19.188zm435.502 0l-117.563 7.186c.172 6.353.077 12.768-.28 19.188l104.5 8.562c5.3-11.91 9.825-23.702 13.342-34.937zm-315.844 45l-97.72 8a439 439 0 0 0 17.782 31.81l84.063-18.28a219 219 0 0 1-4.126-21.53zm196.187 0a219 219 0 0 1-4.092 21.53l84.03 18.28a438 438 0 0 0 17.782-31.81zM167.19 305.25l-78.44 17.063c6.694 9.8 13.67 19.05 20.75 27.468l64.938-26.342a196 196 0 0 1-7.25-18.188zm177.5 0a197 197 0 0 1-7.25 18.188l64.937 26.343c7.08-8.415 14.056-17.666 20.75-27.467l-78.438-17.063z"/></svg>刀剑物语<small>WIKI</small></a><nav id="nav" aria-label="主导航"><a href="/sao-wiki/">首页</a><a href="/sao-wiki/heroes/">英雄图鉴</a><a href="/sao-wiki/items/">物品图鉴</a><a href="/sao-wiki/info/楼层/">楼层攻略</a><a href="/sao-wiki/info/可合成物品/">合成</a><a href="/sao-wiki/info/" aria-current="page">指南</a><a href="/sao-wiki/vote/">投票</a><a href="/sao-wiki/changelogs/">更新</a></nav><div class="tools"><button class="icon-btn" data-open-search aria-label="搜索"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search mark" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg></button><details id="appearance"><summary title="浅色、深色或跟随系统" aria-label="切换主题"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun mark" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon mark" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path></svg><span>主题</span></summary><div role="group" aria-label="页面配色"><button data-theme-option="light"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun mark" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg>浅色<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mark" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></button><button data-theme-option="dark"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon mark" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path></svg>深色<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mark" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></button><button data-theme-option="system"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-monitor mark" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"></rect><line x1="8" x2="16" y1="21" y2="21"></line><line x1="12" x2="12" y1="17" y2="21"></line></svg>跟随系统<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mark" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></button></div></details><button id="view" title="切换绘卷和速查布局"><span class="ink-only"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open mark" aria-hidden="true"><path d="M12 5v16"></path><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"></path></svg>速查</span><span class="paper-only"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gallery-horizontal mark" aria-hidden="true"><path d="M2 3v18"></path><rect width="12" height="18" x="6" y="3" rx="2"></rect><path d="M22 3v18"></path></svg>绘卷</span></button><button class="icon-btn" id="menu" aria-label="菜单" aria-controls="nav" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu mark" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg></button></div></div></header><main id="main"><div class="frame read"><div class="crumb"><a href="/sao-wiki/">首页</a><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right mark" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg><a href="/sao-wiki/info/">玩法指南</a><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right mark" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg><span>界面与 HUD</span></div><div class="heading" id="hud"><div><h1>界面与 HUD</h1></div></div><div class="reading"><article class="prose">
+<p>想用新版界面，先以 <strong>OpenGL 模式</strong>启动游戏，开局前请 <strong>1 号位选兽族以外的种族</strong>。进游戏后按回车打开聊天框，输入下表的指令。</p>
+<div class="scroll-table" tabindex="0"><table>
 <thead>
 <tr>
-<th>按钮</th>
-<th>当前​效果</th>
+<th>想做什么</th>
+<th>操作</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>选中​佣兵</td>
-<td>选中​自己​当前​存活​的​佣兵​或​契约​猫；没有​时​给出​提示</td>
+<td>切换深色和浅色</td>
+<td>新版默认浅色。点小地图标题左边的太阳或月亮，或输入 <code>-dark</code>。只影响自己，下局沿用。</td>
 </tr>
 <tr>
-<td>选中​宠物</td>
-<td>选中​自己​当前​存活​的​宠物；没有​时​给出​提示</td>
+<td>切换新版和旧版</td>
+<td>输入 <code>-ui</code>，只切换自己的自定义界面，下局沿用。加载失败或中途出错时会自动切到旧版。</td>
 </tr>
 <tr>
-<td>快速​回城</td>
-<td>只​把​主​英雄传​送到​起初​之镇​并​消耗 1 次​回城​次数；特殊​战斗​状态​下​不可​用</td>
+<td>显示或隐藏装饰</td>
+<td>输入 <code>-hud</code>。技能键、小地图和头像仍然保留。</td>
 </tr>
 <tr>
-<td>指令​帮助</td>
-<td>打开​游戏​内​帮助​页</td>
-</tr>
-<tr>
-<td>装备​图鉴</td>
-<td>当前​为​占位​按钮，后续​版本​开放</td>
-</tr>
-<tr>
-<td>隐藏​首领</td>
-<td>当前​为​占位​按钮，后续​版本​开放</td>
+<td>用经典界面</td>
+<td>开局前 1 号位选兽族，全队使用经典界面。这一局不能用 <code>-ui</code> 切回自定义界面。</td>
 </tr>
 </tbody>
-</table>
-<p>快速​回城​按钮​与​聊天​指令 <code>HC1</code> 的​目的地​和​限制​相同，但​按钮​只​传送​主​英雄；<code>HC1</code> 还​可能​连同​佣兵​英雄​一起​处理，并​分别​消耗​次数。</p>
-<h2 id="_3">常用​操作<a class="headerlink" href="#_3" title="复制链接">¶</a></h2>
+</table></div>
+<h2 id="_1">新版界面有什么</h2>
 <ul>
-<li><code>-hud</code>：隐藏／显示​新版 HUD 的​装饰​层。</li>
-<li><kbd>F9</kbd>：打开​原生​任务​面板。</li>
-<li><kbd>F10</kbd>：打开​原生​菜单。</li>
-<li><kbd>F11</kbd>：打开​原生​盟友​面板。</li>
-<li><kbd>F12</kbd>：打开​原生​消息​记录。</li>
+<li>底部是英雄头像、生命和魔法值、属性、技能、背包和功能菜单。</li>
+<li>左上是自己和队友的状态，顶部是游戏时间、当前楼层和进度。</li>
+<li>右上是金币、荣誉、人口、复活次数和积分。</li>
+<li>英雄状态和部分装备的被动会显示成图标，鼠标放上去能看说明和剩余时间。</li>
+<li>选中商店时，货架在右侧显示，底部仍然是自己的背包，方便看空位。</li>
+<li>选中两个以上单位时，会出现最多 12 格的列表，点一格就只选那个单位。</li>
 </ul>
-<p>新版​布局​会​接管​顶部​部分​按钮​的​位置；即使​某个​顶栏​图标​被​移出​可见​区，相应​功能键​仍​可​使用。</p>
-
-
-
-
-
-
-
-  
-    
-  
-  
-
-
-  <aside class="md-source-file">
-    
-      
-  <span class="md-source-file__fact">
-    <span class="md-icon" title="最后更新">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
-    </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="2026年9月13日 16:28:49 UTC">2026年9月13日</span>
-  </span>
-
-    
-    
-    
-      
-  
-  <span class="md-source-file__fact">
-    <span class="md-icon" title="贡献者">
-      
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 4a4 4 0 0 1 4 4 4 4 0 0 1-4 4 4 4 0 0 1-4-4 4 4 0 0 1 4-4m0 10c4.42 0 8 1.79 8 4v2H4v-2c0-2.21 3.58-4 8-4"></path></svg>
-      
-    </span>
-    <nav>
-      crt106
-    </nav>
-  </span>
-
-    
-    
-    
-    
-    
-    <span class="md-source-file__fact">
-      <span class="md-icon" title="地图版本">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 6.5A2.5 2.5 0 0 1 14.5 9a2.5 2.5 0 0 1-2.5 2.5A2.5 2.5 0 0 1 9.5 9 2.5 2.5 0 0 1 12 6.5M12 2a7 7 0 0 1 7 7c0 5.25-7 13-7 13S5 14.25 5 9a7 7 0 0 1 7-7m0 2a5 5 0 0 0-5 5c0 1 0 3 5 9.71C17 12 17 10 17 9a5 5 0 0 0-5-5"></path></svg>
-      </span>
-      2.52 狂猎
-    </span>
-    
-  </aside>
-
-
-
-
-
-                
-              </article>
-            </div>
-          
-          
-<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
-        </div>
-        
-          <button type="button" class="md-top md-icon" data-md-component="top" hidden="">
-  
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
-  回到页面顶部
-</button>
-        
-      </main>
-      
-        <footer class="md-footer">
-  
-  <div class="md-footer-meta md-typeset">
-    <div class="md-footer-meta__inner md-grid">
-      <div class="md-copyright">
-  
-  
-    Made with
-    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
-      Material for MkDocs
-    </a>
-  
-</div>
-      
-    </div>
-  </div>
-</footer>
-      
-    </div>
-    <div class="md-dialog" data-md-component="dialog">
-      <div class="md-dialog__inner md-typeset"></div>
-    </div>
-    
-      <div class="md-progress" data-md-component="progress" role="progressbar"></div>
-    
-    
-    
-      
-      
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.instant.prefetch", "navigation.instant.progress", "navigation.tracking", "navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.path", "navigation.prune", "search.highlight", "search.suggest", "search.share", "content.tooltips", "content.code.copy", "content.action.edit", "toc.follow"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
-    
-    
-  
-      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
-      
-        <script src="../../javascripts/hero-vote-data.js"></script>
-      
-        <script src="../../javascripts/hero-vote.js"></script>
-      
-        <script src="../../javascripts/hero-showtime.js"></script>
-      
-        <script src="../../javascripts/hero-raiden.js"></script>
-      
-        <script src="../../javascripts/hero-amis.js"></script>
-      
-    
-
-  
-  <script defer="" src="https://cn.vercount.one/js"></script>
-
-  <script>
-    /**
-     * 通过 JS 将计数条注入到 .md-footer 内部，而非追加到 footer 块之外。
-     * 避免额外 DOM 节点导致 Material 主题侧边栏高度计算错误（sidebar 溢出 footer）。
-     *
-     * 同时处理 navigation.instant 的 Ajax 跳转：每次页面切换后重新注入
-     * Vercount 脚本，使其读取新 URL 并更新计数。
-     */
-    document$.subscribe(function () {
-      var footer = document.querySelector('.md-footer');
-      if (footer && !footer.querySelector('.vercount-bar')) {
-        var bar = document.createElement('div');
-        bar.className = 'vercount-bar';
-        bar.setAttribute('style', [
-          'text-align:center',
-          'padding:0.45rem 1rem',
-          'font-size:0.72rem',
-          'color:var(--md-footer-fg-color--light)',
-          'background:var(--md-footer-bg-color--dark)'
-        ].join(';'));
-        bar.innerHTML =
-          '本页访问 <span id="busuanzi_value_page_pv" style="font-weight:600">…</span> 次' +
-          ' &nbsp;|&nbsp; ' +
-          '全站访问 <span id="busuanzi_value_site_pv" style="font-weight:600">…</span> 次';
-        footer.appendChild(bar);
-      }
-
-      var old = document.querySelector('script[src*="vercount.one"]');
-      if (old) old.remove();
-      var s = document.createElement('script');
-      s.defer = true;
-      s.src = 'https://cn.vercount.one/js';
-      document.head.appendChild(s);
-    });
-  </script>
-
-  
-<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
-document$.subscribe(()=>{ lightbox.reload(); });
-</script></body></html>
+<h2 id="catalog">查身上的装备和技能</h2>
+<p>点右侧菜单的<strong>装备图鉴</strong>。有装备时先打开「当前装备」，能看主英雄背包里的六格和最近 12 件已炼化的装备。身上没有装备时直接打开「全部装备」。只想在聊天框列出身上装备的效果，也可以输入 <code>-cxitem</code>。</p>
+<ul>
+<li>装备、英雄和帮助页都可以用<strong>全拼、首字母或混拼</strong>搜索。例如输入 <code>pfzd</code> 找判罚之钉，输入 <code>liliang</code> 找带力量的装备。</li>
+<li>拼音能搜名字、分类和属性名。想搜效果正文，请输入中文。按 <strong>Esc</strong> 关闭图鉴。</li>
+<li>游戏里主要列装备效果。查掉落、配方、楼层和首领打法，点「攻略」里的网址打开 Wiki。两个网址内容相同。</li>
+</ul>
+<h2 id="lighting">光影、血条和技能特写</h2>
+<p>本次 2.62 正式包和测试包都带光影和新血条。队友技能太亮时，先试 <code>-dr team 20</code>，自己技能的亮度不变。</p>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>聊天指令</th>
+<th>效果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>-dr</code></td>
+<td>查看当前光影设置与用法</td>
+</tr>
+<tr>
+<td><code>-dr self 80</code>、<code>-dr team 20</code></td>
+<td>分别调整自己和队友的强度，数字可换成 0～100 的整数</td>
+</tr>
+<tr>
+<td><code>-dr off</code>、<code>-dr on</code></td>
+<td>关闭或开启光影增强</td>
+</tr>
+<tr>
+<td><code>-dr r off</code>、<code>-dr r on</code></td>
+<td>关闭或开启<a data-code="HVsn" href="/sao-wiki/heroes/薇斯纳/"><i aria-hidden="true" class="sprite" style="background-image:url('/sao-wiki/art/heroes0.webp');background-position:55.5556% 55.5556%"></i>薇斯纳</a>的 R 特写，从下次施放生效。关闭特写会省去 0.7 秒起手</td>
+</tr>
+<tr>
+<td><code>-dr reset</code></td>
+<td>恢复默认光影设置</td>
+</tr>
+<tr>
+<td><code>-hp off</code>、<code>-hp on</code></td>
+<td>在原生血条和新版英雄、首领头顶血条之间切换，只影响自己</td>
+</tr>
+</tbody>
+</table></div>
+<p>断线重连时，游戏会暂时降低本机界面的刷新频率，减少部分光影。追上队伍进度后会恢复。</p>
+<h2 id="preview">单击预览技能</h2>
+<p>普通自选或随机模式下，<strong>单击选角区里还没被选走的英雄</strong>，底栏会预览这名英雄到 120 级时的技能。悬停可查解锁等级、冷却、耗蓝和说明。变身后才有的技能会尽量列在右侧。想选这名英雄时再双击。</p>
+<p>仅新版自定义界面提供这项预览。OMG 模式直接看三选一卡片，卡片会列出原版技能的冷却和耗蓝。完整候选见 <a href="/sao-wiki/info/OMG/#pool">OMG 选卡表</a>。</p>
+<h2 id="states">英雄与装备状态</h2>
+<ul>
+<li><a href="/sao-wiki/heroes/薇斯纳/">薇斯纳</a>可查看剑气、整肃和 Q 的连段，风涡图标显示剩余时间。</li>
+<li><a href="/sao-wiki/heroes/流萤·末光/">流萤·末光</a>可查看微光、约定、展翼时间和不熄冷却。</li>
+<li>装备<a href="/sao-wiki/items/不归类/I2M7_判罚之钉/">判罚之钉</a>后可以查看当前权能和剩余冷却。</li>
+</ul>
+<h2 id="trial-status">实验装备的状态图标</h2>
+<p>在新旧两套自定义界面中，携带 <a href="/sao-wiki/info/可合成物品/#trial-forge">2.62 实验装备</a>时，暗底数字表示剩余冷却秒数。亮起时，各图标的读法不同。</p>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>图标</th>
+<th>数字含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>修罗·还魂</td>
+<td>距离下次免死还要等多少秒。两副新面具共用。</td>
+</tr>
+<tr>
+<td>修罗·破阵</td>
+<td>1、2 是已命中的刀数，<strong>3 表示反击就绪</strong>。</td>
+</tr>
+<tr>
+<td>修罗·引魂</td>
+<td>已累计的实际法力消耗，满 50 点触发结界。</td>
+</tr>
+<tr>
+<td>穿云连弩</td>
+<td>已命中的普攻次数。第三击发动后进入冷却。</td>
+</tr>
+<tr>
+<td>引魂·护盾 / 赤潮·守卫</td>
+<td>还可吸收或抵挡的伤害量。</td>
+</tr>
+<tr>
+<td>静潮法典</td>
+<td>就绪时亮起，首次有效命中后显示本次施法剩余的增伤额度。没有适配招式时不显示。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="_2">看物品和属性</h2>
+<ul>
+<li>鼠标放在背包或商店物品上，会显示属性、技能和说明。</li>
+<li>看地上的物品：先按 <kbd>Esc</kbd> 或点空地取消选中，再把鼠标移过去。</li>
+<li>鼠标放在英雄属性上，可以看基础值、加成和护甲类型。</li>
+</ul>
+<h2 id="_3">右侧菜单</h2>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>按钮</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>选中佣兵</td>
+<td>选中自己的佣兵或契约猫</td>
+</tr>
+<tr>
+<td>选中宠物</td>
+<td>选中自己的宠物</td>
+</tr>
+<tr>
+<td>快速回城</td>
+<td>把主英雄传送回起初之镇，消耗 1 次回城次数。部分 Boss 战中不能用</td>
+</tr>
+<tr>
+<td>指令帮助</td>
+<td>打开游戏内帮助</td>
+</tr>
+<tr>
+<td>装备图鉴</td>
+<td>在新版中<a href="#catalog">查装备、英雄和帮助</a>。旧版没有图鉴，可先在聊天框输入 <code>-ui</code> 切到新版</td>
+</tr>
+<tr>
+<td>隐藏首领</td>
+<td>查看<a href="/sao-wiki/info/终章前的首领清单/">终章前的击破清单</a>，共 25 项，含<a href="/sao-wiki/info/楼层/隐藏与副本Boss/永恒超验统辖矩阵/">永恒超验统辖矩阵</a>。旧版用聊天文字显示</td>
+</tr>
+</tbody>
+</table></div>
+<p>快速回城只传送主英雄。聊天输入 <code>HC1</code> 会把佣兵也带回去，但会多扣次数。其他城镇的回城指令见<a href="/sao-wiki/items/特殊/传送与副本入口/">传送与副本入口</a>。</p>
+<h2 id="_4">快捷键</h2>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>按键</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>F9</kbd></td>
+<td>任务</td>
+</tr>
+<tr>
+<td><kbd>F10</kbd></td>
+<td>菜单</td>
+</tr>
+<tr>
+<td><kbd>F11</kbd></td>
+<td>盟友</td>
+</tr>
+<tr>
+<td><kbd>F12</kbd></td>
+<td>消息记录</td>
+</tr>
+</tbody>
+</table></div>
+<p>新版界面里有些顶部按钮看不到，但快捷键仍然能用。</p></article><aside class="side"><section class="contents"><h2>本页目录</h2><a href="#_1">新版界面有什么</a><a href="#catalog">查身上的装备和技能</a><a href="#lighting">光影、血条和技能特写</a><a href="#preview">单击预览技能</a><a href="#states">英雄与装备状态</a><a href="#trial-status">实验装备的状态图标</a><a href="#_2">看物品和属性</a><a href="#_3">右侧菜单</a><a href="#_4">快捷键</a></section><section class="references"><h2>提到此条目的页面</h2><a href="/sao-wiki/heroes/薇斯纳/">雪宴之锋·薇斯纳</a></section></aside></div></div></main><footer class="frame colophon"><div><span>刀剑物语改图 · 2.62 终章</span><span>修订于 2027-01-01　crt106</span><span>本页访问 <b id="busuanzi_value_page_pv">…</b>　全站访问 <b id="busuanzi_value_site_pv">…</b></span></div><div><a href="https://github.com/crt106/sao-wiki">GitHub</a><a href="/sao-wiki/art/icons.txt">图标署名</a><a href="https://github.com/crt106/sao-wiki/edit/master/docs/info/界面与HUD.md">编辑此页</a><a href="#top">回到顶部 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevrons-up mark" aria-hidden="true"><path d="m17 11-5-5-5 5"></path><path d="m17 18-5-5-5 5"></path></svg></a></div></footer><dialog id="finder" aria-label="资料检索"><form class="query" role="search"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search mark" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg><input aria-label="搜索资料" type="search" placeholder="查英雄、技能、装备、楼层或 ID" autocomplete="off"><button type="button" data-close aria-label="关闭"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mark" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button></form><div class="search-modes"><button data-mode="quick" aria-pressed="true">条目与技能</button><button data-mode="full" aria-pressed="false">查全文</button><span id="count" aria-live="polite"></span></div><div class="results"></div></dialog><dialog id="artwork" aria-label="查看原图"><button data-close aria-label="关闭"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mark" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button><img alt=""></dialog><script type="module" src="/sao-wiki/static/Shell.astro_astro_type_script_index_0_lang.2inESRTU.js"></script><script defer src="https://cn.vercount.one/js"></script></body></html>

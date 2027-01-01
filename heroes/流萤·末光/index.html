@@ -1,0 +1,115 @@
+<!DOCTYPE html><html lang="zh-CN" data-view="ink" data-base="/sao-wiki/"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="流萤·末光 · 刀剑物语改图 Wiki，查英雄技能、装备获取、合成配方与主线攻略。"><title>流萤·末光 · 刀剑物语改图 Wiki</title><link rel="icon" href="/sao-wiki/art/crest.svg" type="image/svg+xml"><link rel="preload" as="font" type="font/woff2" href="/sao-wiki/art/sword.woff2" crossorigin="anonymous"><style>@font-face{font-family:Dao;src:url("/sao-wiki/art/sword.woff2") format("woff2");font-display:swap}</style><!-- 在样式计算前应用主题。存储被禁用时仍然可以跟随系统。 --><script>
+  {
+    const root = document.documentElement
+    const local = location.protocol === 'file:' ? new URLSearchParams(location.search) : null
+    function preference(key) {
+      const value = local?.get(key)
+      if (value) return value
+      try {
+        return localStorage.getItem('dao:' + key)
+      } catch {
+        return null
+      }
+    }
+    const mode = preference('theme')
+    const system = window.matchMedia('(prefers-color-scheme: dark)')
+    root.dataset.view = preference('view') === 'paper' ? 'paper' : 'ink'
+    root.dataset.preference = mode === 'light' || mode === 'dark' ? mode : 'system'
+    const apply = () => {
+      root.dataset.theme =
+        root.dataset.preference === 'system' ? (system.matches ? 'dark' : 'light') : root.dataset.preference
+    }
+    apply()
+    system.addEventListener('change', apply)
+    root.addEventListener('dao:theme', apply)
+  }
+</script><link rel="stylesheet" href="/sao-wiki/static/wiki.BAiuAfWf.css"><link rel="stylesheet" href="/sao-wiki/static/_..Bvk7sStv.css"></head><body class="inner" id="top"><a class="skip" href="#main">跳到正文</a><header class="mast"><div class="frame"><a class="brand" href="/sao-wiki/"><svg class="mark game-icon" data-icon="winged-sword" aria-hidden="true" viewBox="0 0 512 512"><path fill="currentColor" d="M246.78 18.656v101.22c7.988.266 16.003.267 24 0V18.655zm-72.155 110.406v30.813h168.313v-30.813c-55.755 12.73-113.104 12.604-168.313 0m-150.28 35.063l9.343 37.594l132.187 8.093l9.406.562l-.655 9.406c-2.594 38.077 5.257 78.673 25.563 112.44l7.625-146.47l-183.47-21.625zm463.186 0l-177.842 20.97l7.187 137.843c16.457-31.775 22.736-68.503 20.375-103.157l-.625-9.405l9.375-.563l132.188-8.093zm-260.624 14.438L216.25 383.188v44.187l44.375 66.53l43.03-65.342l-13-250h-22.53V429.5h-18.688V178.562zM38.186 220.72c3.52 11.234 8.043 23.026 13.345 34.936l104.5-8.562a232 232 0 0 1-.28-19.188zm435.502 0l-117.563 7.186c.172 6.353.077 12.768-.28 19.188l104.5 8.562c5.3-11.91 9.825-23.702 13.342-34.937zm-315.844 45l-97.72 8a439 439 0 0 0 17.782 31.81l84.063-18.28a219 219 0 0 1-4.126-21.53zm196.187 0a219 219 0 0 1-4.092 21.53l84.03 18.28a438 438 0 0 0 17.782-31.81zM167.19 305.25l-78.44 17.063c6.694 9.8 13.67 19.05 20.75 27.468l64.938-26.342a196 196 0 0 1-7.25-18.188zm177.5 0a197 197 0 0 1-7.25 18.188l64.937 26.343c7.08-8.415 14.056-17.666 20.75-27.467l-78.438-17.063z"/></svg>刀剑物语<small>WIKI</small></a><nav id="nav" aria-label="主导航"><a href="/sao-wiki/">首页</a><a href="/sao-wiki/heroes/" aria-current="page">英雄图鉴</a><a href="/sao-wiki/items/">物品图鉴</a><a href="/sao-wiki/info/楼层/">楼层攻略</a><a href="/sao-wiki/info/可合成物品/">合成</a><a href="/sao-wiki/info/">指南</a><a href="/sao-wiki/vote/">投票</a><a href="/sao-wiki/changelogs/">更新</a></nav><div class="tools"><button class="icon-btn" data-open-search aria-label="搜索"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search mark" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg></button><details id="appearance"><summary title="浅色、深色或跟随系统" aria-label="切换主题"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun mark" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon mark" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path></svg><span>主题</span></summary><div role="group" aria-label="页面配色"><button data-theme-option="light"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun mark" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg>浅色<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mark" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></button><button data-theme-option="dark"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon mark" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path></svg>深色<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mark" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></button><button data-theme-option="system"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-monitor mark" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"></rect><line x1="8" x2="16" y1="21" y2="21"></line><line x1="12" x2="12" y1="17" y2="21"></line></svg>跟随系统<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mark" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></button></div></details><button id="view" title="切换绘卷和速查布局"><span class="ink-only"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open mark" aria-hidden="true"><path d="M12 5v16"></path><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"></path></svg>速查</span><span class="paper-only"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gallery-horizontal mark" aria-hidden="true"><path d="M2 3v18"></path><rect width="12" height="18" x="6" y="3" rx="2"></rect><path d="M22 3v18"></path></svg>绘卷</span></button><button class="icon-btn" id="menu" aria-label="菜单" aria-controls="nav" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu mark" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg></button></div></div></header><main id="main"><div class="frame read"><div class="crumb"><a href="/sao-wiki/">首页</a><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right mark" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg><a href="/sao-wiki/heroes/">英雄图鉴</a><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right mark" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg><span>流萤·末光</span></div><div class="heading" id="_1"><i class="sprite" style="background-image:url(&quot;/sao-wiki/art/heroes0.webp&quot;);background-position:44.44444444444444% 33.333333333333336%" aria-hidden="true"></i><div><h1>流萤·末光</h1><div class="titleline entry-subtitle hero-subtitle"><span>力量　/　展翼突进、范围爆发与免死</span><span class="entry-id">英雄 ID <code class="rawcode">HFfl</code></span></div></div></div><div class="reading"><article class="prose">
+<p><strong>主属性</strong>：力量 · <strong>攻击距离</strong>：150 · <strong>定位</strong>：展翼突进、范围爆发与免死</p>
+<p>这是选角区的可用英雄。找火花惊喜商店附近的隐藏首领，请看<a href="/sao-wiki/info/楼层/隐藏与副本Boss/流萤/">流萤·萨姆攻略</a>。</p>
+<p>普攻和技能攒微光，开 E 把微光换成展翼时间。<strong>先 W、再 E、最后 Q</strong>，能把双人合击的增伤留给俯冲。急需进场时也能直接开 R，落地后还有至少 6 秒展翼。</p>
+<h2 id="_2">基础属性</h2>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>属性</th>
+<th style="text-align: right;">初始值</th>
+<th style="text-align: right;">每级成长</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>力量</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">+1.5</td>
+</tr>
+<tr>
+<td>敏捷</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">+1</td>
+</tr>
+<tr>
+<td>智力</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">+1</td>
+</tr>
+</tbody>
+</table></div>
+<p>基础生命 1,000，基础魔法值 300，攻击间隔 1.8 秒。</p>
+<p>普通模式初始拥有 <strong>D 和 Q</strong>，升级后自动学会其余技能。<strong>W 10 级，E 20 级，R 35 级，F 120 级</strong>。技能均不耗蓝。</p>
+<h2 id="_3">技能</h2>
+<details class="abstract" id="skill-1" open="open">
+<summary>D · 余烬微光　被动　初始拥有</summary>
+<p>普攻命中追加 <strong>力量 ×6</strong> 伤害并获得 1 点微光。展翼期间，追加伤害会溅射至目标周围 300 范围。技能命中获得 2 点微光，同一次施放只计一次。最多储存 10 点。</p>
+</details>
+<details class="abstract" id="skill-2" open="open">
+<summary>Q · 指尖星河／向光俯冲　冷却：6秒　魔法：0　初始拥有</summary>
+<p><strong>指尖星河</strong>沿直线造成 <strong>力量 ×60</strong> 伤害，在约 980 码处爆开，对 270 范围再造成 <strong>力量 ×90</strong>。让敌人站在射线末端，有机会同时命中两段。</p>
+<p><strong>展翼后换成向光俯冲</strong>，飞向 900 码内的目标点，落地对 620 范围造成 <strong>力量 ×280</strong> 伤害，击飞普通敌人。飞行中减伤提高到 30%，与展翼的 20% 不叠加。</p>
+</details>
+<details class="abstract" id="skill-3" open="open">
+<summary>W · 双人合击　冷却：12秒　魔法：0　10级解锁</summary>
+<p>与开拓者一同腾空，腾空期间免伤。从合剑落点向前依次升起光柱，沿 1,180 码直线造成 <strong>力量 ×200</strong> 伤害。</p>
+<p>施放后获得「约定」，<strong>下一次 Q 伤害提高 50%</strong>。约定没有倒计时，中途开 E 也不会消耗它，但阵亡或读档后会清空。强化俯冲的基础倍率可达力量 ×420。</p>
+</details>
+<details class="abstract" id="skill-4" open="open">
+<summary>E · 星火展翼　冷却：24秒　魔法：0　20级解锁</summary>
+<p>蝶茧绽开时对周围 600 范围造成 <strong>力量 ×160</strong> 伤害并眩晕 1.5 秒，自己回复 <strong>力量 ×35</strong> 点生命。</p>
+<p>消耗全部微光。展翼持续 <strong>8 秒 + 微光点数 ×0.4 秒</strong>，满微光时为 12 秒。展翼期间受到的伤害降低 20%，普攻附伤变为溅射，Q 换成俯冲。技能演出期间展翼倒计时暂停。</p>
+</details>
+<details class="abstract" id="skill-5" open="open">
+<summary>R · 星海终幕　冷却：120秒　魔法：0　35级解锁</summary>
+<p>施放时立即展翼，演出全程无敌。落幕后至少保留 6 秒展翼。</p>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>命中效果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>五次震荡</td>
+<td>周围 1,100 范围，每次力量 ×45</td>
+</tr>
+<tr>
+<td>萨姆协击</td>
+<td>22 台萨姆分散砸落，每个落点 300 范围内造成力量 ×30。单个目标只吃到覆盖它的落点</td>
+</tr>
+<tr>
+<td>巨剑落地</td>
+<td>周围 1,100 范围造成力量 ×130，眩晕 1.5 秒，拉近普通敌人</td>
+</tr>
+<tr>
+<td>光球爆发</td>
+<td>同范围再造成力量 ×360</td>
+</tr>
+</tbody>
+</table></div>
+</details>
+<details class="abstract" id="skill-6" open="open">
+<summary>F · 向死而生　被动　120级解锁</summary>
+<p>技能和普攻追加伤害提高 30%，向光俯冲冷却缩短至 <strong>4 秒</strong>。</p>
+<p><strong>不熄</strong>每 180 秒可抵挡一次致命伤害，随后无敌 2 秒并展翼 12 秒。若生命低于上限的 40%，立即回到 40%。只有免死效果需要等待冷却。</p>
+</details>
+<h2 id="omg">OMG 模式</h2>
+<p><a href="/sao-wiki/info/OMG/#pool">选卡池</a>提供 <strong>Q、W、R</strong>，队友可以一起选。同时持有 W 和 Q 可以打出「约定」强化。展翼换招、微光和不熄属于本体机制，即使同时抽到流萤的 R 和 Q，也无法在 OMG 中把 Q 换成俯冲。</p></article><aside class="side"><section class="skills"><h2>技能速查</h2><a href="#skill-1"><em>D</em><span>余烬微光<small>被动 · 初始拥有</small></span></a><a href="#skill-2"><em>Q</em><span>指尖星河／向光俯冲<small>6秒 · 初始拥有</small></span></a><a href="#skill-3"><em>W</em><span>双人合击<small>12秒 · 10级</small></span></a><a href="#skill-4"><em>E</em><span>星火展翼<small>24秒 · 20级</small></span></a><a href="#skill-5"><em>R</em><span>星海终幕<small>120秒 · 35级</small></span></a><a href="#skill-6"><em>F</em><span>向死而生<small>被动 · 120级</small></span></a></section><section class="contents"><h2>本页目录</h2><a href="#_2">基础属性</a><a href="#_3">技能</a><a href="#omg">OMG 模式</a></section><section class="references"><h2>提到此条目的页面</h2><a href="/sao-wiki/info/楼层/隐藏与副本Boss/流萤/">隐藏 Boss · 流萤</a></section></aside></div></div></main><footer class="frame colophon"><div><span>刀剑物语改图 · 2.62 终章</span><span>修订于 2027-01-01　crt106</span><span>本页访问 <b id="busuanzi_value_page_pv">…</b>　全站访问 <b id="busuanzi_value_site_pv">…</b></span></div><div><a href="https://github.com/crt106/sao-wiki">GitHub</a><a href="/sao-wiki/art/icons.txt">图标署名</a><a href="https://github.com/crt106/sao-wiki/edit/master/docs/heroes/流萤·末光.md">编辑此页</a><a href="#top">回到顶部 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevrons-up mark" aria-hidden="true"><path d="m17 11-5-5-5 5"></path><path d="m17 18-5-5-5 5"></path></svg></a></div></footer><dialog id="finder" aria-label="资料检索"><form class="query" role="search"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search mark" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg><input aria-label="搜索资料" type="search" placeholder="查英雄、技能、装备、楼层或 ID" autocomplete="off"><button type="button" data-close aria-label="关闭"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mark" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button></form><div class="search-modes"><button data-mode="quick" aria-pressed="true">条目与技能</button><button data-mode="full" aria-pressed="false">查全文</button><span id="count" aria-live="polite"></span></div><div class="results"></div></dialog><dialog id="artwork" aria-label="查看原图"><button data-close aria-label="关闭"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mark" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button><img alt=""></dialog><script type="module" src="/sao-wiki/static/Shell.astro_astro_type_script_index_0_lang.2inESRTU.js"></script><script defer src="https://cn.vercount.one/js"></script></body></html>
