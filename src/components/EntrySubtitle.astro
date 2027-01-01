@@ -1,0 +1,20 @@
+---
+import type { Page } from '../lib/wiki'
+interface Props {
+  page: Page
+}
+const { hero, category, code, unitId } = Astro.props.page
+const caption = hero
+  ? hero.banner
+    ? hero.alias
+    : [hero.attribute, hero.role || '英雄图鉴'].filter(Boolean).join('　/　')
+  : category
+const kind = code ? '物品' : hero ? '英雄' : '单位'
+---
+
+<div class:list={['titleline', 'entry-subtitle', { 'hero-subtitle': hero }]}>
+  {caption && <span>{caption}</span>}
+  <span class="entry-id">
+    {kind} ID <code class="rawcode">{code || unitId}</code>
+  </span>
+</div>

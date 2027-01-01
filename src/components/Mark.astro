@@ -1,0 +1,39 @@
+---
+import ArrowRight from '@lucide/astro/icons/arrow-right'
+import BookOpen from '@lucide/astro/icons/book-open'
+import Check from '@lucide/astro/icons/check'
+import ChevronRight from '@lucide/astro/icons/chevron-right'
+import ChevronsUp from '@lucide/astro/icons/chevrons-up'
+import GalleryHorizontal from '@lucide/astro/icons/gallery-horizontal'
+import Maximize from '@lucide/astro/icons/maximize'
+import Menu from '@lucide/astro/icons/menu'
+import Monitor from '@lucide/astro/icons/monitor'
+import Moon from '@lucide/astro/icons/moon'
+import Play from '@lucide/astro/icons/play'
+import Search from '@lucide/astro/icons/search'
+import Sun from '@lucide/astro/icons/sun'
+import X from '@lucide/astro/icons/x'
+
+const glyphs = {
+  search: Search,
+  next: ChevronRight,
+  arrow: ArrowRight,
+  close: X,
+  menu: Menu,
+  light: Sun,
+  dark: Moon,
+  system: Monitor,
+  check: Check,
+  book: BookOpen,
+  gallery: GalleryHorizontal,
+  up: ChevronsUp,
+  play: Play,
+  zoom: Maximize,
+}
+interface Props {
+  name: keyof typeof glyphs
+}
+const Icon = glyphs[Astro.props.name]
+---
+
+<Icon class="mark" stroke-width={1.8} aria-hidden="true" />

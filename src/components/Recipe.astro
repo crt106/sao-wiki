@@ -1,0 +1,38 @@
+---
+import Portrait from './Portrait.astro'
+import Mark from './Mark.astro'
+import { recipes, items, url, sections } from '../lib/wiki'
+interface Props {
+  code: string
+}
+const { code } = Astro.props
+const result = items[code]
+---
+
+{recipes[code]?.map((r) => (
+  <div class="recipe">
+    <div class="formula">
+      {r.parts.map(({ code: id, count }, n) => (
+        <>
+          {n > 0 && <i>＋</i>}
+          <a href={url(items[id].slug)}>
+            <Portrait page={items[id]} />
+            <span>
+              {items[id].title}
+              {count > 1 && <b> ×{count}</b>}
+            </span>
+          </a>
+        </>
+      ))}
+      <Mark name="arrow" />
+      <a href={url(result.slug)} class="product">
+        <Portrait page={result} />
+        {result.title}
+      </a>
+    </div>
+    <small>
+      <a href={url(sections.forge + '#' + r.id)}>{r.label} · 查看配方表</a>
+      {r.note && '　' + r.note}
+    </small>
+  </div>
+))}

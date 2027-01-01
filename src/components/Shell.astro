@@ -1,0 +1,183 @@
+---
+import GameIcon from './GameIcon.astro'
+import ThemeInit from './ThemeInit.astro'
+import Mark from './Mark.astro'
+import RaidenIntro from './RaidenIntro.astro'
+import { base, url, nav, repo, version, sections, heroes, sprite, type Page } from '../lib/wiki'
+import '../styles/base.css'
+interface Props {
+  page: Page
+}
+const { page } = Astro.props
+const key = page.slug
+const current = key.startsWith(sections.floors)
+  ? sections.floors
+  : key === sections.forge
+    ? key
+    : key.split('/')[0]
+const tracking = import.meta.env.WIKI_COUNTER === '1'
+const themes = [
+  ['light', '浅色'],
+  ['dark', '深色'],
+  ['system', '跟随系统'],
+] as const
+const vote = key === 'vote'
+---
+
+<!doctype html>
+<html lang="zh-CN" data-view="ink" data-base={base}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content={page.title + ' · 刀剑物语改图 Wiki，查英雄技能、装备获取、合成配方与主线攻略。'}
+    />
+    <title>{key?page.title+' · ':''}刀剑物语改图 Wiki</title>
+    <link rel="icon" href={base + 'art/crest.svg'} type="image/svg+xml" />
+    <link rel="preload" as="font" type="font/woff2" href={base + 'art/sword.woff2'} crossorigin="anonymous" />
+    <style
+      is:inline
+      set:html={`@font-face{font-family:Dao;src:url("${base}art/sword.woff2") format("woff2");font-display:swap}`}
+    />
+    <ThemeInit />
+    {vote && <link rel="stylesheet" href={base + 'stylesheets/hero-vote.css'} />}
+    {vote && (
+      <style
+        is:inline
+        set:html={heroes
+          .filter((p) => sprite(p))
+          .map(
+            (p) =>
+              '.hero-vote-card[data-hero="' +
+              p.slug.slice(7) +
+              '"] .hero-vote-card__media{' +
+              sprite(p) +
+              ';background-size:1000%;font-size:0}',
+          )
+          .join('')}
+      />
+    )}
+  </head>
+  <body class:list={[key ? 'inner' : 'home', page.hero?.theme]} id="top">
+    <a class="skip" href="#main">
+      跳到正文
+    </a>
+    <header class="mast">
+      <div class="frame">
+        <a class="brand" href={url()}>
+          <GameIcon name="winged-sword" />
+          刀剑物语<small>WIKI</small>
+        </a>
+        <nav id="nav" aria-label="主导航">
+          {nav.map(([path, label]) => (
+            <a href={url(path)} aria-current={path === current ? 'page' : undefined}>
+              {label}
+            </a>
+          ))}
+        </nav>
+        <div class="tools">
+          <button class="icon-btn" data-open-search aria-label="搜索">
+            <Mark name="search" />
+          </button>
+          <details id="appearance">
+            <summary title="浅色、深色或跟随系统" aria-label="切换主题">
+              <Mark name="light" />
+              <Mark name="dark" />
+              <span>主题</span>
+            </summary>
+            <div role="group" aria-label="页面配色">
+              {themes.map(([mode, label]) => (
+                <button data-theme-option={mode}>
+                  <Mark name={mode} />
+                  {label}
+                  <Mark name="check" />
+                </button>
+              ))}
+            </div>
+          </details>
+          <button id="view" title="切换绘卷和速查布局">
+            <span class="ink-only">
+              <Mark name="book" />
+              速查
+            </span>
+            <span class="paper-only">
+              <Mark name="gallery" />
+              绘卷
+            </span>
+          </button>
+          <button class="icon-btn" id="menu" aria-label="菜单" aria-controls="nav" aria-expanded="false">
+            <Mark name="menu" />
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <slot />
+    </main>
+    <footer class="frame colophon">
+      <div>
+        <span>刀剑物语改图 · {page.version || version}</span>
+        {page.git && (
+          <span>
+            修订于 {page.git.updated}　{page.git.authors.join('、')}
+          </span>
+        )}
+        {tracking && (
+          <span>
+            本页访问 <b id="busuanzi_value_page_pv">…</b>　全站访问 <b id="busuanzi_value_site_pv">…</b>
+          </span>
+        )}
+      </div>
+      <div>
+        <a href={repo}>GitHub</a>
+        <a href={base + 'art/icons.txt'}>图标署名</a>
+        <a href={repo + '/edit/master/docs/' + page.src}>编辑此页</a>
+        <a href="#top">
+          回到顶部 <Mark name="up" />
+        </a>
+      </div>
+    </footer>
+    <dialog id="finder" aria-label="资料检索">
+      <form class="query" role="search">
+        <Mark name="search" />
+        <input
+          aria-label="搜索资料"
+          type="search"
+          placeholder="查英雄、技能、装备、楼层或 ID"
+          autocomplete="off"
+        />
+        <button type="button" data-close aria-label="关闭">
+          <Mark name="close" />
+        </button>
+      </form>
+      <div class="search-modes">
+        <button data-mode="quick" aria-pressed="true">
+          条目与技能
+        </button>
+        <button data-mode="full" aria-pressed="false">
+          查全文
+        </button>
+        <span id="count" aria-live="polite"></span>
+      </div>
+      <div class="results"></div>
+    </dialog>
+    <dialog id="artwork" aria-label="查看原图">
+      <button data-close aria-label="关闭">
+        <Mark name="close" />
+      </button>
+      <img alt="" />
+    </dialog>
+    <script>
+      import '../client/main.ts'
+    </script>
+    {page.hero?.theme === 'raiden' && <RaidenIntro />}
+    {vote && (
+      <>
+        <script is:inline defer src={base + 'javascripts/hero-vote-data.js'}></script>
+        <script is:inline defer src={base + 'javascripts/hero-vote.js'}></script>
+      </>
+    )}
+    {tracking && <script is:inline defer src="https://cn.vercount.one/js"></script>}
+  </body>
+</html>

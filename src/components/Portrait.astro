@@ -1,0 +1,23 @@
+---
+import { base, sprite, type Page } from '../lib/wiki'
+interface Props {
+  page: Page
+}
+const { page } = Astro.props
+const style = sprite(page)
+---
+
+{page.code && style ? (
+  <img
+    class="sprite"
+    src={base + 'art/items/' + page.code + '.webp'}
+    loading="lazy"
+    width="64"
+    height="64"
+    alt=""
+  />
+) : (
+  <i class:list={['sprite', { fallback: !style }]} style={style} aria-hidden="true">
+    {!style && (page.category?.slice(0, 1) ?? page.title.slice(0, 1))}
+  </i>
+)}

@@ -1,0 +1,141 @@
+---
+import GameIcon from './GameIcon.astro'
+import Mark from './Mark.astro'
+import Floors from './Floors.astro'
+import Recipe from './Recipe.astro'
+import { base, url, floorLink, version, covers, heroes, items, pages, sections, cover, type Page } from '../lib/wiki'
+import '../styles/home.css'
+interface Props {
+  page: Page
+}
+const { page } = Astro.props
+const posts = pages.changelogs.posts?.map((slug) => pages[slug]) ?? []
+const featured = posts.find((post) => post.draft) ?? posts[0]
+const links = [
+  ['elf-helmet', '英雄图鉴', heroes.length + ' 篇英雄资料', 'heroes'],
+  ['crossed-swords', '物品图鉴', Object.keys(items).length + ' 件物品', 'items'],
+  ['elven-castle', '楼层攻略', '主线与隐藏首领', sections.floors],
+  ['anvil-impact', '合成配方', '材料与提升路线', sections.forge],
+  ['spell-book', '玩法指南', '任务与存档', 'info'],
+] as const
+const guides = [
+  ['终章清单', sections.gates],
+  ['首领连战', 'info/BossRush'],
+  ['存档与读档', 'info/存档与读档'],
+  ['料理任务', 'info/料理任务'],
+  ['AI 队友', 'info/AI队友'],
+  ['OMG 选卡', 'info/OMG'],
+  ['传送入口', 'items/特殊/传送与副本入口'],
+  ['界面与 HUD', 'info/界面与HUD'],
+  ['城镇打造', 'items/特殊/打造与熔炼'],
+  ['闪退诊断', 'info/崩溃诊断与数据说明'],
+]
+---
+
+<section class="sky">
+  <picture class="ink-only">
+    <source media="(max-width:700px)" srcset={base + 'art/mobile.webp'} />
+    <img alt="" src={base + 'art/sky.webp'} fetchpriority="high" width="1920" height="640" />
+  </picture>
+  <div class="frame horizon">
+    <div class="identity">
+      <div class="edition">
+        <i></i>魔兽争霸 III · 改图资料站　{version.split(' ')[0]}
+      </div>
+      <h1 id={page.id}>
+        刀剑物语<em>{version.split(' ')[1]}</em>
+      </h1>
+    </div>
+    <div class="entry">
+      <button data-open-search class="open-search">
+        <Mark name="search" />
+        搜索英雄、装备、楼层或技能<kbd>/</kbd>
+      </button>
+      <div class="quick">
+        {featured && <a href={url(featured.slug)}>{featured.draft ? '更新草稿' : '版本更新'}</a>}
+        <a href={url('heroes/薇斯纳')}>薇斯纳</a>
+        <a href={url('heroes/流萤·末光')}>流萤</a>
+        <a href={url(sections.gates)}>终章清单</a>
+      </div>
+    </div>
+    <a class="waypoint ink-only" href={floorLink(75)} aria-label="直达第 75 层骸骨猎杀者">
+      <i></i>
+      <span>第 75 层　·　骸骨猎杀者</span>
+      <Mark name="next" />
+    </a>
+  </div>
+</section>
+<div class="frame">
+  <div class="portals" id="_1">
+    {links.map(([icon, title, meta, path]) => (
+      <a href={url(path)}>
+        <GameIcon name={icon} />
+        <span>
+          <b>{title}</b>
+          <small>{meta}</small>
+        </span>
+        <Mark name="next" />
+      </a>
+    ))}
+  </div>
+  <section class="chapter">
+    <div class="rubric">
+      <h2>英雄绘卷</h2>
+      <a href={url('heroes')}>
+        全部英雄 <Mark name="arrow" />
+      </a>
+    </div>
+    <div class="covers">
+      {covers.map((p) => (
+        <a class={p.hero!.theme} href={url(p.slug)}>
+          <img src={cover(p, true)} alt="" width="680" height="383" />
+          <div>
+            <small>{p.hero!.alias}</small>
+            <b>{p.hero!.name}</b>
+          </div>
+          <Mark name="next" />
+        </a>
+      ))}
+    </div>
+  </section>
+  <section class="chapter">
+    <div class="rubric">
+      <h2>楼层速查</h2>
+      <a href={url(sections.secret)}>
+        隐藏与副本首领 <Mark name="arrow" />
+      </a>
+    </div>
+    <Floors slug="" />
+  </section>
+  <div class="columns">
+    <section class="chapter">
+      <div class="rubric">
+        <h2>合成手册</h2>
+        <a href={url(sections.forge)}>
+          全部配方 <Mark name="arrow" />
+        </a>
+      </div>
+      <Recipe code="I2M6" />
+    </section>
+    <section class="chapter">
+      <div class="rubric">
+        <h2>玩法指南</h2>
+        <a href={url('info')}>
+          更多 <Mark name="arrow" />
+        </a>
+      </div>
+      <div class="guides">
+        {guides.map(([title, slug]) => (
+          <a href={url(slug)}>
+            {title}
+            <Mark name="next" />
+          </a>
+        ))}
+      </div>
+    </section>
+  </div>
+  <details class="about">
+    <summary>关于本站与维护人员　/　{version}</summary>
+    <div class="prose" set:html={page.html} />
+  </details>
+</div>

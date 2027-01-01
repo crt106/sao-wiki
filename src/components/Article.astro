@@ -1,0 +1,224 @@
+---
+import Mark from './Mark.astro'
+import Floors from './Floors.astro'
+import Recipe from './Recipe.astro'
+import Sigil from './Sigil.astro'
+import Portrait from './Portrait.astro'
+import EntrySubtitle from './EntrySubtitle.astro'
+import { base, url, sections, cover, pages, items, uses, categories, recipes, type Page } from '../lib/wiki'
+import '../styles/article.css'
+interface Props {
+  page: Page
+}
+const { page: p } = Astro.props
+const { slug, hero, code } = p
+const parents = slug
+  .split('/')
+  .slice(0, -1)
+  .map((_, i) =>
+    slug
+      .split('/')
+      .slice(0, i + 1)
+      .join('/'),
+  )
+  .filter((s) => pages[s])
+const components = code ? uses.get(code) || [] : []
+const related = p.related.filter((s) => !components.includes(pages[s].code || '')).slice(0, 10)
+const isFloor = slug === sections.floors || /^info\/楼层\/\d/.test(slug)
+const isCategory = slug === 'items' || categories.includes(slug.slice(6))
+const sidebar =
+  !isCategory &&
+  slug !== 'heroes' &&
+  !!(p.skills.length || p.toc.length || related.length || components.length || p.posts)
+const focus = p.skills.find((s) => s.key === 'R') || p.skills[0]
+---
+
+<div class="frame read">
+  <div class="crumb">
+    <a href={url()}>首页</a>
+    {parents.map((s) => (
+      <>
+        <Mark name="next" />
+        <a href={url(s)}>{pages[s].title}</a>
+      </>
+    ))}
+    <Mark name="next" />
+    <span>{p.title}</span>
+  </div>
+  {hero?.banner ? (
+    <section class="plate" id={p.id}>
+      <picture>
+        <source media="(max-width:700px)" srcset={cover(p, true)} />
+        <img src={cover(p)} alt="" fetchpriority="high" />
+      </picture>
+      <Sigil theme={hero.theme} />
+      <div class="plate-info">
+        <EntrySubtitle page={p} />
+        <h1>{hero.name}</h1>
+        <p>
+          {hero.attribute}　/　{hero.role}
+        </p>
+        {focus && (
+          <a class="skill-link ink-only" href={'#' + focus.id}>
+            <em>{focus.key}</em>
+            {focus.title}
+            <Mark name="next" />
+          </a>
+        )}
+        <div class="plate-actions">
+          {hero.theme === 'raiden' && (
+            <button type="button" id="play-cut" hidden aria-haspopup="dialog" aria-controls="void-cut">
+              <Mark name="play" />
+              <span>播放演出</span>
+            </button>
+          )}
+          <a
+            class="expand ink-only"
+            href={hero.intro ? base + hero.intro : base + 'assets/banner/' + hero.banner}
+            data-zoom
+          >
+            <Mark name={hero.intro ? 'play' : 'zoom'} />
+            {hero.intro ? '播放演出' : '欣赏原画'}
+          </a>
+        </div>
+      </div>
+    </section>
+  ) : (
+    <div class="heading" id={p.id}>
+      {(hero || code) && <Portrait page={p} />}
+      <div>
+        {p.date && (
+          <div class="titleline">
+            {p.draft ? '本地草稿 · 尚未发布' : p.date}　{p.by?.join('、')}
+          </div>
+        )}
+        <h1>{p.title}</h1>
+        {(code || p.unitId) && <EntrySubtitle page={p} />}
+      </div>
+      {p.quality && <span class="quality">{p.quality}</span>}
+      {slug === 'heroes' && (
+        <a class="vote-link" href={url('vote')}>
+          英雄加强投票 <Mark name="arrow" />
+        </a>
+      )}
+    </div>
+  )}
+  {isFloor && <Floors slug={slug} />}
+  {isCategory && (
+    <div class="categories">
+      {categories.map((cat) => (
+        <a href={url('items/' + cat)} aria-current={p.title === cat ? 'page' : undefined}>
+          {cat}
+          <small>{Object.values(items).filter((i) => i.category === cat).length}</small>
+        </a>
+      ))}
+    </div>
+  )}
+  {code && recipes[code] && <Recipe code={code} />}
+  {code && !recipes[code] && components.length === 1 && <Recipe code={components[0]} />}
+  <div class:list={['reading', { wide: !sidebar }]}>
+    <article
+      class:list={[
+        'prose',
+        { 'hero-list': slug === 'heroes', 'item-list': isCategory, 'gate-list': slug === sections.gates, 'vote-page': slug === 'vote' },
+      ]}
+    >
+      {slug === sections.gates && (
+        <div class="gate-tools" hidden>
+          <output aria-live="polite"></output>
+          <progress aria-label="首领击破进度" value="0"></progress>
+          <label><input type="checkbox" />只看未完成</label>
+          <button type="button">清空记录</button>
+          <small hidden>浏览器未允许保存，勾选仅本页有效。</small>
+        </div>
+      )}
+      <Fragment set:html={p.html} />
+      {p.posts && (
+        <>
+          <div class="log-list">
+            {p.posts.map((s) => {
+              const post = pages[s]
+              return (
+                <div>
+                  <small>
+                    {post.draft ? '本地草稿 · 尚未发布' : post.date}　{post.by?.join('、')}
+                  </small>
+                  <h2 id={post.id}>
+                    <a href={url(s)}>{post.title}</a>
+                  </h2>
+                  <p>{post.excerpt}</p>
+                </div>
+              )
+            })}
+          </div>
+          <div class="pagination">
+            {p.pagination?.map((s, i) => (
+              <a href={url(s)} aria-current={s === slug ? 'page' : undefined}>
+                {i + 1}
+              </a>
+            ))}
+          </div>
+        </>
+      )}
+    </article>
+    {sidebar && (
+      <aside class="side">
+        {p.skills.length > 0 && (
+          <section class="skills">
+            <h2>技能速查</h2>
+            {p.skills.map((s) => (
+              <a href={'#' + s.id}>
+                <em class:list={{ long: s.key.split('（')[0].length > 1 }}>{s.key.split('（')[0]}</em>
+                <span>
+                  {s.key.includes('（') && s.key.slice(1)}
+                  {s.title}
+                  <small>
+                    {s.info
+                      .replaceAll('冷却：', '')
+                      .replaceAll('解锁', '')
+                      .replace(/ · 魔法：[^·]+/g, ' ')}
+                  </small>
+                </span>
+              </a>
+            ))}
+          </section>
+        )}
+        {p.toc.length > 0 && (
+          <section class="contents">
+            <h2>本页目录</h2>
+            {p.toc.map((t) => (
+              <a href={'#' + t.id}>{t.title}</a>
+            ))}
+          </section>
+        )}
+        {p.groups && (
+          <section>
+            <h2>日志归档</h2>
+            {p.groups.map((s) => (
+              <a href={url(s)}>{s === 'changelogs' ? '全部更新' : s.split('/').at(-1)}</a>
+            ))}
+          </section>
+        )}
+        {components.length > 0 && (components.length > 1 || (code && recipes[code])) && (
+          <section>
+            <h2>用作合成材料</h2>
+            {components.map((c) => (
+              <a href={url(items[c].slug)}>
+                <Portrait page={items[c]} />
+                {items[c].title}
+              </a>
+            ))}
+          </section>
+        )}
+        {related.length > 0 && (
+          <section class="references">
+            <h2>提到此条目的页面</h2>
+            {related.map((s) => (
+              <a href={url(s)}>{pages[s].title}</a>
+            ))}
+          </section>
+        )}
+      </aside>
+    )}
+  </div>
+</div>

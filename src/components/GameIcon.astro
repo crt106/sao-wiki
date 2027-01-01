@@ -1,0 +1,18 @@
+---
+import { icons } from '@iconify-json/game-icons'
+import type credits from '../lib/game-icons.json'
+interface Props {
+  name: keyof typeof credits
+  class?: string
+}
+const { name, class: className } = Astro.props
+const icon = icons.icons[name]
+---
+
+<svg
+  class:list={['mark', 'game-icon', className]}
+  data-icon={name}
+  aria-hidden="true"
+  viewBox={`0 0 ${icon.width ?? icons.width} ${icon.height ?? icons.height}`}
+  set:html={icon.body}
+/>

@@ -1,0 +1,172 @@
+---
+import Volume2 from '@lucide/astro/icons/volume-2'
+import VolumeX from '@lucide/astro/icons/volume-x'
+import SkipForward from '@lucide/astro/icons/skip-forward'
+import { base } from '../lib/wiki'
+---
+
+<dialog id="void-cut" aria-label="黄泉 · 一刀缭断">
+  <div class="scene" aria-hidden="true"></div>
+  <audio src={base + 'art/raiden-cut.m4a'} preload="none"></audio>
+  <div class="cut-controls">
+    <button type="button" data-sound aria-label="开启音效" title="开启音效">
+      <Volume2 class="mark audible" aria-hidden="true" />
+      <VolumeX class="mark silent" aria-hidden="true" />
+    </button>
+    <button type="button" data-close title="跳过演出（Esc）">
+      跳过 <SkipForward class="mark" aria-hidden="true" />
+    </button>
+  </div>
+</dialog>
+<script>
+  import '../client/raiden/intro'
+</script>
+<style>
+  #void-cut {
+    position: fixed;
+    inset: 0;
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    border: 0;
+    outline: none;
+    border-radius: 0;
+    box-shadow: none;
+    overflow: hidden;
+    background: transparent;
+    overscroll-behavior: contain;
+    touch-action: none;
+  }
+  #void-cut::backdrop {
+    background: transparent;
+  }
+  .scene,
+  .scene :global(canvas) {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+  .cut-controls {
+    position: absolute;
+    bottom: calc(16px + env(safe-area-inset-bottom));
+    right: calc(20px + env(safe-area-inset-right));
+    display: flex;
+    gap: 8px;
+    color: #fff6f0;
+  }
+  .cut-controls button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 40px;
+    min-width: 40px;
+    gap: 8px;
+    background: #110d1bc9;
+    border: 1px solid #e6d5f566;
+    border-radius: 3px;
+    font-size: 14px;
+    letter-spacing: 0.08em;
+  }
+  [data-close] {
+    padding: 0 14px;
+  }
+  .cut-controls button:hover {
+    background: #35243c;
+  }
+  .cut-controls button:focus-visible {
+    outline-color: white;
+  }
+  [data-sound]:not(.enabled) :global(.audible),
+  [data-sound].enabled :global(.silent) {
+    display: none;
+  }
+  @media (max-width: 700px) {
+    .cut-controls {
+      bottom: calc(12px + env(safe-area-inset-bottom));
+      right: calc(10px + env(safe-area-inset-right));
+    }
+  }
+  /* 没有 WebGL 2 时保留压缩、出刀和退场，背景仍是当前页面。 */
+  .fallback {
+    position: relative;
+    animation: veil 6.3s both;
+    background: radial-gradient(ellipse at center, #280f3ac7, #0a0310f2);
+  }
+  .fallback:before,
+  .fallback:after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+  }
+  .fallback:before {
+    width: 39vmin;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: #040007;
+    box-shadow:
+      0 0 2px 1px white,
+      0 0 18px 5px currentColor,
+      0 0 14vmin 6vmin currentColor;
+    animation: collapse 6.3s both;
+  }
+  .fallback:after {
+    width: 140vmax;
+    height: 3px;
+    background: white;
+    box-shadow:
+      0 0 6px 3px #ff304b,
+      0 0 32px 8px #ff0015;
+    animation: slash 6.3s both;
+  }
+  @keyframes veil {
+    0%,
+    100% {
+      opacity: 0;
+    }
+    18%,
+    87% {
+      opacity: 1;
+    }
+  }
+  @keyframes collapse {
+    from {
+      transform: translate(-50%, -50%) scale(0);
+      color: #9f54ed;
+    }
+    33% {
+      transform: translate(-50%, -50%);
+      color: #bc78ee;
+    }
+    47%,
+    51% {
+      transform: translate(-50%, -50%) scale(0.32);
+      color: #ee062b;
+    }
+    70%,
+    100% {
+      transform: translate(-50%, -60%) scale(0.8);
+      color: #df0021;
+    }
+  }
+  @keyframes slash {
+    0%,
+    48% {
+      transform: translate(-50%, -50%) rotate(-15deg) translateX(-100%);
+    }
+    50% {
+      transform: translate(-50%, -50%) rotate(-15deg);
+    }
+    55% {
+      transform: translate(-50%, -50%) rotate(-15deg) scaleY(5);
+      opacity: 1;
+    }
+    64%,
+    100% {
+      transform: translate(-50%, -50%) rotate(-15deg) scaleY(80);
+      opacity: 0;
+    }
+  }
+</style>

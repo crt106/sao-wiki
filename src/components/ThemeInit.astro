@@ -1,0 +1,27 @@
+<!-- 在样式计算前应用主题。存储被禁用时仍然可以跟随系统。 -->
+<script is:inline>
+  {
+    const root = document.documentElement
+    const local = location.protocol === 'file:' ? new URLSearchParams(location.search) : null
+    function preference(key) {
+      const value = local?.get(key)
+      if (value) return value
+      try {
+        return localStorage.getItem('dao:' + key)
+      } catch {
+        return null
+      }
+    }
+    const mode = preference('theme')
+    const system = window.matchMedia('(prefers-color-scheme: dark)')
+    root.dataset.view = preference('view') === 'paper' ? 'paper' : 'ink'
+    root.dataset.preference = mode === 'light' || mode === 'dark' ? mode : 'system'
+    const apply = () => {
+      root.dataset.theme =
+        root.dataset.preference === 'system' ? (system.matches ? 'dark' : 'light') : root.dataset.preference
+    }
+    apply()
+    system.addEventListener('change', apply)
+    root.addEventListener('dao:theme', apply)
+  }
+</script>

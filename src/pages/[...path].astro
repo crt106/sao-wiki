@@ -1,0 +1,12 @@
+---
+import { pages } from '../lib/wiki'
+import Shell from '../components/Shell.astro'
+import Home from '../components/Home.astro'
+import Article from '../components/Article.astro'
+export function getStaticPaths() {
+  return Object.keys(pages).map((key) => ({ params: { path: key || undefined }, props: { key } }))
+}
+const page = pages[Astro.props.key]
+---
+
+<Shell page={page}>{page.slug ? <Article page={page} /> : <Home page={page} />}</Shell>

@@ -1,6 +1,14 @@
 # MkDocs 构建产物
 site/
 
+# Astro 工作区与构建产物
+node_modules/
+.astro/
+.wiki/
+dist/
+dist-pages/
+dist-offline/
+
 # Python 虚拟环境
 .venv/
 venv/

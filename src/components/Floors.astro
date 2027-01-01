@@ -1,0 +1,34 @@
+---
+import { floors, floorLink } from '../lib/wiki'
+const { slug } = Astro.props
+const ranges = Array.from({ length: 8 }, (_, i) =>
+  Array.from({ length: i === 7 ? 5 : 10 }, (_, j) => 10 * i + j + 1),
+)
+const initial = Math.max(
+  0,
+  ranges.findIndex((ns) => ns.some((n) => floors[n].slug === slug)),
+)
+---
+
+<div class="floors">
+  <div class="ranges" aria-label="选择楼层区间">
+    {ranges.map((ns, i) => (
+      <button aria-pressed={initial === i ? 'true' : 'false'}>
+        {ns[0]}–{ns.at(-1)}
+      </button>
+    ))}
+  </div>
+  {ranges.map((ns, i) => (
+    <div class="stops" hidden={initial !== i}>
+      {ns.map((n) => (
+        <a href={floorLink(n)}>
+          <b>
+            {String(n).padStart(2, '0')}
+            <small> 层</small>
+          </b>
+          <span>{floors[n].title.split(' · ').slice(1).join(' · ')}</span>
+        </a>
+      ))}
+    </div>
+  ))}
+</div>

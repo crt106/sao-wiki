@@ -1,0 +1,31 @@
+---
+import ThemeInit from '../components/ThemeInit.astro'
+import GameIcon from '../components/GameIcon.astro'
+import '../styles/base.css'
+import { url, base } from '../lib/wiki'
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>未找到条目 · 刀剑物语</title>
+    <ThemeInit />
+    <link rel="icon" href={base + 'art/crest.svg'} type="image/svg+xml" />
+  </head>
+  <body style="text-align:center;padding:12% 4%;font-family:var(--s)">
+    <div class="brand" style="justify-content:center">
+      <GameIcon name="winged-sword" />
+    </div>
+    <h1>这一页没有收录</h1>
+    <a style="color:var(--link)" href={url()}>
+      回到刀剑物语首页
+    </a>
+    <p>
+      <a style="color:var(--soft)" href={base + 'art/icons.txt'}>
+        图标署名
+      </a>
+    </p>
+  </body>
+</html>

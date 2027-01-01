@@ -1,0 +1,7 @@
+---
+import GameIcon from './GameIcon.astro'
+const seals = { raiden: 'dagger-rose', remilia: 'moon-bats', amis: 'steelwing-emblem' } as const
+const name = seals[Astro.props.theme as keyof typeof seals]
+---
+
+{name && <GameIcon name={name} class="sigil ink-only" />}

@@ -26,7 +26,7 @@
   }
 
   function heroHref(hero) {
-    return "../heroes/" + encodeURIComponent(hero.slug).replace(/%2F/g, "/") + "/";
+    return "../heroes/" + encodeURIComponent(hero.slug).replace(/%2F/g, "/") + (location.protocol === "file:" ? "/index.html" : "/");
   }
 
   function apiUrl(base, path) {
@@ -34,6 +34,7 @@
   }
 
   function apiBases(app) {
+    if (location.protocol === "file:" || ["localhost", "127.0.0.1", "[::1]"].includes(location.hostname)) return [];
     return [app.getAttribute("data-api-base"), app.getAttribute("data-api-fallback")]
       .filter(function (base, index, list) {
         return base && base.trim() && list.indexOf(base) === index;
@@ -158,7 +159,7 @@
     app.innerHTML = [
       '<section class="hero-vote__hero">',
       '  <div class="hero-vote__copy">',
-      '    <p class="hero-vote__eyebrow">Balance Vote</p>',
+      '    <p class="hero-vote__eyebrow">英雄平衡投票</p>',
       '    <h2>你觉得谁最需要加强？</h2>',
       '    <p>每个英雄可投一次。票数用于收集玩家体感，不直接代表最终改动优先级。</p>',
       '  </div>',
@@ -176,7 +177,7 @@
       '    <button type="button" data-sort="name" aria-selected="' + (state.sort === "name") + '">名称</button>',
       '  </div>',
       '</section>',
-      state.localOnly ? '<p class="hero-vote__notice">投票后端尚未配置，当前为本地演示模式，不会写入真实票数。部署 Worker 后填写 <code>data-api-base</code> 即可启用真实投票。</p>' : '',
+      state.localOnly ? '<p class="hero-vote__notice">当前为本地预览，投票只保存在此设备。</p>' : '',
       state.error ? '<p class="hero-vote__notice hero-vote__notice--error">' + htmlEscape(state.error) + '</p>' : '',
       '<section class="hero-vote__grid" aria-live="polite"></section>'
     ].join("");
