@@ -1,5 +1,6 @@
 title: 游戏综合资料
 nav:
+  - index.md
   - 楼层
   - "AI 队友": AI队友.md
   - "界面与 HUD": 界面与HUD.md
